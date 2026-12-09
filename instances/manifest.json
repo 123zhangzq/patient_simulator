@@ -13,6 +13,16 @@
       "patient_sha256": "f3b29bccef9dcaa6ced79bd449f8d7fd6252095e2eb88bd29e9134037c2254af"
     },
     {
+      "id": "t01_name_recall_syn_0022",
+      "category": "name_recall",
+      "mode": "new_activity",
+      "max_rounds": 5,
+      "scenario_id": "t01",
+      "patient_id": "SYN-0022",
+      "therapist_sha256": "657c4dae1313f6def02bffe5ea98bfa9f89a2b96278189b017f8e7c263301a63",
+      "patient_sha256": "231d5c2aac76daeca387f46f420e8a4c99cae536e1a163695fb81346f9bbff78"
+    },
+    {
       "id": "t17_smart_goal_syn_0007",
       "category": "smart_goal",
       "mode": "new_activity",
@@ -21,6 +31,16 @@
       "patient_id": "SYN-0007",
       "therapist_sha256": "0c3781046e40b45bec9658616bd276bfca0093242206de8d6f1367f9ee12d74d",
       "patient_sha256": "b6c5133e06575f50e5cca46c9321cce6d4e7231b36f30372d1f67f24792e3184"
+    },
+    {
+      "id": "t17_smart_goal_syn_0022",
+      "category": "smart_goal",
+      "mode": "new_activity",
+      "max_rounds": 9,
+      "scenario_id": "t17",
+      "patient_id": "SYN-0022",
+      "therapist_sha256": "13d5fa6776f131ef706d64f9b8db0940ad0ba66a74f1a6dd2b762d680b87b991",
+      "patient_sha256": "84ccc5e2a1a90d515528e882c8540fd6fea1f7eb121e1b75fd9c3f350e651ff1"
     }
   ],
   "therapist_rules": {
