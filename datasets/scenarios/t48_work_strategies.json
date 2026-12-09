@@ -1,0 +1,45 @@
+{
+  "config": {
+    "id": "t48",
+    "category": "work_strategies",
+    "mode": "new_activity",
+    "max_rounds": 7,
+    "requires": [
+      "works_now"
+    ]
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 6, the review session. The therapist has gone back over the tips from the last two sessions. For focus: a regular weekly routine, the best time of day for demanding tasks, one thing at a time, fewer distractions, taking notes and repeating things back, knowing one's limits and taking breaks, and managing anxiety. For planning and organising: the steps of goal management, SMART goals, a fixed and labelled place for things, and written instructions and checklists. Participants who are working are now asked how they manage at work.",
+      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place in the second half of the two-hour morning session, after the tea break. The conversation is spoken only: nothing is shown, written down or carried out during it.",
+      "activity": "A talk about how <Mr> <Name> manages <his> tasks at work, led by the therapist.",
+      "target_skill": "Helping a participant use the programme's strategies at work. TYB Session 6 revises what the earlier sessions taught, including the tips for focus and for planning and organisation, and asks the participants to give their own examples as much as possible. The therapist finds out where things go wrong for <Mr> <Name> at work and what <he> already does about it, names what works as one of these strategies, and adds one that fits a problem still open."
+    },
+    "therapist_task": {
+      "objectives": [
+        "Find out what <Mr> <Name>'s work involves now and where things go wrong, with a recent example.",
+        "Find out what <he> already does to manage, and name what works as a strategy.",
+        "Add one strategy, or adjust one <he> has, for a problem that is still open, and agree when <he> will first use it."
+      ],
+      "reference_content_and_materials": [
+        "Tips for focus, as taught: follow a regular weekly routine, which frees attention for new things. Put demanding tasks at the best time of day. Do one task at a time: break it down, set priorities, make a list, let go of what is not essential. Cut down distractions and interruptions. Take written notes, and repeat new information back to check it. Know your limits: allow more time, take regular short breaks. Calm down before a task that needs full concentration.",
+        "Steps of goal management: stop and ask what the goal is, define the main task, list the steps, write them down, do one at a time, and check that what is being done is what was planned.",
+        "Tips for organising: keep things in a fixed, labelled place; use written instructions or a checklist for a new system; keep the system up daily until it is a habit.",
+        "At work it is reasonable to ask for a small adjustment, such as instructions in writing, a quieter place for a demanding task, or a short break.",
+        "One deliberate check at the end of a task works better than checking over and over, and checking works better after a short break than when tired.",
+        "Homework for this session: use the one strategy agreed today at work this week.",
+        "There is no worksheet or other material in this conversation."
+      ],
+      "suggested_progression": [
+        "Ask what <his> working day looks like and get a recent example of something that went wrong.",
+        "Find out what <he> already does to manage. Name each thing that works as a strategy and say why it works.",
+        "Take one problem that is still open and work out one strategy for it, starting from what <he> already does.",
+        "Agree when <he> will first use it and how <he> will tell whether it helps."
+      ],
+      "when_to_finish": [
+        "<He> has one strategy to use at work this week that <he> thinks is workable, or has given a reason to leave things as they are, or <he> is tired or wants to stop. Remind <him> of the homework and close."
+      ]
+    },
+    "opening_utterance": "<Mr> <Name>, you're one of the people here who is working. How do you manage your tasks at work these days?"
+  }
+}

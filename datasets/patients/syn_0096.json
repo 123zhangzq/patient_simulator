@@ -1,0 +1,1277 @@
+{
+  "id": "SYN-0096",
+  "name": {
+    "title": "Mr",
+    "short": "Yong",
+    "full": "Yong Beng Chye"
+  },
+  "stratum": {
+    "cell": "severe_stroke_mild_vci_chronic",
+    "locks": [
+      "2_stroke_severity_course.nihss_severity=severe",
+      "3_cognition.overall_vci=mild_vci",
+      "2_stroke_severity_course.phase=chronic"
+    ]
+  },
+  "1_basic_info": {
+    "age": 58,
+    "sex": "male",
+    "ethnicity": "chinese",
+    "education_years": 6,
+    "language": "English",
+    "married": true,
+    "living_with_helper": true,
+    "living_with_family": true,
+    "caregiver_role": "Spouse is the main family caregiver at home.",
+    "hypertension": true,
+    "hyperlipidaemia": true,
+    "diabetes": false,
+    "pre_stroke_work_and_roles": ""
+  },
+  "2_stroke_severity_course": {
+    "phase": "Chronic phase: 6 months or more after the stroke; recovery has slowed and the remaining difficulties have become part of everyday life.",
+    "chronic_subphase": "gt_1y",
+    "time_since_stroke_months": 127,
+    "time_since_stroke_years": 10.6,
+    "subtype": "Ischaemic stroke: a blocked blood vessel cut off the blood supply to part of the brain and caused a brain infarct (an area of damaged brain tissue).",
+    "recurrence": "First-ever stroke: no stroke before this one.",
+    "nihss_severity": "Severe stroke at onset (National Institutes of Health Stroke Scale, NIHSS, 16 or more on hospital admission): a large initial neurological deficit; this describes the start of the illness, not the present level of function.",
+    "nihss_score": "NIHSS 22 at acute stroke onset (hospital admission), a severe initial neurological deficit on the National Institutes of Health Stroke Scale (0-42, higher is worse). This score shows how severe the stroke was at onset, not the present level of everyday disability; present function is given by the mRS below.",
+    "hemisphere_archetype": "Right-hemisphere stroke (right side of the brain): usually affects the left side of the body, attention to the left side of space, visuospatial skills and sometimes awareness of one's own difficulties; language is usually spared.",
+    "strategic_location": "Strategic infarct in the right parietal lobe (upper back part of the right brain): typically linked with visuospatial difficulty, reduced attention to the left side and reduced awareness of deficits.",
+    "mrs_current": "mRS 4 on the modified Rankin Scale of current everyday independence (0-6): moderately severe disability; unable to walk without assistance and unable to attend to own bodily needs without assistance.",
+    "residual_physical_signs": [
+      "Left-sided weakness (left hemiparesis): the left arm and/or leg are weaker than before the stroke."
+    ],
+    "residual_physical_problems": ""
+  },
+  "3_cognition": {
+    "overall_vci": "Mild vascular cognitive impairment (mild post-stroke thinking difficulties): noticeable problems in one or more thinking areas, but everyday independence is largely kept with extra effort, reminders or simple strategies.",
+    "major_vci_pathway": [
+      "not_applicable"
+    ],
+    "domains": {
+      "executive": "Executive function intact: planning, organising and switching between tasks are not recorded as impaired.",
+      "attention": "Attention and processing speed intact: no recorded problem keeping focus or taking in information at a normal pace.",
+      "memory": "Memory intact: no recorded problem remembering recent events, conversations or plans.",
+      "verbal_language": "Verbal language intact: understanding, word-finding and sentence formation are not recorded as impaired.",
+      "visuospatial": "Mildly reduced visuospatial skills: occasional trouble judging distances, reading maps or finding the way in unfamiliar places."
+    },
+    "moca_total": "MoCA 23/30 (Montreal Cognitive Assessment) from the clinical screening before the programme. This is a team record only: the score is not known to or recited by the patient, actual strengths and weaknesses follow the domain descriptions above, and item subscores are not inferred from the total.",
+    "trajectory": "Cognition declining: thinking skills have been getting gradually worse in recent months."
+  },
+  "4_daily_life_func": {
+    "need_assistance_level": "Needs regular hands-on help from another person for several basic self-care tasks, such as bathing, dressing or walking outside the home.",
+    "cognitive_iadls": {
+      "money": "Manages money, bills and banking without help.",
+      "medication": "Takes own medicines correctly and on time without help.",
+      "appointments": "Keeps track of clinic and personal appointments without help.",
+      "shopping": "Shopping is now done by someone else."
+    },
+    "rtw_readiness": "Not ready to return to work at present because of the effects of the stroke.",
+    "mobility_and_social_change": "",
+    "who_helps_and_how": ""
+  },
+  "5_emotion_associated": {
+    "depression": "No low mood or depressive symptoms recorded; mood is generally steady.",
+    "anxiety": "No notable anxiety recorded.",
+    "fatigue": "Marked post-stroke fatigue: tires quickly from mental or physical effort; energy for talking, thinking and activities runs low sooner than expected.",
+    "sleep_disturbance": "Sleep disturbance: trouble falling asleep, staying asleep or waking too early, and sometimes unrefreshed the next day.",
+    "personality_or_behaviour_change": ""
+  },
+  "6_communication": {
+    "aphasia": "No aphasia: understanding and sentence structure are intact.",
+    "word_finding_or_repair": "Word-finding pauses or self-corrections are rare.",
+    "follow_up": "Follows the conversation at a normal pace without needing it slowed down or repeated.",
+    "topic_maintenance": "Stays on topic well.",
+    "conversational_stamina": "Engaged at first, but tends to tire in the second half of a session: answers get shorter, slower or less detailed.",
+    "turn_length": "Mostly gives brief, plain replies of a phrase or one or two short sentences, saying more only when asked about something specific or meaningful."
+  },
+  "7_self_perception": {
+    "awareness": "Accurate awareness: recognises post-stroke difficulties realistically and can tell which tasks are managed alone and which need reminders or help.",
+    "salient_bottleneck_hints": [
+      "4_daily_life_func.cognitive_iadls.shopping=done_by_others",
+      "5_emotion_associated.fatigue=marked",
+      "6_communication.turn_length=mostly_short"
+    ],
+    "own_words_main_complaint": "",
+    "biggest_worry": "",
+    "rehab_goal": "",
+    "strategies_in_use": ""
+  },
+  "provenance": {
+    "1_basic_info.age": {
+      "evidence_ids": [
+        "basic.age"
+      ],
+      "sources": [
+        "LO2019",
+        "TYB_V1_AGG"
+      ],
+      "tiers": [
+        "Tier 1",
+        "Tier 3"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "distribution": "TruncatedNormal mixture, bounds [35, 85] (population mode)",
+      "parents": [],
+      "expert_review_required": false,
+      "locked": false
+    },
+    "1_basic_info.sex": {
+      "evidence_ids": [
+        "basic.male"
+      ],
+      "sources": [
+        "NRDO2023",
+        "TYB_V1_AGG"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 3"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "distribution": "Bernoulli(p_male=0.573)",
+      "parents": [],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "1_basic_info.ethnicity": {
+      "evidence_ids": [
+        "basic.ethnicity"
+      ],
+      "sources": [
+        "NRDO2023"
+      ],
+      "tiers": [
+        "Tier 2"
+      ],
+      "weights": null,
+      "distribution": "Registry marginal. No downstream effect on language, cognition or behaviour.",
+      "parents": [],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "1_basic_info.education_years": {
+      "evidence_ids": [
+        "basic.education_years"
+      ],
+      "sources": [
+        "LO2019",
+        "TYB_V1_AGG"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 3"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "distribution": "TruncatedNormal mixture (cognitive reserve)",
+      "parents": [],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "1_basic_info.language": {
+      "evidence_ids": [
+        "basic.language"
+      ],
+      "sources": [
+        "EXPERT_PRIOR"
+      ],
+      "tiers": [
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Categorical(English=0.450)",
+      "parents": [],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "1_basic_info.married": {
+      "evidence_ids": [
+        "basic.married"
+      ],
+      "sources": [
+        "KOH2016SG",
+        "TYB_V1_AGG"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 3"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "distribution": "Bernoulli(p=0.579)",
+      "parents": [],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "1_basic_info.living_with_helper": {
+      "evidence_ids": [
+        "basic.living_with_helper"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "TYB_V1_AGG"
+      ],
+      "tiers": [
+        "Tier 3",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "distribution": "Bernoulli(p=0.385)",
+      "parents": [],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "1_basic_info.living_with_family": {
+      "evidence_ids": [
+        "basic.living_with_family"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "TYB_V1_AGG"
+      ],
+      "tiers": [
+        "Tier 3",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "distribution": "fixed true (married)",
+      "parents": [
+        "1_basic_info.married"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "1_basic_info.caregiver_role": {
+      "evidence_ids": [
+        "basic.caregiver_role"
+      ],
+      "sources": [
+        "EXPERT_PRIOR"
+      ],
+      "tiers": [
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Categorical by living arrangement 'married' and age >= 55 rule",
+      "parents": [
+        "1_basic_info.age",
+        "1_basic_info.married",
+        "1_basic_info.living_with_family",
+        "1_basic_info.living_with_helper"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "1_basic_info.hypertension": {
+      "evidence_ids": [
+        "basic.hypertension"
+      ],
+      "sources": [
+        "NRDO2023",
+        "TYB_V1_AGG"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 3"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "distribution": "Bernoulli(p=0.742)",
+      "parents": [],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "1_basic_info.hyperlipidaemia": {
+      "evidence_ids": [
+        "basic.hyperlipidaemia"
+      ],
+      "sources": [
+        "NRDO2023",
+        "TYB_V1_AGG"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 3"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "distribution": "Bernoulli(p=0.664)",
+      "parents": [],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "1_basic_info.diabetes": {
+      "evidence_ids": [
+        "basic.diabetes"
+      ],
+      "sources": [
+        "NRDO2023",
+        "TYB_V1_AGG"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 3"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "distribution": "Bernoulli(p=0.338)",
+      "parents": [],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "1_basic_info.pre_stroke_work_and_roles": {
+      "distribution": "free text placeholder for experts"
+    },
+    "2_stroke_severity_course.phase": {
+      "evidence_ids": [
+        "stroke.phase"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "TYB_V1_AGG"
+      ],
+      "tiers": [
+        "Tier 3",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "distribution": "Categorical(subacute=0.175, chronic_6_to_12m=0.100, chronic_gt_1y=0.725); acute excluded",
+      "parents": [],
+      "expert_review_required": true,
+      "locked": true
+    },
+    "2_stroke_severity_course.chronic_subphase": {
+      "evidence_ids": [
+        "stroke.phase"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "TYB_V1_AGG"
+      ],
+      "tiers": [
+        "Tier 3",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "distribution": "split of phase",
+      "parents": [],
+      "expert_review_required": true,
+      "locked": true
+    },
+    "2_stroke_severity_course.time_since_stroke_months": {
+      "evidence_ids": [
+        "stroke.years_gt_1y"
+      ],
+      "sources": [
+        "NHANES_STROKE_2013_2023",
+        "TYB_V1_AGG"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 3"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "distribution": "LogNormalFromIQR / binned years capped by onset_age >= 25",
+      "parents": [
+        "2_stroke_severity_course.phase",
+        "1_basic_info.age"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "2_stroke_severity_course.time_since_stroke_years": {
+      "evidence_ids": [
+        "stroke.years_gt_1y"
+      ],
+      "sources": [
+        "NHANES_STROKE_2013_2023",
+        "TYB_V1_AGG"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 3"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "distribution": "LogNormalFromIQR / binned years capped by onset_age >= 25",
+      "parents": [
+        "2_stroke_severity_course.phase",
+        "1_basic_info.age"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "2_stroke_severity_course.subtype": {
+      "evidence_ids": [
+        "stroke.ischaemic"
+      ],
+      "sources": [
+        "NRDO2023",
+        "TYB_V1_AGG"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 3"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "distribution": "Bernoulli(p_ischaemic=0.541)",
+      "parents": [],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "2_stroke_severity_course.recurrence": {
+      "evidence_ids": [
+        "stroke.recurrent"
+      ],
+      "sources": [
+        "TSAO2023"
+      ],
+      "tiers": [
+        "Tier 2"
+      ],
+      "weights": null,
+      "distribution": "Bernoulli(p_recurrent=0.230)",
+      "parents": [],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "2_stroke_severity_course.nihss_severity": {
+      "evidence_ids": [
+        "stroke.nihss_severity"
+      ],
+      "sources": [
+        "MY_NSR2026"
+      ],
+      "tiers": [
+        "Tier 2"
+      ],
+      "weights": null,
+      "distribution": "Categorical(mild=0.493, moderate=0.351, severe=0.156)",
+      "parents": [],
+      "expert_review_required": true,
+      "locked": true
+    },
+    "2_stroke_severity_course.nihss_score": {
+      "evidence_ids": [
+        "stroke.nihss_score"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "MY_NSR2026"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Recorded NIHSS subband mass with prior within-band rounded truncated normal",
+      "parents": [
+        "2_stroke_severity_course.nihss_severity"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "2_stroke_severity_course.hemisphere_archetype": {
+      "evidence_ids": [
+        "stroke.hemisphere_archetype"
+      ],
+      "sources": [
+        "EXPERT_PRIOR"
+      ],
+      "tiers": [
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Categorical(left_hemisphere=0.350, right_hemisphere=0.350, posterior_circulation=0.100) (subcortical_svd requires NIHSS <= 10)",
+      "parents": [
+        "2_stroke_severity_course.nihss_severity",
+        "2_stroke_severity_course.nihss_score"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "2_stroke_severity_course.strategic_location": {
+      "evidence_ids": [
+        "stroke.strategic_location"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "WEAVER2021"
+      ],
+      "tiers": [
+        "Tier 1",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Categorical given right_hemisphere: Categorical(right_parietal=0.250, none=0.750)",
+      "parents": [
+        "2_stroke_severity_course.hemisphere_archetype",
+        "2_stroke_severity_course.subtype"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "2_stroke_severity_course.mrs_current": {
+      "evidence_ids": [
+        "stroke.mrs_current"
+      ],
+      "sources": [
+        "EXPERT_PRIOR"
+      ],
+      "tiers": [
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Categorical by NIHSS band x phase, truncated to mRS <= 4",
+      "parents": [
+        "2_stroke_severity_course.nihss_severity",
+        "2_stroke_severity_course.nihss_score",
+        "2_stroke_severity_course.subtype",
+        "2_stroke_severity_course.time_since_stroke_months",
+        "2_stroke_severity_course.recurrence",
+        "1_basic_info.living_with_family",
+        "1_basic_info.living_with_helper",
+        "1_basic_info.caregiver_role"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "2_stroke_severity_course.residual_physical_signs": {
+      "evidence_ids": [
+        "stroke.residual_signs"
+      ],
+      "sources": [
+        "EXPERT_PRIOR"
+      ],
+      "tiers": [
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Bernoulli focal signs conditioned on hemisphere, strategic site, NIHSS severity and mRS >= 3 motor requirement",
+      "parents": [
+        "2_stroke_severity_course.hemisphere_archetype",
+        "2_stroke_severity_course.strategic_location",
+        "2_stroke_severity_course.nihss_severity",
+        "2_stroke_severity_course.mrs_current"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "2_stroke_severity_course.residual_physical_problems": {
+      "distribution": "free text placeholder for experts"
+    },
+    "3_cognition.overall_vci": {
+      "evidence_ids": [
+        "cognition.major_vci",
+        "eff.major.recurrent",
+        "eff.major.age_per10y",
+        "eff.major.edu_per4y",
+        "eff.major.sev_moderate",
+        "eff.major.sev_severe",
+        "eff.major.strategic",
+        "eff.major.diabetes"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "GODEFROY2018",
+        "PENDLEBURY2019",
+        "SCHELLHORN2021",
+        "TYB_V1_AGG"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 3",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "distribution": "OR logit shift: logit(p) = logit(0.120) + delta(-1.093, marginal-preserving) + sum(ln OR * x) -> p_major=0.414",
+      "parents": [
+        "1_basic_info.age",
+        "1_basic_info.education_years",
+        "1_basic_info.diabetes",
+        "2_stroke_severity_course.recurrence",
+        "2_stroke_severity_course.nihss_severity",
+        "2_stroke_severity_course.hemisphere_archetype",
+        "2_stroke_severity_course.strategic_location"
+      ],
+      "expert_review_required": true,
+      "locked": true
+    },
+    "3_cognition.major_vci_pathway": {
+      "evidence_ids": [
+        "cognition.major_vci_pathway"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "PENDLEBURY2019"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "deterministic: every route to major VCI present in this profile (index stroke severity, recurrence, small-vessel disease, strategic infarct, low reserve)",
+      "parents": [
+        "3_cognition.overall_vci",
+        "2_stroke_severity_course.nihss_severity",
+        "2_stroke_severity_course.recurrence",
+        "2_stroke_severity_course.hemisphere_archetype",
+        "2_stroke_severity_course.strategic_location",
+        "1_basic_info.age",
+        "1_basic_info.education_years"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "3_cognition.domains.executive": {
+      "evidence_ids": [
+        "cognition.domain_impaired",
+        "eff.dom.major"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "LO2019"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Bernoulli impairment p=0.350 (OR logit shift) x level Categorical; VICCCS constraint for mild_vci by rejection",
+      "parents": [
+        "3_cognition.overall_vci",
+        "2_stroke_severity_course.hemisphere_archetype"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "3_cognition.domains.attention": {
+      "evidence_ids": [
+        "cognition.domain_impaired",
+        "eff.dom.major",
+        "eff.dom.right.attention"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "LO2019"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Bernoulli impairment p=0.485 (OR logit shift) x level Categorical; VICCCS constraint for mild_vci by rejection",
+      "parents": [
+        "3_cognition.overall_vci",
+        "2_stroke_severity_course.hemisphere_archetype"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "3_cognition.domains.memory": {
+      "evidence_ids": [
+        "cognition.domain_impaired",
+        "eff.dom.major"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "LO2019"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Bernoulli impairment p=0.300 (OR logit shift) x level Categorical; VICCCS constraint for mild_vci by rejection",
+      "parents": [
+        "3_cognition.overall_vci",
+        "2_stroke_severity_course.hemisphere_archetype"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "3_cognition.domains.verbal_language": {
+      "evidence_ids": [
+        "cognition.domain_impaired",
+        "eff.dom.major",
+        "eff.dom.right.verbal_language"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "LO2019"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Bernoulli impairment p=0.134 (OR logit shift) x level Categorical; VICCCS constraint for mild_vci by rejection",
+      "parents": [
+        "3_cognition.overall_vci",
+        "2_stroke_severity_course.hemisphere_archetype"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "3_cognition.domains.visuospatial": {
+      "evidence_ids": [
+        "cognition.domain_impaired",
+        "eff.dom.major",
+        "eff.dom.right.visuospatial"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "LO2019"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Bernoulli impairment p=0.673 (OR logit shift) x level Categorical; VICCCS constraint for mild_vci by rejection",
+      "parents": [
+        "3_cognition.overall_vci",
+        "2_stroke_severity_course.hemisphere_archetype"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "3_cognition.moca_total": {
+      "evidence_ids": [
+        "cognition.moca_synthesis"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "LIEW2025"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "29 - domain burden (2.5) + reserve (-1.50) + TruncatedNormal noise, clipped to mild_vci band [18, 25]",
+      "parents": [
+        "3_cognition.domains",
+        "1_basic_info.education_years",
+        "1_basic_info.age",
+        "3_cognition.overall_vci"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "3_cognition.trajectory": {
+      "evidence_ids": [
+        "cognition.trajectory",
+        "eff.traj.recurrent_declining"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "KUSEC2023"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Categorical by phase, OR shift on declining for recurrence",
+      "parents": [
+        "2_stroke_severity_course.phase",
+        "2_stroke_severity_course.recurrence"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "4_daily_life_func.need_assistance_level": {
+      "evidence_ids": [
+        "daily.need_assistance_level"
+      ],
+      "sources": [
+        "EXPERT_PRIOR"
+      ],
+      "tiers": [
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Categorical given mRS 4 and support/motor constraints",
+      "parents": [
+        "2_stroke_severity_course.mrs_current",
+        "2_stroke_severity_course.residual_physical_signs",
+        "1_basic_info.caregiver_role"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "4_daily_life_func.cognitive_iadls.money": {
+      "evidence_ids": [
+        "daily.cognitive_iadls"
+      ],
+      "sources": [
+        "EXPERT_PRIOR"
+      ],
+      "tiers": [
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Categorical given mild_vci (money/medication hierarchy & mRS shopping constraint), driver domains ['executive', 'attention', 'memory'] intact",
+      "parents": [
+        "3_cognition.overall_vci",
+        "2_stroke_severity_course.mrs_current",
+        "3_cognition.domains.executive",
+        "3_cognition.domains.attention",
+        "3_cognition.domains.memory"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "4_daily_life_func.cognitive_iadls.medication": {
+      "evidence_ids": [
+        "daily.cognitive_iadls"
+      ],
+      "sources": [
+        "EXPERT_PRIOR"
+      ],
+      "tiers": [
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Categorical given mild_vci (money/medication hierarchy & mRS shopping constraint), driver domains ['memory', 'executive'] intact",
+      "parents": [
+        "3_cognition.overall_vci",
+        "2_stroke_severity_course.mrs_current",
+        "3_cognition.domains.memory",
+        "3_cognition.domains.executive"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "4_daily_life_func.cognitive_iadls.appointments": {
+      "evidence_ids": [
+        "daily.cognitive_iadls"
+      ],
+      "sources": [
+        "EXPERT_PRIOR"
+      ],
+      "tiers": [
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Categorical given mild_vci (money/medication hierarchy & mRS shopping constraint), driver domains ['memory', 'attention'] intact",
+      "parents": [
+        "3_cognition.overall_vci",
+        "2_stroke_severity_course.mrs_current",
+        "3_cognition.domains.memory",
+        "3_cognition.domains.attention"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "4_daily_life_func.cognitive_iadls.shopping": {
+      "evidence_ids": [
+        "daily.cognitive_iadls"
+      ],
+      "sources": [
+        "EXPERT_PRIOR"
+      ],
+      "tiers": [
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Categorical given mild_vci (money/medication hierarchy & mRS shopping constraint), driver domains ['executive', 'memory', 'visuospatial'] impaired",
+      "parents": [
+        "3_cognition.overall_vci",
+        "2_stroke_severity_course.mrs_current",
+        "3_cognition.domains.executive",
+        "3_cognition.domains.memory",
+        "3_cognition.domains.visuospatial"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "4_daily_life_func.rtw_readiness": {
+      "evidence_ids": [
+        "daily.rtw_return_by_phase",
+        "eff.rtw.mrs3",
+        "eff.rtw.exec_modplus"
+      ],
+      "sources": [
+        "EDWARDS2018",
+        "EXPERT_PRIOR"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "age band -> P(retired)=0.15; working age: RTW by phase (chronic_gt_1y) with OR shifts -> P(back)=0.000; major VCI or mRS >= 4 -> not_ready",
+      "parents": [
+        "1_basic_info.age",
+        "2_stroke_severity_course.phase",
+        "2_stroke_severity_course.mrs_current",
+        "2_stroke_severity_course.subtype",
+        "2_stroke_severity_course.time_since_stroke_months",
+        "3_cognition.overall_vci",
+        "3_cognition.domains.executive",
+        "3_cognition.domains.attention",
+        "3_cognition.domains.memory"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "4_daily_life_func.mobility_and_social_change": {
+      "distribution": "free text placeholder for experts"
+    },
+    "4_daily_life_func.who_helps_and_how": {
+      "distribution": "free text placeholder for experts"
+    },
+    "5_emotion_associated.depression": {
+      "evidence_ids": [
+        "emotion.depression",
+        "eff.dep.major",
+        "eff.dep.impaired_domains",
+        "eff.dep.sev_severe"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "HACKETT2014",
+        "OZKAN2024",
+        "SVE2026",
+        "TYB_V1_AGG"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 3",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "distribution": "4-D Gaussian copula margin, P(any)=0.189 (OR logit shift on literature base, marginal-preserving delta -0.150)",
+      "parents": [
+        "3_cognition.overall_vci",
+        "3_cognition.domains",
+        "2_stroke_severity_course.nihss_severity",
+        "2_stroke_severity_course.nihss_score",
+        "2_stroke_severity_course.phase",
+        "2_stroke_severity_course.chronic_subphase"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "5_emotion_associated.anxiety": {
+      "evidence_ids": [
+        "emotion.anxiety",
+        "eff.anx.major"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "KNAPP2020",
+        "OZKAN2024",
+        "SVE2026"
+      ],
+      "tiers": [
+        "Tier 2",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "4-D Gaussian copula margin, P(any)=0.255 (OR logit shift on literature base, marginal-preserving delta -0.024)",
+      "parents": [
+        "3_cognition.overall_vci",
+        "3_cognition.domains",
+        "2_stroke_severity_course.nihss_severity",
+        "2_stroke_severity_course.nihss_score",
+        "2_stroke_severity_course.phase",
+        "2_stroke_severity_course.chronic_subphase"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "5_emotion_associated.fatigue": {
+      "evidence_ids": [
+        "emotion.fatigue",
+        "eff.fat.nihss_gt5",
+        "eff.fat.major"
+      ],
+      "sources": [
+        "CUMMING2016",
+        "EXPERT_PRIOR",
+        "OZKAN2024",
+        "TYB_CORPUS_AGG"
+      ],
+      "tiers": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ],
+      "distribution": "4-D Gaussian copula margin, P(any)=0.545 (OR logit shift on literature base, marginal-preserving delta -0.252)",
+      "parents": [
+        "3_cognition.overall_vci",
+        "3_cognition.domains",
+        "2_stroke_severity_course.nihss_severity",
+        "2_stroke_severity_course.nihss_score",
+        "2_stroke_severity_course.phase",
+        "2_stroke_severity_course.chronic_subphase"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "5_emotion_associated.sleep_disturbance": {
+      "evidence_ids": [
+        "emotion.sleep_disturbance"
+      ],
+      "sources": [
+        "HASAN2021",
+        "OZKAN2024"
+      ],
+      "tiers": [
+        "Tier 1",
+        "Tier 2"
+      ],
+      "weights": null,
+      "distribution": "4-D Gaussian copula margin, P(any)=0.359 (OR logit shift on literature base, marginal-preserving delta +0.000)",
+      "parents": [
+        "3_cognition.overall_vci",
+        "3_cognition.domains",
+        "2_stroke_severity_course.nihss_severity",
+        "2_stroke_severity_course.nihss_score",
+        "2_stroke_severity_course.phase",
+        "2_stroke_severity_course.chronic_subphase"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "5_emotion_associated.personality_or_behaviour_change": {
+      "distribution": "free text placeholder for experts"
+    },
+    "6_communication.aphasia": {
+      "evidence_ids": [
+        "comm.aphasia"
+      ],
+      "sources": [
+        "EXPERT_PRIOR"
+      ],
+      "tiers": [
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "none (no left-hemisphere lesion with language impairment)",
+      "parents": [
+        "2_stroke_severity_course.hemisphere_archetype",
+        "3_cognition.domains.verbal_language"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "6_communication.word_finding_or_repair": {
+      "evidence_ids": [
+        "comm.word_finding_or_repair"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "TYB_CORPUS_AGG"
+      ],
+      "tiers": [
+        "Tier 3",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Categorical row 'intact' (right-hemisphere non-aphasic cap applied)",
+      "parents": [
+        "3_cognition.domains.verbal_language",
+        "6_communication.aphasia",
+        "2_stroke_severity_course.hemisphere_archetype"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "6_communication.follow_up": {
+      "evidence_ids": [
+        "comm.follow_up",
+        "eff.fu.att_mild",
+        "eff.fu.att_modplus",
+        "eff.fu.language"
+      ],
+      "sources": [
+        "EXPERT_PRIOR"
+      ],
+      "tiers": [
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "OR logit shift -> P(needs_slower_or_repeated)=0.100",
+      "parents": [
+        "3_cognition.domains.attention",
+        "3_cognition.domains.verbal_language",
+        "6_communication.aphasia"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "6_communication.topic_maintenance": {
+      "evidence_ids": [
+        "comm.topic_maintenance"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "TYB_CORPUS_AGG"
+      ],
+      "tiers": [
+        "Tier 3",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "prior row 'executive_intact'",
+      "parents": [
+        "3_cognition.domains.executive"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "6_communication.conversational_stamina": {
+      "evidence_ids": [
+        "comm.conversational_stamina"
+      ],
+      "sources": [
+        "EXPERT_PRIOR"
+      ],
+      "tiers": [
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "Categorical given fatigue=marked and VCI=mild_vci",
+      "parents": [
+        "5_emotion_associated.fatigue",
+        "3_cognition.overall_vci"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "6_communication.turn_length": {
+      "evidence_ids": [
+        "comm.turn_length"
+      ],
+      "sources": [
+        "EXPERT_PRIOR",
+        "TYB_CORPUS_AGG"
+      ],
+      "tiers": [
+        "Tier 3",
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "OR logit shift on MoCA (23) and aphasia -> P(mostly_short)=0.413",
+      "parents": [
+        "3_cognition.moca_total",
+        "6_communication.aphasia"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "7_self_perception.awareness": {
+      "evidence_ids": [
+        "self.awareness",
+        "eff.aw.mood_overworried",
+        "eff.aw.major_under",
+        "eff.aw.exec_under",
+        "eff.aw.right_under"
+      ],
+      "sources": [
+        "EXPERT_PRIOR"
+      ],
+      "tiers": [
+        "Tier 4 (expert_prior, expert_review_required: true)"
+      ],
+      "weights": null,
+      "distribution": "multinomial logit (reference: accurate) with OR shifts: Categorical(accurate=0.520, underestimates=0.400)",
+      "parents": [
+        "5_emotion_associated.depression",
+        "5_emotion_associated.anxiety",
+        "3_cognition.overall_vci",
+        "3_cognition.domains.executive",
+        "2_stroke_severity_course.hemisphere_archetype"
+      ],
+      "expert_review_required": true,
+      "locked": false
+    },
+    "7_self_perception.salient_bottleneck_hints": {
+      "distribution": "deterministic rule: top 2-3 structured focus tags from blocks 4, 5, 6",
+      "parents": [
+        "4_daily_life_func",
+        "5_emotion_associated",
+        "6_communication"
+      ]
+    },
+    "7_self_perception.own_words_main_complaint": {
+      "distribution": "free text placeholder for experts"
+    },
+    "7_self_perception.biggest_worry": {
+      "distribution": "free text placeholder for experts"
+    },
+    "7_self_perception.rehab_goal": {
+      "distribution": "free text placeholder for experts"
+    },
+    "7_self_perception.strategies_in_use": {
+      "distribution": "free text placeholder for experts"
+    }
+  },
+  "validation": {
+    "gate1": "pass",
+    "gate1_local_redraws": 0,
+    "gate2": "not_run"
+  },
+  "generation": {
+    "synthetic": true,
+    "generator_version": "2.0.1",
+    "evidence_bank_version": "2.0.1",
+    "seed": 20261209,
+    "population_mode": "rehab_eligible",
+    "batch_file": "batches/quota_seed20261209.json"
+  }
+}

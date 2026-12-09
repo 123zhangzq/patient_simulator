@@ -1,0 +1,44 @@
+{
+  "config": {
+    "id": "t02",
+    "category": "hobby_recall",
+    "mode": "new_activity",
+    "max_rounds": 6,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 1. The session began with a round of introductions in which each member of the group gave a name and a hobby. Four members of <Mr> <Name>'s group said the following. Mr Yusof goes fishing from a jetty most Sunday mornings with his brother-in-law. Mrs Lau bakes, and every Chinese New Year she makes pineapple tarts for her whole block. Mr Gopal plays the harmonica, which he learnt as a boy from an uncle. Mrs Fernandez goes line dancing twice a week at her community centre and wears red boots for it. <Mr> <Name> also introduced <himself>. The therapist then went through ways of remembering new information: pay attention, link it to something you already know or care about, notice an unusual detail, make a short story of it, and repeat it. The group was told that the introductions would be checked later in the session.",
+      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place late in the two-hour morning session, more than an hour after the introductions. The conversation is spoken only: nothing is shown, written down or carried out during it.",
+      "activity": "A check of what <Mr> <Name> remembers of the other members' hobbies, led by the therapist, with practice in tying a name to a hobby.",
+      "target_skill": "Helping a participant remember the other members' names and hobbies. In TYB Session 1 the members introduce themselves with their hobbies and are encouraged to remember each other's names and any special features, and the session teaches ways of improving memory, among them linking new information to what one already knows and making a short story of it. The therapist checks what <Mr> <Name> recalls of who said which hobby, helps where <he> is stuck, and practises with <him> a link or a story for a pair that did not stay."
+    },
+    "therapist_task": {
+      "objectives": [
+        "Find out which of the four members and hobbies <Mr> <Name> remembers without help.",
+        "Where <he> is stuck, help with hints that get stronger step by step, and credit what <he> gets right.",
+        "Work out with <him> a link or a short story for one or two of the pairs that did not stay, using <his> own hobby or experience where it fits.",
+        "Later in the conversation, come back to one pair that needed help and see whether it has stayed."
+      ],
+      "reference_content_and_materials": [
+        "The four introductions. Mr Yusof: fishing from a jetty on Sunday mornings, with his brother-in-law. Mrs Lau: baking; pineapple tarts for her whole block every Chinese New Year. Mr Gopal: the harmonica, learnt as a boy from an uncle. Mrs Fernandez: line dancing twice a week at her community centre, in red boots.",
+        "Ways of remembering taught in this session, under the programme's phrase AS GOOD AS: Attention; Sorting into groups; Good linkage, which means tying something new to something already known; Acronyms; Storytelling. Then repeat, repeat, repeat.",
+        "What makes a pair stick: a link to the person's own interests, an unusual detail, a small story, and saying it aloud more than once.",
+        "Hints, from light to strong: ask what <he> remembers about the person; give the kind of hobby or the unusual detail; give the first sound of the name; say the pair and ask <him> to repeat it.",
+        "After a stroke it can take longer to bring something back. Slow is not the same as lost, so leave time before helping.",
+        "Homework for this session: remember three new people's names during the week, with a link or a story for each.",
+        "There is no worksheet or other material in this conversation."
+      ],
+      "suggested_progression": [
+        "Ask what <he> remembers of the others' hobbies, without help to begin with, and take the members one at a time. Where <he> is stuck, move up through the hints one step at a time.",
+        "Find out what <he> told the group about <his> own hobby and use it. A link to something <he> cares about holds best.",
+        "For one or two pairs that needed help, work out a link or a short story with <him>. If <he> has an idea of <his> own that works, prefer it.",
+        "A few exchanges later, come back to one pair that needed help and ask again, without a hint at first."
+      ],
+      "when_to_finish": [
+        "The four members have been gone through and at least one link or story has been made and checked again, or <he> has said that <he> cannot do more today, or <he> is tired or wants to stop. Getting the pairs right is not required. Remind <him> of the homework and close."
+      ]
+    },
+    "opening_utterance": "<Mr> <Name>, this morning everyone told us their name and a hobby. Let's see what has stayed. Whose hobby do you remember?"
+  }
+}

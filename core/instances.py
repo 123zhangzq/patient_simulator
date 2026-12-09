@@ -4,9 +4,14 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 from pathlib import Path
 
 from core.config import safe_id
+
+# The therapist is told where the conversation is cut off, in [Output & ending] of therapist.txt.
+# That sentence is the round limit. max_rounds in the manifest only repeats it.
+CUT_OFF = re.compile(r"The conversation is cut off after round (\d+)")
 
 
 def load_instances(path: str | Path, *, allow_edited_prompts: bool = False) -> list[dict]:
@@ -26,8 +31,9 @@ def load_instances(path: str | Path, *, allow_edited_prompts: bool = False) -> l
         if instance_id.casefold() in seen:
             raise ValueError(f"Duplicate instance ID: {instance_id}")
         seen.add(instance_id.casefold())
+        listed = entry.get("max_rounds")
         if (entry.get("mode") not in ("continuation", "new_activity") or not safe_id(entry.get("category"))
-                or type(entry.get("max_rounds")) is not int or entry["max_rounds"] < 1):
+                or (listed is not None and (type(listed) is not int or listed < 1))):
             raise ValueError(f"Invalid category, mode or max_rounds for {instance_id}.")
         instance = dict(entry, dataset_version=manifest["version"], modified=False)
         for role in ("therapist", "patient"):
@@ -55,5 +61,17 @@ def load_instances(path: str | Path, *, allow_edited_prompts: bool = False) -> l
         if not opening or "\n\n" in opening:
             raise ValueError(f"Expected a final opening paragraph in {instance_id}/therapist.txt.")
         instance["opening"] = opening
+        stated = CUT_OFF.findall(instance["therapist"])
+        if len(stated) > 1 or (stated and int(stated[0]) < 1):
+            raise ValueError(f"{instance_id}/therapist.txt must state one positive round limit.")
+        if stated:
+            limit = int(stated[0])
+            # An edited copy run with --allow-edited-prompts may carry a manifest that is out of date.
+            if listed is not None and listed != limit and not instance["modified"]:
+                raise ValueError(f"{instance_id}/therapist.txt tells the therapist that the conversation is cut off after round {limit}, "
+                                 f"but manifest.json lists max_rounds {listed}. The text decides: set max_rounds to {limit} or leave it out.")
+            instance["max_rounds"] = limit
+        elif listed is None:
+            raise ValueError(f"{instance_id}/therapist.txt states no round limit, so manifest.json needs max_rounds for it.")
         result.append(instance)
     return result

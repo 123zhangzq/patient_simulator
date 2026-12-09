@@ -15,14 +15,17 @@ def _write_json(path, data):
     temporary.replace(path)
 
 
-def _messages(prompt, history, speaker):
+def _messages(prompt, history, speaker, number):
     # A labeled transcript works for either participant, including the therapist
     # whose first line was fixed. Only newly spoken turns are appended here.
+    request = {"conversation": history, "next_speaker": speaker}
+    if speaker == "Therapist":
+        # The therapist paces the activity against the cut-off stated in its text, so it is told the round it speaks in.
+        # The patient is not: a real patient does not know how many rounds are left.
+        request["current_round"] = number
     return [
         {"role": "system", "content": prompt},
-        {"role": "user", "content": json.dumps({
-            "conversation": history, "next_speaker": speaker,
-        }, ensure_ascii=False)},
+        {"role": "user", "content": json.dumps(request, ensure_ascii=False)},
     ]
 
 
@@ -31,7 +34,7 @@ def _generate(model, prompt, history, speaker, generation, number):
     if "seed" in parameters:
         # Equivalent roles and turns get the same requested seed across model comparisons.
         parameters["seed"] = (parameters["seed"] + 2 * (number - 1) + int(speaker == "Patient")) % 2**32
-    reply = model.reply(_messages(prompt, history, speaker), generation=parameters)
+    reply = model.reply(_messages(prompt, history, speaker, number), generation=parameters)
     content = reply["content"].strip()
     closing = speaker == "Therapist" and content.splitlines()[-1:] == ["[END_SESSION]"]
     if closing:
@@ -55,7 +58,10 @@ def _session(folder, instance, therapist, patient, generation, repeat, info, run
     info.update(status="running", repeat=repeat, completed_rounds=0, max_rounds=instance["max_rounds"],
                 generation=generation, therapist_sha256=instance["therapist_sha256"],
                 patient_sha256=instance["patient_sha256"], dataset_version=instance["dataset_version"],
-                mode=instance["mode"], modified=instance.get("modified", False))
+                mode=instance["mode"], modified=instance.get("modified", False), method=instance.get("method"))
+    if "patient_before_method_sha256" in instance:
+        # patient_sha256 is the text sent to the model; this one is the dataset's text the method started from.
+        info["patient_before_method_sha256"] = instance["patient_before_method_sha256"]
     meta_path = folder / "metadata.json"
     _write_json(meta_path, info)
     try:
@@ -112,13 +118,17 @@ def run(config, instances):
     output = Path(options["output_dir"]) / stamp
     output.mkdir(parents=True, exist_ok=False)
     print(f"Experiment output directory: {output}", flush=True)
+    # One run uses one prompting method, or none: the instances carry its record (see core/methods.py).
+    methods = [instance.get("method") for instance in instances]
+    if any(method != methods[0] for method in methods):
+        raise ValueError("The instances of one run must all use the same method.")
     # Only record public model settings, never credentials or request headers.
     public_fields = ("provider", "model_id", "revision", "dtype", "max_context_tokens")
     meta = {"status": "running", "roles": roles, "models": {
         alias: {k: models[alias][k] for k in public_fields if k in models[alias]}
         for alias in (roles["therapist"], *roles["patients"])},
         "instances": [item["id"] for item in instances], "repeats": options["repeats"],
-        "generation": options["generation"], "completed_sessions": 0}
+        "generation": options["generation"], "method": methods[0] if methods else None, "completed_sessions": 0}
     batch_path = output / "batch_metadata.json"
     run_usage = []
     _write_json(batch_path, meta)
@@ -128,6 +138,10 @@ def run(config, instances):
             directory.mkdir(parents=True)
             for role in ("therapist", "patient"):
                 (directory / f"{role}.txt").write_bytes(instance[role].encode("utf-8"))
+            if "patient_before_method" in instance:
+                # patient.txt holds what the patient model was sent. This file holds the instance's own text,
+                # which is what the judge reads whatever the method.
+                (directory / "patient_before_method.txt").write_bytes(instance["patient_before_method"].encode("utf-8"))
         therapist_spec = models[roles["therapist"]]
         therapist = load_provider(therapist_spec)
         for alias in roles["patients"]:

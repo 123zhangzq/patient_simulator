@@ -17,6 +17,8 @@ def main(argv=None):
     parser.add_argument("--instance", action="append", metavar="ID", help="Run this instance; repeat to select multiple.")
     parser.add_argument("--therapist", metavar="MODEL", help="Therapist model alias from config.json.")
     parser.add_argument("--patient", action="append", metavar="MODEL", help="Patient model alias; repeat to compare multiple.")
+    parser.add_argument("--method", metavar="NAME", help="Prompting method from methods/ for the patient side. "
+                        "Without it the instances run as they are (direct prompt).")
     parser.add_argument("--rounds", type=int, help="Override the maximum new rounds for this run.")
     parser.add_argument("--seed", type=int, help="Override the sampling seed.")
     parser.add_argument("--allow-edited-prompts", action="store_true", help="Run locally modified prompt text and record its actual hash.")
@@ -48,12 +50,22 @@ def main(argv=None):
                 parser.error("--rounds must be positive.")
             for i in instances:
                 i["max_rounds"] = args.rounds
+        method = None
+        if args.method is not None:
+            # Applied after loading, so the dataset is still checked against its manifest and is not changed.
+            from core.methods import apply_method, load_method
+            loaded = load_method(args.method)
+            method = loaded["record"]
+            instances = apply_method(loaded, instances)
         if args.list_instances:
             for i in instances:
                 print(f"{i['id']}\t{i['category']}\t{i['mode']}\tup to {i['max_rounds']} rounds")
             return
         if args.dry_run:
-            print(json.dumps({"roles": roles, "run": config["run"], "instances": instances}, indent=2, ensure_ascii=False))
+            # The patient text shown is the one that would be sent. The text it was made from is in the dataset.
+            shown = [{k: v for k, v in i.items() if k != "patient_before_method"} for i in instances]
+            print(json.dumps({"roles": roles, "run": config["run"], "method": method, "instances": shown},
+                             indent=2, ensure_ascii=False))
             return
         if any(config["models"][alias]["provider"] == "openrouter" for alias in [roles["therapist"], *roles["patients"]]):
             try:

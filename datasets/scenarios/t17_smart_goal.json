@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "t17",
+    "category": "smart_goal",
+    "mode": "new_activity",
+    "max_rounds": 9,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 5, on planning and organisation. Earlier in the session the therapist explained the steps of goal management and what makes a goal SMART: specific, measurable, achievable, realistic or relevant, and timed. Each participant now works on a goal of their own, and the homework is to write down one SMART goal for the week and share it at the next session. In Session 1 every participant wrote down three recovery goals for the programme.",
+      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place in the second half of the two-hour morning session, after the tea break. The conversation is spoken only: nothing is shown, written down or carried out during it.",
+      "activity": "SMART goal-setting, led by the therapist. The therapist helps <Mr> <Name> choose one goal of <his> own and work it into a plan for the coming week or weeks.",
+      "target_skill": "Guiding a participant through setting a SMART goal. TYB Session 5 teaches the steps of goal management and SMART goals; in its activity each participant talks about what makes setting goals hard and what helps them manage goals, then uses SMART to set a goal of their own (the session's aim: \"SMART Plan, Organised Brain\"). The therapist helps <Mr> <Name> choose a goal that matters to <him> and make it specific, measurable, achievable, realistic and timed, with small first steps."
+    },
+    "therapist_task": {
+      "objectives": [
+        "Find out, in <Mr> <Name>'s own words, which goal matters to <him> now and why.",
+        "Help <him> shape it into a SMART goal for the coming week or weeks: what exactly <he> will do, how <he> will know it is going well, whether it fits <his> present circumstances, and by when.",
+        "Help <him> break it into small first steps and think about what could get in the way. <He> should finish with a goal that <he> can state <himself> and considers manageable."
+      ],
+      "reference_content_and_materials": [
+        "SMART, as taught in the programme. Specific: say exactly what the goal is and divide it into smaller steps or sub-goals; useful prompts are What? Where? How? Measurable: a measure gives feedback on progress towards the goal. Achievable: consider the person's present circumstances, for example weakness on one side of the body before setting a physical goal. Realistic or relevant: challenging yet attainable with the resources and time available; realistic goals build confidence. Timed: a time frame that is challenging but realistic.",
+        "Steps for goal management, taught earlier in this session. Stop and ask \"what are my goals today?\" Define the main task. List the steps. Write the steps down, using a diary or planner. Do it, one activity at a time. Check: \"am I doing what I planned to do?\"",
+        "Homework for this session: write down one SMART goal for the week and share it at the next session.",
+        "There is no worksheet or other material in this conversation."
+      ],
+      "suggested_progression": [
+        "Start from what <he> wants to work towards and what it means to <him>. Work with the goal <he> brings; it stays <his> own, in <his> words. Find out where things stand now and what <he> has already tried before suggesting anything.",
+        "Before you start shaping the goal, find out what <he> remembers of SMART from earlier in the session. Keep this to a quick check, not a quiz on the letters: help with a hint if needed, then fill in what is missing in a sentence or two.",
+        "Work the goal into something usable: what <he> will do, when and how often, what makes it manageable for <him>, and how <he> could tell how it went. Use SMART as a planning aid, not a script: follow what is still unclear rather than a fixed order.",
+        "Agree small first steps and one or two things that could get in the way. Ask <him> to say the goal in <his> own words."
+      ],
+      "when_to_finish": [
+        "<He> has a goal and first steps that <he> considers useful and manageable and has put into <his> own words, or <he> has given a reason to leave the plan open, or <he> is tired or wants to stop. A fully specified goal is not required. Remind <him> of the homework and close."
+      ]
+    },
+    "opening_utterance": "<Mr> <Name>, we've just gone through what makes a goal SMART. Now let's work on a goal of your own. What is one thing you'd like to work towards?"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "config": {
+    "id": "t34",
+    "category": "pacing",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 4, on attention. The therapist has gone through tips for better focus, among them choosing the best time of day for demanding tasks, doing one thing at a time, and knowing one's limits and taking regular short breaks. She has also talked about tiredness after a stroke: it is common, and people often swing between doing too much on a good day and being able to do very little afterwards. Each participant now looks at how to pace one of their own activities.",
+      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place in the second half of the two-hour morning session, after the tea break. The conversation is spoken only: nothing is shown, written down or carried out during it.",
+      "activity": "Working out how to pace one activity, led by the therapist.",
+      "target_skill": "Helping a participant pace an activity around their tiredness. TYB Session 4 teaches practical tips for better focus, among them doing demanding tasks at one's best time of day, breaking a task into smaller parts, knowing one's limits and taking regular short breaks, and asks the participants to set daily goals for \"Better Focus, Sharper Brain\". The therapist helps <Mr> <Name> notice <his> own early signs of tiredness and plan one activity around them: when to do it, how to split it, where the rests go and how to build up."
+    },
+    "therapist_task": {
+      "objectives": [
+        "Find out how tiredness shows up for <Mr> <Name>: when it comes, what it stops <him> doing, and what <he> does about it now.",
+        "Help <him> pick out <his> own early signs, the ones that come before <he> has to stop.",
+        "Choose one activity with <him> and work out how to pace it: how to split it, where the rests go, and how to build up."
+      ],
+      "reference_content_and_materials": [
+        "Tiredness after a stroke is common, including after a mild stroke, and its cause is not fully understood.",
+        "The usual trap is doing too much on a good day and then being unable to do anything the next. Doing very little for a long time does not help either.",
+        "Pacing: break a task into parts, put in regular rests, and notice how each activity leaves one feeling.",
+        "Building up: start low and increase the amount or the frequency gradually, at a rate that is manageable.",
+        "From the focus tips taught in this session: put demanding tasks at the time of day when energy is highest; do one thing at a time; take short breaks, for example for a drink, a snack or a short walk; do not take on demanding tasks when tired, hungry, unwell or upset.",
+        "Good sleep habits and relaxation help with tiredness too.",
+        "Tiredness that is extreme or getting worse, or any new symptom, is for the doctor.",
+        "Homework for this session: try the pacing plan for the one activity and notice how it goes.",
+        "There is no worksheet or other material in this conversation."
+      ],
+      "suggested_progression": [
+        "Ask how tiredness shows up for <him> and get a recent example of a day when it stopped <him>.",
+        "Find out what <he> does when it comes and what <he> noticed just before, and help <him> name one or two early signs.",
+        "Choose one activity that matters to <him> and plan it in parts with rests, starting from what <he> already does.",
+        "Agree how <he> will build up and how <he> will tell whether the plan is working."
+      ],
+      "when_to_finish": [
+        "<He> can name at least one early sign and has a pacing plan for one activity that <he> is willing to try, or has given a reason to leave it open, or <he> is tired or wants to stop. Remind <him> of the homework and close."
+      ]
+    },
+    "opening_utterance": "<Mr> <Name>, we've been talking about tiredness after a stroke. How does it show up for you?"
+  }
+}

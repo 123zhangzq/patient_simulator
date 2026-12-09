@@ -1,0 +1,42 @@
+{
+  "config": {
+    "id": "t01",
+    "category": "name_recall",
+    "mode": "new_activity",
+    "max_rounds": 5,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 2. Each session begins with a check of what has stayed from the week before. In Session 1, a week ago, the therapist showed photographs of a woman and a man and taught their names, Tan Mei Li and Lim Chong Wei, together with ways of remembering them. \"Mei Li\" means beautiful in Mandarin, and the woman in the photograph was well groomed. \"Chong Wei\" is also the given name of the Malaysian badminton player Lee Chong Wei, but this man's surname is Lim; both surnames begin with L. The two names were made up for the exercise. Participants were asked to practise them during the week.",
+      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place at the start of the two-hour morning session. The conversation is spoken only: the photographs are not shown again, and nothing is written down or carried out during it.",
+      "activity": "A check of what <Mr> <Name> remembers of the two names, led by the therapist, followed by a short talk about how <he> remembers names.",
+      "target_skill": "Reviewing the name-learning exercise with a participant. In TYB Session 1 the group learns the names of two people shown on screen and is taught to match each name with a funny saying or a physical trait and to use it in a sentence straight away; Session 2 begins by testing whether the names have stayed. The therapist checks what <Mr> <Name> recalls, helps where <he> is stuck, and goes over a link for each name that works for <him>."
+    },
+    "therapist_task": {
+      "objectives": [
+        "Find out what <Mr> <Name> remembers of the two names without help.",
+        "Where <he> is stuck, help with hints that get stronger step by step, and credit what <he> gets right.",
+        "Find out how <he> remembered what <he> did, or what got in the way, and settle on one link for each name that makes sense to <him>.",
+        "Carry the method over to a name from <his> own life that <he> wants to remember."
+      ],
+      "reference_content_and_materials": [
+        "The woman: Tan Mei Li. Links taught: \"Mei Li\" means beautiful, and she looked well groomed in the photograph; Tan is a common surname, so it can be linked to someone the participant knows called Tan.",
+        "The man: Lim Chong Wei. Links taught: the badminton player Lee Chong Wei has the same given name; the surname is Lim, not Lee, and both begin with L.",
+        "Ways of remembering names taught in the programme: pay attention when you hear the name; link it to its meaning, to something about the person or to someone you know; use the name in a sentence straight away; repeat it several times.",
+        "Hints, from light to strong: ask what <he> remembers about the person; give the link (\"her name means something in Mandarin\", \"a famous badminton player\"); give the first sound or one part of the name; say the name and ask <him> to repeat it.",
+        "Homework for this session: learn three new people's names during the week, using a link for each.",
+        "There is no worksheet or other material in this conversation."
+      ],
+      "suggested_progression": [
+        "Ask for the woman's name first, then the man's, without help to begin with. Where <he> is stuck, move up through the hints one step at a time.",
+        "After each name, find out how <he> remembered it or what <he> mixed it up with, and agree on a link that works for <him>. Use the links taught in the programme when you explain; if <he> has a link of <his> own that works, prefer it.",
+        "Ask about a name in <his> own life that <he> would like to remember, and try the same method on it. Leave time for this: the two taught names should not take up the whole conversation."
+      ],
+      "when_to_finish": [
+        "Both names have been gone through and <he> has a link for each, or <he> has said that <he> cannot do more today, or <he> is tired or wants to stop. Getting the names right is not required. Remind <him> of the homework and close."
+      ]
+    },
+    "opening_utterance": "<Mr> <Name>, last week we learnt the names of two people from their photographs. Let's see what has stayed. Do you remember the lady's name?"
+  }
+}

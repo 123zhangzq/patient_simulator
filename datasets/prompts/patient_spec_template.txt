@@ -1,0 +1,37 @@
+# 1 System prompt
+
+{{patient_system_prompt}}
+
+# 2 Scenario for patient
+
+## 2.1 Scenario info (also given to the therapist)
+
+[Programme & session]
+{{scenario.scenario_info_shared.programme_and_session}}
+
+[Setting & format]
+{{scenario.scenario_info_shared.setting_and_format}}
+
+[Activity]
+{{scenario.scenario_info_shared.activity}}
+
+[Target skill]
+{{scenario.scenario_info_shared.target_skill}}
+
+# 3 Patient profile
+
+{{patient_profile_intro}}
+
+{{profile.shared (also given to the therapist)}}
+
+{{profile.own (given only to you)}}
+
+# 4 Patient rules
+
+[General rules]
+{{patient_rules}}
+
+# 5 Session
+
+[Output]
+{{patient_output}}

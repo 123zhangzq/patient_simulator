@@ -1,0 +1,41 @@
+{
+  "config": {
+    "id": "t28",
+    "category": "pleasant_activities",
+    "mode": "new_activity",
+    "max_rounds": 9,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 3, on mood and stress. The therapist has explained how stress, worry and low mood affect thinking and memory, and how what a person does affects how they feel: doing more of the things one enjoys, alone or with other people, lifts mood. Each participant now picks one enjoyable activity for the coming week. The homework is to set one goal for the week for managing mood or stress.",
+      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place in the second half of the two-hour morning session, after the tea break. The conversation is spoken only: nothing is shown, written down or carried out during it.",
+      "activity": "Planning one enjoyable activity for the coming week, led by the therapist.",
+      "target_skill": "Helping a participant schedule an enjoyable activity to lift mood. TYB Session 3 teaches that low mood can be managed by doing more of the things one enjoys, such as socialising, walking or listening to music, and asks each participant to schedule an activity they enjoy and to set a goal for \"Better Mood, Sharper Brain\". The therapist finds out what <Mr> <Name> enjoys or used to enjoy and what has got in the way, and helps <him> fix one activity for the coming week: what, when and with whom."
+    },
+    "therapist_task": {
+      "objectives": [
+        "Find out what <Mr> <Name> does now that <he> enjoys, and how <his> mood has been.",
+        "Find out what <he> used to enjoy and what has stopped <him>.",
+        "Help <him> settle on one enjoyable activity for this week that fits what <he> can do now: what it is, when, with whom, and how <he> will tell whether it did <him> good."
+      ],
+      "reference_content_and_materials": [
+        "What the programme teaches about low mood: it helps to seek support from family and friends and to do more pleasurable activities, such as meeting people, walking and listening to music. These have been shown to improve mood. Exercise that the person enjoys helps as well.",
+        "Other things that lift mood: time for hobbies and interests, being outdoors and in daylight, and a break from the usual routine.",
+        "Keep the activity small enough to manage, and balance it against tiredness. An activity that is new keeps the mind active.",
+        "If low mood has lasted for more than two weeks, the programme's advice is to talk to the doctor.",
+        "Homework for this session: set one goal for the week for managing mood or stress, and share it at the next session.",
+        "There is no worksheet or other material in this conversation."
+      ],
+      "suggested_progression": [
+        "Start from what <he> does now and how <his> days go, then ask what <he> used to enjoy.",
+        "Find out what stopped each thing, and which of them <he> misses most.",
+        "Help <him> choose one, in a form that fits <his> present abilities, and fix what, when and with whom. If nothing comes to <his> mind, offer one or two possibilities drawn from what <he> has told you."
+      ],
+      "when_to_finish": [
+        "<He> has one activity fixed for the week that <he> is willing to try, or has given a reason to leave it open, or <he> is tired or wants to stop. Remind <him> of the homework and close."
+      ]
+    },
+    "opening_utterance": "<Mr> <Name>, we've been talking about how what we do changes how we feel. What do you do these days that you enjoy?"
+  }
+}

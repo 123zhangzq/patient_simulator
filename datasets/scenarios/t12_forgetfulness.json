@@ -1,0 +1,45 @@
+{
+  "config": {
+    "id": "t12",
+    "category": "forgetfulness",
+    "mode": "new_activity",
+    "max_rounds": 6,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 1, on memory and thinking difficulties after stroke. The therapist has just described the changes that are common after a stroke: taking longer to think and to answer, forgetting what one has been told, trouble finding words, and trouble doing two things at once. She has also described how these differ from the ordinary changes of getting older, and how memory works in three steps. Participants are now asked about their own experience.",
+      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place in the first half of the two-hour morning session, before the tea break. The conversation is spoken only: nothing is shown, written down or carried out during it.",
+      "activity": "A talk about <Mr> <Name>'s own experience of forgetting since the stroke, led by the therapist.",
+      "target_skill": "Talking with a participant about their memory difficulties since the stroke. The aims of TYB Session 1 include recognising the memory and thinking difficulties that follow a stroke and telling them apart from the normal changes of ageing; after explaining them, the therapist asks the participants about their own experience and how it affects their recovery. The therapist draws out <Mr> <Name>'s own examples of forgetting, relates them in plain words to what the programme describes, and talks with <him> about one way of coping."
+    },
+    "therapist_task": {
+      "objectives": [
+        "Get one or two concrete, recent examples of what <Mr> <Name> forgets and what happens then.",
+        "Find out what <he> makes of it and what worries <him>.",
+        "Explain what applies to <his> examples in plain words, and answer <his> questions honestly.",
+        "Agree one thing to try this week for one of the examples."
+      ],
+      "reference_content_and_materials": [
+        "Changes that are common after a stroke, as taught in this session. Thinking is slower: it takes longer to work through information and to answer. Remembering what one has been told is harder, for example when and how to take medicines. Finding the right word can be hard. Concentrating on two things at once is hard, so one task at a time works better.",
+        "The three steps of memory. The senses take something in. Working memory holds it for a short time; it is small, and what is not attended to is easily lost. Long-term memory stores it until it is needed. Much everyday forgetting is that the thing never got in because attention was elsewhere, or that it is stored but slow to come back.",
+        "Ordinary changes with age: sometimes forgetting a name or an appointment and recalling it later, mislaying things but being able to retrace one's steps, now and then not finding the right word. Older adults can still learn new things and form new memories.",
+        "The brain can change and reorganise after a stroke and can make up for some lost function. Depending on the stroke, some difficulties may not go away completely. Do not promise.",
+        "Ways of helping memory taught in the programme: pay attention and cut down distractions; sort things into groups; link the new to something known; make an acronym or a short story; repeat. Practical aids: a pillbox labelled with the days and times, a fixed place for things, written notes.",
+        "Dementia is a different matter from the effects of a stroke. You can say that slow or patchy recall after a stroke is common and is not by itself dementia. Whether <Mr> <Name> has dementia, and what <his> own outlook is, are questions for <his> doctor.",
+        "Homework for this session: set one simple memory task for each day, and use one of the memory strategies daily.",
+        "There is no worksheet or other material in this conversation."
+      ],
+      "suggested_progression": [
+        "Start from <his> own experience and ask for a recent example before explaining anything.",
+        "Find out what <he> thinks is going on and what worries <him> most.",
+        "Explain the part of the session's content that fits <his> examples, a little at a time, and check what <he> has taken from it.",
+        "Choose one example with <him> and settle on one way of dealing with it this week, building on anything <he> already does."
+      ],
+      "when_to_finish": [
+        "<He> has an explanation that makes sense to <him> and one thing to try this week, or <he> is tired or wants to stop. Remind <him> of the homework and close."
+      ]
+    },
+    "opening_utterance": "<Mr> <Name>, we've just been through the memory and thinking changes that can follow a stroke. What has it been like for you?"
+  }
+}

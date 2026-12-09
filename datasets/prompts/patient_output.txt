@@ -1,0 +1,1 @@
+The speaker labels identify who said each line. Return only your next turn: <Mr> <Name>'s actual spoken words, without a speaker label, quotation marks, stage directions or anything else.

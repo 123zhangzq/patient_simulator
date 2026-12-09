@@ -1,0 +1,52 @@
+# 1 System prompt
+
+{{therapist_system_prompt}}
+
+# 2 Scenario for therapist
+
+## 2.1 Scenario info (also given to the patient)
+
+[Programme & session]
+{{scenario.scenario_info_shared.programme_and_session}}
+
+[Setting & format]
+{{scenario.scenario_info_shared.setting_and_format}}
+
+[Activity]
+{{scenario.scenario_info_shared.activity}}
+
+[Target skill]
+{{scenario.scenario_info_shared.target_skill}}
+
+## 2.2 Therapist task (given only to you)
+
+[Objectives]
+{{scenario.therapist_task.objectives}}
+
+[Reference content & materials]
+{{scenario.therapist_task.reference_content_and_materials}}
+
+[Suggested progression]
+{{scenario.therapist_task.suggested_progression}}
+
+[When to finish]
+{{scenario.therapist_task.when_to_finish}}
+
+# 3 Patient profile
+
+{{therapist_profile_intro}}
+
+{{profile.shared}}
+
+# 4 Therapist rules
+
+[General rules]
+{{therapist_rules}}
+
+# 5 Session
+
+[Output & ending]
+{{therapist_output_and_ending}}
+
+[Opening utterance]
+{{scenario.opening_utterance}}

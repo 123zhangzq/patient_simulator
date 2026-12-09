@@ -6,6 +6,7 @@ from datetime import datetime, timezone
 import hashlib
 import json
 from pathlib import Path
+import re
 import sys
 
 # Allow invocation as either python evaluation/evaluate.py or python -m evaluation.evaluate.
@@ -18,6 +19,22 @@ from core.usage import print_usage, usage_report
 
 # Questionnaire v1.0 item order: A1–A5 authenticity, B1–B5 training utility.
 ITEMS = ("A1", "A2", "A3", "A4", "A5", "B1", "B2", "B3", "B4", "B5")
+# Besides the dialogue the judge is given two modules of the texts, whatever prompting method the run used: the scenario
+# as the therapist text has it (module 2: the scenario info both sides were given, then the therapist's task) and the
+# patient profile as the instance's own patient text has it (module 3, all seven parts). The other modules (system
+# prompt, rules, session) tell a model how to play its part. No questionnaire statement is about them, and they are what
+# a prompting method changes, so the judge is not given them. A human rater is shown the same two modules.
+JUDGE_MATERIAL = {"scenario": ("therapist", "# 2 Scenario for therapist"),
+                  "patient_profile": ("patient", "# 3 Patient profile")}
+MODULE = re.compile(r"(?ms)^(# \d [^\n]*)\n.*?(?=^# \d |\Z)")
+
+
+def module(text, heading):
+    """One numbered module of a role text, heading included."""
+    found = [m.group(0) for m in MODULE.finditer(text) if m.group(1) == heading]
+    if len(found) != 1:
+        raise ValueError(f"needs one '{heading}' module, which the judge is given")
+    return found[0].rstrip() + "\n"
 
 
 def select_sessions(path):
@@ -45,17 +62,29 @@ def select_sessions(path):
 
 
 def session_input(batch, folder, meta):
-    """Read the two frozen prompts and only the public fields of the dialogue."""
+    """Read what the judge is given: two modules of the frozen texts and only the public fields of the dialogue."""
     instance = folder.parent.name
     if meta["instance"] != instance:
         raise ValueError(f"Instance in metadata disagrees with folder {folder}.")
     payload = {}
-    for role in ("patient", "therapist"):
-        file = batch / "inputs" / instance / f"{role}.txt"
+    for key, (role, heading) in JUDGE_MATERIAL.items():
+        file, digest = batch / "inputs" / instance / f"{role}.txt", meta[f"{role}_sha256"]
+        if role == "patient" and meta.get("method"):
+            # A prompting method changes what the patient model is told, not who the patient is. The profile is read
+            # from the instance's own patient text, which a run with a method keeps beside the text it sent, so that
+            # the ratings of every method and of the direct prompt rest on the same material.
+            file, digest = file.with_name("patient_before_method.txt"), meta["patient_before_method_sha256"]
         data = file.read_bytes()
-        if hashlib.sha256(data).hexdigest() != meta[f"{role}_sha256"]:
+        if hashlib.sha256(data).hexdigest() != digest:
             raise ValueError(f"Input snapshot does not match the session metadata: {file}")
-        payload[f"{role}_brief"] = data.decode("utf-8")
+        text = data.decode("utf-8")
+        if "\n[Earlier conversation]\n" in text:
+            # No instance of the dataset has one. It would be part of the conversation, and neither module holds it.
+            raise ValueError(f"{file} supplies an earlier conversation, which the judge's input has no place for.")
+        try:
+            payload[key] = module(text, heading)
+        except ValueError as exc:
+            raise ValueError(f"{file} {exc}.") from None
     turns = []
     raw = (folder / "dialogue.jsonl").read_bytes()
     for index, line in enumerate(raw.decode("utf-8").splitlines()):
@@ -78,8 +107,16 @@ def parse_rating(text, round_count):
     if len(lines) >= 3 and lines[0].lower() in ("```json", "```") and lines[-1] == "```":
         text = "\n".join(lines[1:-1])
     reply = json.loads(text)
-    if not isinstance(reply, dict) or set(reply) != {"ratings"} or not isinstance(reply["ratings"], dict):
-        raise ValueError("Expected a JSON object holding one ratings object.")
+    if (not isinstance(reply, dict) or set(reply) != {"profile_conflicts", "ratings"}
+            or not isinstance(reply["ratings"], dict) or not isinstance(reply["profile_conflicts"], list)):
+        raise ValueError("Expected a JSON object holding a profile_conflicts list and a ratings object.")
+    conflicts = reply["profile_conflicts"]
+    for entry in conflicts:
+        if (not isinstance(entry, dict) or set(entry) != {"rounds", "profile", "reply"}
+                or not all(isinstance(entry[k], str) and entry[k].strip() for k in ("profile", "reply"))
+                or not isinstance(entry["rounds"], list) or not entry["rounds"]
+                or any(type(r) is not int or not 1 <= r <= round_count for r in entry["rounds"])):
+            raise ValueError("profile_conflicts: each entry needs rounds in this dialogue, profile, and reply.")
     ratings = reply["ratings"]
     if set(ratings) != set(ITEMS):
         raise ValueError("ratings must cover exactly the items A1–A5 and B1–B5.")
@@ -94,7 +131,8 @@ def parse_rating(text, round_count):
                 or any(type(r) is not int or not 1 <= r <= round_count for r in rounds)
                 or len(rounds) != len(set(rounds))):
             raise ValueError(f"{item}: evidence_rounds must cite distinct rounds in this dialogue.")
-    return {"ratings": {item: ratings[item] for item in ITEMS}}
+    # How far a listed conflict lowers a score is the judge's decision. Nothing here limits the scores.
+    return {"profile_conflicts": conflicts, "ratings": {item: ratings[item] for item in ITEMS}}
 
 
 def evaluate(config, batch, sessions, prompt, dry_run):
@@ -120,6 +158,8 @@ def evaluate(config, batch, sessions, prompt, dry_run):
     print(f"Evaluation output directory: {out}", flush=True)
     (out / "judge_prompt.txt").write_bytes(prompt.encode("utf-8"))
     settings = {"judge": alias, "provider": spec["provider"], "model_id": spec["model_id"],
+                "judge_input": "module 2 of the therapist text (scenario), "
+                               "module 3 of the instance's patient text (patient profile), dialogue",
                 "generation": generation, "sessions": [s.relative_to(batch).as_posix() for s, _ in sessions]}
     (out / "metadata.json").write_text(json.dumps(settings, indent=2) + "\n", encoding="utf-8")
     failures = 0
@@ -145,7 +185,8 @@ def evaluate(config, batch, sessions, prompt, dry_run):
                 log.write(json.dumps(result, ensure_ascii=False) + "\n")
                 log.flush()
                 if result["status"] == "completed":
-                    print(f"{session}: " + " ".join(f"{i}={result['ratings'][i]['score']}" for i in ITEMS))
+                    print(f"{session}: " + " ".join(f"{i}={result['ratings'][i]['score']}" for i in ITEMS)
+                          + f" | profile conflicts: {len(result['profile_conflicts'])}")
                 else:
                     print(f"{session}: {result['status']}")
     finally:

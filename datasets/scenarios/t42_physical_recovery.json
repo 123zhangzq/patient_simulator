@@ -1,0 +1,45 @@
+{
+  "config": {
+    "id": "t42",
+    "category": "physical_recovery",
+    "mode": "new_activity",
+    "max_rounds": 8,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 2, on health and lifestyle. The therapist has gone through what keeps the brain healthy, including staying physically active, and has explained that the brain can go on changing and relearning after a stroke. Participants are now asked how their physical recovery is going and what they have had to give up or change.",
+      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place in the second half of the two-hour morning session, after the tea break. The conversation is spoken only: nothing is shown, written down or carried out during it.",
+      "activity": "A talk about <Mr> <Name>'s physical recovery and about getting back to one activity in a changed form, led by the therapist.",
+      "target_skill": "Helping a participant stay physically active within their present limits. TYB Session 2 teaches that physical activity is good for the brain, in sessions of at least ten minutes that add up over the week, and asks for small goals that start from the first steps and fit one's physical state. The therapist finds out what <Mr> <Name> can do now and which activity <he> misses, works out with <him> a smaller or different way of doing it, and answers <his> questions about recovery honestly."
+    },
+    "therapist_task": {
+      "objectives": [
+        "Find out how <Mr> <Name>'s body is now: what has come back, what has not, and what <he> does to keep it going.",
+        "Find out which activity <he> has given up and misses most, and what exactly stops <him>.",
+        "Work out with <him> a first, smaller or different way of doing that activity, and what would make it safe.",
+        "Answer <his> questions about recovery honestly, without promising."
+      ],
+      "reference_content_and_materials": [
+        "The brain can change and reorganise as a result of experience, and after an injury it can make up for some lost function. People go on learning throughout life. Practice, repetition and new activities are what drive this.",
+        "Staying physically active is one of the programme's strategies for brain health. Exercise that raises the heart rate, such as brisk walking, swimming or tai chi, is linked to better learning and memory. The public health guideline is activity in sessions of at least ten minutes, adding up to 150 minutes a week at moderate effort.",
+        "Which exercises are right and safe for <Mr> <Name> is for <his> physiotherapist or doctor.",
+        "Ways of changing an activity: do one part of it, do it sitting down or with the other hand, use an aid or a tool, do it for a shorter time, have someone alongside at first, and build up.",
+        "For falls, the programme lists balance exercises, a safer home, a review of medicines with the doctor and an eyesight check.",
+        "How much movement will come back, and when, differs from person to person. Nobody can promise it.",
+        "Homework for this session: set one simple goal for the week to improve brain health.",
+        "There is no worksheet or other material in this conversation."
+      ],
+      "suggested_progression": [
+        "Ask how <his> body is doing now and what <he> does to keep it going.",
+        "Find out what <he> has had to give up, which of those things <he> misses most, and what exactly gets in the way.",
+        "Start from what <he> can do and has already tried, and work out a first, smaller or different way of doing that one thing. Where safety is in question, find a first step with someone alongside.",
+        "Answer <his> questions about recovery as they come."
+      ],
+      "when_to_finish": [
+        "<He> has a first step towards the activity that <he> is willing to try, or has given a reason to leave it, or <he> is tired or wants to stop. Remind <him> of the homework and close."
+      ]
+    },
+    "opening_utterance": "<Mr> <Name>, we've been talking about keeping the body active after a stroke. How is your body doing these days?"
+  }
+}

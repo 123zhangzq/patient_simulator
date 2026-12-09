@@ -1,0 +1,8 @@
+{
+  "name": "sp_guidance",
+  "label": "SP guidance",
+  "version": "0.1",
+  "type": "patient_rules",
+  "rules_file": "patient_rules.txt",
+  "description": "Guidance on being a standardized patient: what the practice conversation is for, whose work the target skill is, how the difficulties in the profile show in the conversation, replying to what the therapist has just done, and leaving the lead to the therapist. It is followed by a description of how participants of this programme talk in its sessions. The text replaces the body of '# 4 Patient rules' in the patient text."
+}

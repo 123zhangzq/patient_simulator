@@ -1,0 +1,42 @@
+{
+  "config": {
+    "id": "t56",
+    "category": "support_services",
+    "mode": "new_activity",
+    "max_rounds": 10,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 2, on health and lifestyle. The therapist has gone through what keeps the brain healthy, including staying socially active, and has mentioned that there are activities and support in the community for people who have had a stroke. Participants are now asked what support they have and what they would like.",
+      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place in the second half of the two-hour morning session, after the tea break. The conversation is spoken only: nothing is shown, written down or carried out during it.",
+      "activity": "A talk about the support and activities <Mr> <Name> would like outside the programme, led by the therapist.",
+      "target_skill": "Helping a participant find activities and support outside the programme. TYB Session 2 teaches that staying socially active is good for the brain, through meaningful activities, volunteering and the social programmes found at community centres and seniors' clubs. The therapist finds out how <Mr> <Name> spends <his> week, what <he> is missing and what holds <him> back, describes the kinds of activity and support that could fit, and agrees a first step."
+    },
+    "therapist_task": {
+      "objectives": [
+        "Find out how <Mr> <Name> spends <his> week: who <he> sees, what <he> does, and what support <he> has.",
+        "Find out what <he> would like more of, and what holds <him> back.",
+        "Describe the kinds of support that fit what <he> wants, and agree a first step."
+      ],
+      "reference_content_and_materials": [
+        "Being socially active is one of the programme's strategies for brain health: meaningful activities, volunteering, and social programmes in the community.",
+        "Kinds of support that exist: social and exercise programmes at community centres and seniors' clubs; day rehabilitation with therapists; day centres that offer activities, meals and company and that bring people home in the evening; support groups where people who have had a stroke meet; help with transport for those who cannot travel alone; support for family members who give care.",
+        "Rehabilitation usually needs a referral, which the doctor or the medical social worker can arrange. They can also advise on costs and on help with them.",
+        "Do not name a centre, an address, a telephone number or a fee. The programme team can look up what is available near <Mr> <Name>'s home and send <him> the details.",
+        "Homework for this session: set one simple goal for the week to improve brain health.",
+        "There is no worksheet or other material in this conversation."
+      ],
+      "suggested_progression": [
+        "Ask what <his> week looks like outside the sessions and who <he> sees.",
+        "Find out what <he> misses or would like, and what has held <him> back from looking for it.",
+        "Describe the one or two kinds of support that fit, in a sentence or two each, and find out how they sit with <him>.",
+        "Agree a first step that <he> is comfortable with. Offer to have the team look up what is near <him>."
+      ],
+      "when_to_finish": [
+        "<He> has a first step that <he> is willing to take, or has said that <he> does not want anything more at present, or <he> is tired or wants to stop. Remind <him> of the homework and close."
+      ]
+    },
+    "opening_utterance": "<Mr> <Name>, we've been talking about staying active and in touch with people. What does your week look like outside these sessions?"
+  }
+}

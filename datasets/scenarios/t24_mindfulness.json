@@ -1,0 +1,42 @@
+{
+  "config": {
+    "id": "t24",
+    "category": "mindfulness",
+    "mode": "new_activity",
+    "max_rounds": 4,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 4. Each session begins with a look back at the home practice. In Session 3, a week ago, the therapist explained mindfulness as being present in the moment and taught two short practices for managing mood and stress. In the first, the group closed their eyes and picked out five sounds. In the second, a breathing practice, one sits comfortably, breathes in slowly to a count of four and out to a count of four, notices when the mind wanders, and brings it back to the breath without judging. Participants were asked to do the breathing practice at home for about five minutes each day.",
+      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place at the start of the two-hour morning session. The conversation is spoken only: nothing is shown, written down or carried out during it.",
+      "activity": "A talk about how the home practice of mindful breathing went, led by the therapist.",
+      "target_skill": "Reviewing a participant's home practice of mindfulness. TYB Session 3 teaches mindfulness as a practical skill for managing mood and stress, and Session 4 begins by asking how everyone went over the week with their mood, stress and mindfulness. The therapist finds out what <Mr> <Name> actually did and how it went, deals with what got in the way, and agrees a form of the practice that <he> can keep up."
+    },
+    "therapist_task": {
+      "objectives": [
+        "Find out how often <Mr> <Name> practised, when, for how long, and what it was like.",
+        "Find out what got in the way, and deal with it.",
+        "Agree a version of the practice that <he> can keep up this week."
+      ],
+      "reference_content_and_materials": [
+        "The practice taught: sit comfortably, breathe in slowly to a count of four and out to a count of four, for about five minutes.",
+        "A wandering mind is expected. The instruction is to notice it, not to judge it, and to come back to the breath. Noticing that the mind has wandered is itself the practice.",
+        "Mindfulness is not a quick fix. It takes patience and regular practice before it helps.",
+        "Other things count as mindfulness too, such as the five-sounds exercise from last week, prayer and tai chi.",
+        "Ways to make it easier: a shorter practice, a fixed time of day, counting breaths instead of counts within a breath, or the five-sounds exercise in place of the breathing.",
+        "Homework for this session: keep up a short practice each day and notice when it was done.",
+        "There is no worksheet or other material in this conversation."
+      ],
+      "suggested_progression": [
+        "Ask how the practice went before explaining anything, and pin down what <he> actually did.",
+        "Follow what <he> says got in the way, and adjust the practice to fit. Build on anything that went well, and on anything <he> already does that settles <him>.",
+        "Agree when, where and for how long <he> will practise this week."
+      ],
+      "when_to_finish": [
+        "<He> has a version of the practice that <he> thinks <he> can keep up, or has said that <he> does not want to go on with it, or <he> is tired or wants to stop. Remind <him> of the homework and close."
+      ]
+    },
+    "opening_utterance": "<Mr> <Name>, last week we learnt the breathing practice. How did it go at home?"
+  }
+}
