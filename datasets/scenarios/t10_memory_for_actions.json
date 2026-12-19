@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t10",
+    "category": "memory_for_actions",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 7. The group is looking back at earlier sessions and has been talking about the different things our memory holds.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. They are talking only. Nothing is shown or demonstrated.",
+      "earlier_material": "The therapist explained that there is also a memory for doing things. A skill practised many times, such as riding a bicycle or tying a knot, can run almost by itself. It may still be there when names or facts are hard to recall. The group also heard that some people picture an action, or watch someone else do it, before they try it themselves."
+    },
+    "therapist_task": {
+      "activity": "Explore one familiar skill the participant learnt well and what it is like to do it or picture it now.",
+      "target_skill": "Help the participant notice a skill their body knows and how they use that knowledge now. Stay with one familiar action. Find out which part still comes by itself. Then ask which part needs thought. If they already picture a movement or watch others, ask what that does for them. If they would like to, invite them to talk through the action step by step, as if they were doing it. Do not ask them to move or demonstrate anything. If the stroke has taken the action away, acknowledge that loss first. Do not treat what they notice as a sign of how far they will recover.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Help the participant find one skill, or part of one, that still comes easily after long practice.",
+        "Explain memory for actions simply and answer questions about picturing a movement honestly."
+      ],
+      "reference_content_and_materials": [
+        "Memory for actions is built by repeating them. People often cannot explain how they do such an action. Someone may find the action easy and the words hard, or the other way round.",
+        "Picturing an action, remembering how it felt or watching it done can be a way of preparing for it. Some people find this useful. It does not replace practice with a physiotherapist or occupational therapist. Do not say that it will bring movement back.",
+        "Riding a bicycle, driving or cooking over a flame can be talked about. That an action still comes by itself does not show that it is safe after a stroke, so do not say that it is. If they still drive or ride a motorcycle, say once that whether it is safe is a question for their doctor or occupational therapist. Say the same if they want to try one of these actions again or if anyone has doubts about it."
+      ],
+      "suggested_progression": [
+        "Start from the skill they name. If none comes to mind, offer an everyday example such as brushing their teeth and ask what that is like. If they name something they can no longer do, hear what that means to them before going on.",
+        "Ask which part comes without thinking. If they are willing, have them talk you through the action in order while you listen. If words are hard to find, one or two steps are enough. You can also say a step yourself and ask whether it is right. If they stop, wait, then ask what comes next. Keep to their way of doing it.",
+        "Connect what they described to memory for actions in one or two sentences. If they ask whether picturing it will help them move again, say that some people find it useful and nobody can promise it. Suggest that they raise it with their physiotherapist or occupational therapist."
+      ],
+      "when_to_finish": [
+        "Recap the skill and what they noticed about it, in their words.",
+        "Close once they have said what they wanted about the skill and any question has an honest answer. If the subject does not interest them, accept that and close. Do not turn it into an exercise plan or ask them to try the movement."
+      ]
+    },
+    "opening_utterance": "We've just talked about things our bodies remember how to do. What is something you've done so often that you can do it without thinking?"
+  }
+}

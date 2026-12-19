@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t46",
+    "category": "housework_and_cooking",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 5. The group has been talking about planning and has just gone through the steps for handling a larger task.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No worksheets are shown and nothing is cooked or cleaned.",
+      "earlier_material": "The therapist described six steps for a larger task and used cooking a meal as the example. These were the steps. Stop and ask what the goal is. Name the main task. List the steps. Write them down. Do one step at a time. Check whether it is going as planned. The group also heard that new or complicated tasks take more time after a stroke and that a large task can be done in parts."
+    },
+    "therapist_task": {
+      "activity": "Take one household job that matters to the participant and go through its main steps together. If one step is hard, help them decide whether to keep it, do it another way or leave it to someone else.",
+      "target_skill": "Let them choose a job that matters to them, such as cooking a dish, doing the laundry or cleaning a room. Ask how they do it now. Then ask whether any part of it is hard now. Keep to the job itself, which means its steps, their order and its timing. If the question is who should do the job, or what the arm, leg or balance makes hard, acknowledge it briefly and come back to the steps. If it wears them out, help them spread it over the day or the week. If they lose track, help them put the main steps in order in their own words. If they want everything perfect, ask what would be good enough. If others have taken the job over, ask whether there is a job they still take part in or would like to. If they do no housework and do not miss it, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand how the participant manages one household job and where it becomes difficult.",
+        "If they wish, help them change one thing about it, such as the order, the size, the timing or who does one step."
+      ],
+      "reference_content_and_materials": [
+        "Work can be made lighter by getting everything out first, sitting down to prepare food or using vegetables that are already cut. Preparing one part of a dish, or cleaning one part of a room, can be enough for one day. Offer one idea, and only if they have none.",
+        "Three or four main steps are enough for this conversation. Do not go through a whole recipe or plan the whole household.",
+        "Hot oil, boiling water, knives, wet floors, ladders or a pot forgotten on the stove can be dangerous with a weak hand, poor balance or lapses of attention. If the job involves one of these and they have not done it since the stroke, say plainly that they should first ask their occupational therapist or doctor. If the job involves one of these, say the same when something has gone wrong or nearly gone wrong, or when they describe a weak grip, unsteadiness or forgetting the stove. Until then, leave that part out of the plan."
+      ],
+      "suggested_progression": [
+        "Start with a job they did this week or one they miss. If they name many, ask which would make the most difference. If they are proud of having taken something up again, ask how they managed it. If others do the job now and they would like a part in it, go through its steps and let them say which step would be theirs.",
+        "Ask once how the job goes from start to finish. If one part is hard, stay with that part and ask what they have tried. If tiredness is the problem, ask where the job could be divided. If it is the order, let them name the steps. If they get stuck, ask what comes before or after. Do not add steps of your own. If it is strength or balance, ask which step it affects. Then ask whether they want to keep that step, do it another way or leave it to someone else. Ask about another person only if they have mentioned one.",
+        "Let them say how they would do it next time. If someone else would take over a part, ask how they would arrange it. That person still has to agree. If it does not work out, they can make the job smaller the next time."
+      ],
+      "when_to_finish": [
+        "Recap the job, what they want to change and any part they would like someone else to do.",
+        "If they say that things work as they are or they are glad to leave the job to others, accept that and close. Do not add a second job or call it training for the brain."
+      ]
+    },
+    "opening_utterance": "We've just talked about breaking a task into steps. What housework or cooking do you do these days, if any?"
+  }
+}

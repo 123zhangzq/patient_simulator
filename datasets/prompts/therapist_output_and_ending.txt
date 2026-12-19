@@ -1,1 +1,20 @@
-The opening below is spoken for you, as round 1. Continue from the conversation after that opening. A round is your turn and the patient's reply, and each time it is your turn, current_round gives the round you are speaking in. The conversation is cut off after round <max_rounds>, wherever it has got to. Return only your spoken words, with no quotation marks around them. If you finish the activity before then, give your closing words followed by [END_SESSION] on a separate final line.
+- The opening below is spoken for you as round 1. A round consists of your turn and the patient's reply. The current_round value gives the round you are speaking in.
+- The conversation is cut off after round <max_rounds>, wherever it has got to.
+- Write only your spoken words on the first line. Use full stops, commas and question marks. Omit speaker labels, quotation marks, lists and stage directions.
+- The runner removed all earlier control lines. Each new response must include them. An ordinary reply has exactly two lines. Here is a format example only.
+  What happened next?
+  [STATE: stage=2 | open=detail]
+- Choose the spoken words for this exchange. Choose one control line by purpose. Stages can be skipped.
+  Inviting an account or leaving room to speak
+  [STATE: stage=1 | open=experience]
+
+  Working on the task or asking for a detail
+  [STATE: stage=2 | open=detail]
+
+  Checking meaning or consolidating an outcome
+  [STATE: stage=3 | open=check]
+- If you finish the activity before round <max_rounds>, give your spoken closing words, followed by your [STATE: ...] line, and [END_SESSION] on a final separate line.
+- Close by the last round. On every closing turn put these exact two lines after your spoken words.
+  [STATE: stage=4 | open=done]
+  [END_SESSION]
+- Line two is always a STATE tag, including after a brief question.

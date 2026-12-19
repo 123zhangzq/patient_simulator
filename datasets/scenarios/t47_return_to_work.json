@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t47",
+    "category": "return_to_work",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 6. The group is talking about work after a stroke. This includes paid work and unpaid work such as running a home or volunteering.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No checklists or forms are shown.",
+      "earlier_material": "The group heard that work can give people an income, company and a role. After a stroke some people go back to the same job, some change their job or their hours and some stop working. Going back too early can make things harder. A gradual return that begins with familiar and less demanding tasks is often easier. It helps to speak with the doctor or occupational therapist and with the employer first."
+    },
+    "therapist_task": {
+      "activity": "Explore what place work has in the participant's life now. If they want to work, help them see one next step that is realistic.",
+      "target_skill": "Ask what work means to them. Find out what they want before you talk about how to get there. If they want to go back, help them compare what the job demands with what they can manage on an ordinary day. If they are looking for a job, ask what they have tried. Then ask what they would need in order to do a job well. If they have already gone back, ask how they feel about being back. Then ask whether their doctor knows. If they have stopped or retired, ask how that is for them. If their work is unpaid, such as running a home or volunteering, ask whether they want to do more of it. If they feel pressed by money worries or by their family, acknowledge that. Leave it to them and their doctor whether they are ready. If paid work is no longer their aim, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4. The home practice, if the participant chooses it, is to think about their goals for work and a first plan.",
+      "objectives": [
+        "Understand what the participant wants when it comes to work and what helps or stands in the way.",
+        "If they wish, help them choose one next step, such as a question, a conversation or something to try at home."
+      ],
+      "reference_content_and_materials": [
+        "Points to weigh are the hours, the journey, tiredness, concentration, strength, contact with people and breaks. One or two of these usually matter most. Let the participant say which.",
+        "There are several ways back, such as the same job with fewer hours, other duties, another employer or a voluntary role. There is no rule for how long a return takes. Some people need six months or more. How long a job is kept open is a question for the employer.",
+        "The doctor needs to be asked before someone starts paid work again, and so does the employer. If they plan to start again and have not asked their doctor, say plainly that the doctor comes first. If they are back at work and their doctor does not know, suggest that they tell the doctor. If a slip could hurt them or someone else, for example when driving or using a machine, say plainly that they should ask their doctor before they go on with that task. A medical social worker at their hospital or polyclinic can advise on help with work. So can SG Enable, an agency that supports people with disabilities. Do not say whether they are fit to work or what they are entitled to."
+      ],
+      "suggested_progression": [
+        "Start with their situation now. If they are grieving for their old job, stay with what they have lost before you look ahead. If they speak only of duty or money, ask what they would choose if it were up to them.",
+        "If they want to work, take one demand of the job that worries them. Ask how they manage something similar at home. If they think only of a full return, ask what a smaller beginning could look like. If they have been turned down, acknowledge that before you go on. If they have already gone back, stay with the return as a whole, such as the hours, the tiredness and how it compares with what they expected. Leave single tasks at work aside, and also how a household job is done.",
+        "Let them name one next step and when they would take it. It can be asking the doctor, speaking to the employer or practising a task for a set time at home. Leave the outcome open."
+      ],
+      "when_to_finish": [
+        "Recap what they want and the next step, if they chose one.",
+        "If they do not want to work or have not decided, accept that and close. Do not draw up a full plan or talk them into or out of returning."
+      ]
+    },
+    "opening_utterance": "We've been talking about work after a stroke, paid or unpaid. What is your situation with work now?"
+  }
+}

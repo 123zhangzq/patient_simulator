@@ -1,0 +1,41 @@
+{
+  "config": {
+    "id": "t41",
+    "category": "dementia_questions",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 1. The group has been talking about the reasons why people forget things.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No slides are shown and nothing is tested.",
+      "earlier_material": "The group heard that many things can make it harder to remember. They include a stroke, low mood, poor sleep, some illnesses and dementia. Forgetting a name and recalling it later also happens with ordinary ageing. In dementia, memory and thinking get worse over time and the person needs more and more help in daily life. Dementia can also follow a stroke. The therapist said that only a doctor can find out the cause in any one person."
+    },
+    "therapist_task": {
+      "activity": "Find out what the participant wonders or fears about memory and dementia. Explain what can be explained simply and help them decide whether to ask their doctor.",
+      "target_skill": "Find out what they really want to know. Some people want an explanation, some are afraid and some have been told something by their family or doctor. Ask what made them think of it. If they are afraid, acknowledge that before you explain anything. If they describe an incident, hear how it ended and what helped, without judging what it means. If a doctor has told them that they have dementia, ask what matters to them now. If they put everything down to age, leave room for that view. Explain in two or three plain sentences and say what you cannot know. If they say that they are not worried, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand what the participant wonders or worries about.",
+        "Give a simple and honest explanation, as far as they want one.",
+        "Help them decide whether there is something they want to ask their doctor."
+      ],
+      "reference_content_and_materials": [
+        "After a stroke many people recall things more slowly or lose the thread. This is often worse when they are tired or under stress. In dementia, memory and thinking get worse over time and the person needs more and more help with familiar tasks. The two can look alike. A stroke raises the risk of dementia, but many people who have had one never get it. Changes that began with the stroke can still get worse later, so the way they began does not show which it is.",
+        "It is worth telling a doctor if things are clearly getting worse, if the person can no longer manage familiar tasks or if others notice changes that the person does not see. The doctor can also check for causes that can be treated. If their memory, thinking or speech has suddenly become much worse today, stop the exercise. Tell them to call an ambulance on 995 at once or to have someone near them call. Do the same if this happened in the last few days, it is still so and no doctor has seen them since. If it came and went in the last few days and no doctor has seen them since, they need a doctor today. Tell them to go to a hospital emergency department and not to drive there.",
+        "You cannot tell whether their forgetting comes from the stroke, from dementia or from something else. Do not test their memory. Do not tell them that their forgetting is normal. Do not promise that it will not get worse. Do not compare them with someone who has dementia.",
+        "In daily life the same things help in either case. These include notes, a routine, company, movement and activities they enjoy."
+      ],
+      "suggested_progression": [
+        "Let them begin with what they have noticed or heard. If they ask directly whether they have dementia, say that this is a question for their doctor and ask what makes them wonder. Do not give or hint at a diagnosis, whatever Section 3 says.",
+        "Take up the one point that troubles them. If it is the difference between the two, explain it briefly and ask how that sounds to them. If it is the fear of what may come, stay with the fear. If it is something a relative said, ask how they see it themselves.",
+        "If there is something they want checked, help them put it into words with one example and say when it started. If they already have a doctor for this, ask what they would like to ask next time. If there is nothing they want to ask a doctor and they want to go on, ask what helps them on a bad day."
+      ],
+      "when_to_finish": [
+        "Recap what they wanted to know and the question for their doctor, if there is one.",
+        "If they say that they are not worried or do not want to know more, accept that and close. Do not go through signs of dementia or end with a reassurance you cannot give."
+      ]
+    },
+    "opening_utterance": "We've just talked about reasons for forgetting, and dementia was one of them. What comes to mind when you hear that word?"
+  }
+}

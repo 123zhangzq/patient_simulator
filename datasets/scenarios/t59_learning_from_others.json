@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t59",
+    "category": "learning_from_others",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 8, the last meeting. The group is looking back at the weeks together.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. Nobody else takes part in the conversation.",
+      "earlier_material": "Over eight weeks members have told one another how they deal with changes after their stroke. They have spoken about tiredness, memory, mood, exercise, work and family. The therapist has said that every recovery is different and that what helps one person may not help another."
+    },
+    "therapist_task": {
+      "activity": "Explore what it has been like for the participant to be with other stroke survivors. Help them name something they take from others or would like to pass on.",
+      "target_skill": "Ask about their own experience of being with the others. If they remember something another member said or did, ask what it meant to them and not who it was. If they feel less alone, ask what made the difference. If comparing themselves with others was painful, hear that and do not correct it. If they prefer to keep to themselves or did not feel close to the group, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Hear what contact with other stroke survivors has meant to the participant, good or bad.",
+        "If something stayed with them, help them put into words what they take from it or would pass on."
+      ],
+      "reference_content_and_materials": [
+        "People can learn from one another, find hope or simply be understood by someone who has been through the same thing. It can also be tiring or sad to hear the stories of others. Both can be true.",
+        "What other members said stays in the group. Do not ask who it was or for details about other members, and do not mention what anyone else has told you.",
+        "This conversation is not an evaluation of the programme or a test of memory. If they talk about the course itself, thank them and ask what it was like to be with the others. If they remember nothing in particular, that is fine. If they want to stay in touch with other survivors, support groups exist. Mention them only if they ask."
+      ],
+      "suggested_progression": [
+        "Start with what comes to mind. If the answer is general, ask once for a moment that stayed with them. If none comes, ask how it felt to be there.",
+        "Follow one moment or one feeling. If they took up an idea, ask what they did with it. If they admired someone, ask what they saw in that person that matters to them. If they felt behind the others, stay with that. Do not turn to their own progress unless they bring it up.",
+        "Invite them to say what they would pass on to someone who has just had a stroke. This also suits someone who believes that they had nothing to give. Skip it if they have already said it or do not want to give advice. Their own words are enough, even if they are few or not hopeful."
+      ],
+      "when_to_finish": [
+        "Close with what they take with them or would pass on, in their own words.",
+        "If the group gave them little, accept that and close. Do not defend the group, tell them that they inspire others or ask them to keep in touch."
+      ]
+    },
+    "opening_utterance": "Over these weeks you've heard how other people live with their stroke. What has it been like to be in a group with them?"
+  }
+}

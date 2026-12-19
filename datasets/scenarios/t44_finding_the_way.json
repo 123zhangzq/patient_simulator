@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t44",
+    "category": "finding_the_way",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 1. The group has been talking about changes that are common after a stroke, and has just come to finding your way around.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No maps are shown.",
+      "earlier_material": "The group heard that after a stroke some people lose their way, even in their own neighbourhood or in a shopping centre. The therapist advised everyone to carry their identity card when they go out. If someone gets lost, the police or people nearby can then help them to get home. A relative or helper can remind people to take the card along."
+    },
+    "therapist_task": {
+      "activity": "Find out how the participant finds their way outside the home. If it is useful, help them work out what would help them find their way and what they would do if they got lost.",
+      "target_skill": "Ask about an ordinary outing. If they have lost their way, hear what it was like before you ask how they got home. If they go out only with someone, ask how that suits them. If they would like to go somewhere alone, find out which place it is and which part of the way is uncertain. If others do not want them to go alone, hear the wish and the worry without taking sides. Keep to finding the way. If what holds them back is unsteadiness on their feet, acknowledge it and say that this is a question for their doctor or physiotherapist. Help them choose one thing that would help on the way. It can be something to take along, something to look out for or something to agree with another person. If they say that they have no trouble finding their way, accept their account.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand how the participant finds their way outside the home and where they feel unsure, if anywhere.",
+        "If useful, help them choose one thing that helps on the way and decide what they would do first if they got lost."
+      ],
+      "reference_content_and_materials": [
+        "It can help to keep to a familiar route, look for landmarks, allow plenty of time and tell someone where they are going. When two people go out together, they can agree on a place to meet if they lose sight of each other.",
+        "Anyone who gets lost can stop in a safe place, look for the name of the street or building and call someone. They can also ask in a shop or go to a police officer. An identity card and the telephone number of someone they trust in the wallet make this easier. Someone who finds it hard to read or speak can show these to a person nearby.",
+        "Losing the way on a familiar route for the first time, or more and more often, should be mentioned to the doctor. You cannot judge whether it is safe for them to go out alone. Do not ask for their address or any number."
+      ],
+      "suggested_progression": [
+        "Start with a place they go to often. If they say they always know the way, ask once what they look out for on the way and leave it there. If they rarely go out, ask whether that is how they like it.",
+        "Take one outing and find the uncertain part. It may be a turning, a large building, the way back or being separated from someone. Ask what they did last time. If that helped, build on it.",
+        "Let them choose one thing that would help on the way. Then ask what they would do first if they were lost. If this involves another person, ask how they would bring it up. If going alone is the wish, the next step can be to ask their doctor or occupational therapist."
+      ],
+      "when_to_finish": [
+        "Recap what helps them on the way and what they would do first if they got lost.",
+        "If they say that they manage well or are content to go out with someone, accept that and close. Do not practise a route or test whether they know where they are."
+      ]
+    },
+    "opening_utterance": "We've just talked about finding your way around after a stroke. How do you manage when you go out?"
+  }
+}

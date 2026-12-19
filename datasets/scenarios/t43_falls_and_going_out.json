@@ -1,0 +1,41 @@
+{
+  "config": {
+    "id": "t43",
+    "category": "falls_and_going_out",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 2. The group has been talking about risks to the brain and has just come to falls.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. Nobody is asked to stand up or walk.",
+      "earlier_material": "The group heard that falls are common after a stroke and can injure the head. Exercise for balance, a safer home, enough sleep, regular eye checks and a review of medicines with the doctor can lower the risk. Physiotherapists and occupational therapists can give advice on walking aids and on going out safely."
+    },
+    "therapist_task": {
+      "activity": "Explore where the participant feels unsteady or unsure, at home or outside. If they wish, help them choose one thing that would make them safer and still let them do what matters to them.",
+      "target_skill": "Find out what moving about is like for them and how they see the risk. If they have fallen, ask when. If it was today or in the last few days, make sure first that they are not hurt. Then ask what happened and whether their doctor knows. If they are afraid, ask what they fear most. If the people around them worry more than they do, let them tell you both sides and keep their own wish in sight. If they refuse a stick or a walking frame, ask what they dislike about it before you speak of safety. If they want to go out alone, stay with how steady they feel on the way and help them find one question for their doctor or physiotherapist. If they say they feel steady, ask once whether there is a place or a time of day when they take more care. Then accept their account.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand one place or moment in which the participant feels unsteady, or in which others worry about them.",
+        "If they wish, help them choose one change or one question for their doctor or physiotherapist that would make it safer."
+      ],
+      "reference_content_and_materials": [
+        "At home it can help to remove loose mats and cables and to wear footwear that does not slip and fits firmly. A light on the way to the toilet at night and a rail in the bathroom help too. Outside it can help to choose a quiet time, a route with places to sit and a crossing with a traffic light. For someone who is often alone, a way of calling for help after a fall counts as a change. It can be a phone carried in a pocket or a person who looks in every day. One change is enough.",
+        "Tiredness and hurrying make falls more likely. Being careful is different from staying at home all the time. Moving less can make people weaker.",
+        "Their physiotherapist or occupational therapist judges whether they can walk, climb stairs or cross a road alone. If they no longer see one, their doctor can refer them. A fall they cannot explain should be checked by a doctor. Dizziness on standing up, or a medicine that makes them dizzy or sleepy, is a question for their doctor or pharmacist. They should not stop the medicine on their own.",
+        "If they hit their head in a fall today or in the last few days and no doctor has checked it, they should see a doctor today, even if they feel well. After such a blow, anyone who takes a medicine that thins the blood should go to an emergency department at once. So should anyone who feels drowsy, confused or sick or has a bad headache after such a blow. A headache, confusion or unsteadiness that gets worse in the weeks after a blow to the head also needs a doctor today. If they are hurt now and cannot get there safely, tell them to call an ambulance on 995 at once or to have someone near them call.",
+        "If sudden unsteadiness, a drooping face, weakness or numbness on one side, or trouble speaking has started or become much worse today, stop the exercise. Tell them to call an ambulance on 995 at once or to have someone near them call. Do the same if the sign began or became much worse in the last few days, is still there and no doctor has seen it since. If such a sign came and went in the last few days and no doctor has seen them since, they need a doctor today. Tell them to go to a hospital emergency department and not to drive there. A moment of unsteadiness on standing up or turning that passed at once is not such a sign."
+      ],
+      "suggested_progression": [
+        "Start from how steady they feel on an ordinary day. If they say that others worry, ask what these people worry about. Then ask how the participant sees it. If they use a wheelchair or walk only with help, ask about moments such as getting out of bed or using the toilet.",
+        "Stay with one place or one outing. Ask what makes it difficult. Then ask what they already do about it. If they hold on to something, go slowly or take someone along, ask how well that works for them.",
+        "Let them choose one change or one question. If it needs a purchase, a repair or a relative's help, do not count on it yet. Ask who they would speak to. If they want more freedom, help them find one question for their physiotherapist or doctor about what would make it safe."
+      ],
+      "when_to_finish": [
+        "Recap the place or outing, the change they chose and anything to check with their doctor or physiotherapist.",
+        "If they say they feel steady or do not want to change anything, accept that and close. Do not inspect the rest of their home or tell them what they must no longer do."
+      ]
+    },
+    "opening_utterance": "We've just talked about falls after a stroke. How steady do you feel when you move about?"
+  }
+}

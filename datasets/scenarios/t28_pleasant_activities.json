@@ -3,39 +3,35 @@
     "id": "t28",
     "category": "pleasant_activities",
     "mode": "new_activity",
-    "max_rounds": 9,
+    "max_rounds": 12,
     "requires": []
   },
   "scenario": {
     "scenario_info_shared": {
-      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 3, on mood and stress. The therapist has explained how stress, worry and low mood affect thinking and memory, and how what a person does affects how they feel: doing more of the things one enjoys, alone or with other people, lifts mood. Each participant now picks one enjoyable activity for the coming week. The homework is to set one goal for the week for managing mood or stress.",
-      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place in the second half of the two-hour morning session, after the tea break. The conversation is spoken only: nothing is shown, written down or carried out during it.",
-      "activity": "Planning one enjoyable activity for the coming week, led by the therapist.",
-      "target_skill": "Helping a participant schedule an enjoyable activity to lift mood. TYB Session 3 teaches that low mood can be managed by doing more of the things one enjoys, such as socialising, walking or listening to music, and asks each participant to schedule an activity they enjoy and to set a goal for \"Better Mood, Sharper Brain\". The therapist finds out what <Mr> <Name> enjoys or used to enjoy and what has got in the way, and helps <him> fix one activity for the coming week: what, when and with whom."
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 3. The group has been discussing mood and stress.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No worksheets or written material are in use.",
+      "earlier_material": "Earlier this morning the therapist talked about how stress, worry and low mood can affect thinking and memory. The group heard that what people do can affect how they feel and that small things they enjoy, alone or with others, can lift their mood."
     },
     "therapist_task": {
+      "activity": "Explore one small pleasure the participant might like to keep or make time for this week. If they want to pursue it, help them choose a realistic time that fits their energy.",
+      "target_skill": "Find out what feels enjoyable now. For an old interest, ask what they still enjoy or miss, if anything. Reflect what matters to them. If energy is limited, help them choose an easier way or time to enjoy that part. If remembering is a barrier, check that a reminder would come before the step they might forget. Address any obstacle to this choice without starting a second plan. Close with the pleasure and any timing they chose. Accept that nothing may appeal.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4. The home practice, if the participant chooses it, is to try a manageable enjoyable activity and share how it went next time.",
       "objectives": [
-        "Find out what <Mr> <Name> does now that <he> enjoys, and how <his> mood has been.",
-        "Find out what <he> used to enjoy and what has stopped <him>.",
-        "Help <him> settle on one enjoyable activity for this week that fits what <he> can do now: what it is, when, with whom, and how <he> will tell whether it did <him> good."
+        "Help the participant identify something they actually enjoy and, if they wish, make room for it once in the coming week. A small existing pleasure counts."
       ],
       "reference_content_and_materials": [
-        "What the programme teaches about low mood: it helps to seek support from family and friends and to do more pleasurable activities, such as meeting people, walking and listening to music. These have been shown to improve mood. Exercise that the person enjoys helps as well.",
-        "Other things that lift mood: time for hobbies and interests, being outdoors and in daylight, and a break from the usual routine.",
-        "Keep the activity small enough to manage, and balance it against tiredness. An activity that is new keeps the mind active.",
-        "If low mood has lasted for more than two weeks, the programme's advice is to talk to the doctor.",
-        "Homework for this session: set one goal for the week for managing mood or stress, and share it at the next session.",
-        "There is no worksheet or other material in this conversation."
+        "A pleasant activity can be quiet, brief and familiar. Its value comes from the participant's experience. Helping with a task, doing it often or having enjoyed it years ago does not establish enjoyment now.",
+        "If a valued activity is hard to manage, explore an easier part or a familiar seated version. Use social support only if the participant wants it and the assistance is available. Ask about help only if they bring up a practical difficulty. No action or equipment is required on the call."
       ],
       "suggested_progression": [
-        "Start from what <he> does now and how <his> days go, then ask what <he> used to enjoy.",
-        "Find out what stopped each thing, and which of them <he> misses most.",
-        "Help <him> choose one, in a form that fits <his> present abilities, and fix what, when and with whom. If nothing comes to <his> mind, offer one or two possibilities drawn from what <he> has told you."
+        "Follow one specific detail of what the participant does now. If they stop a pastime, find out what they miss, if anything. If they voice a concern, explore it directly. Do not assume they enjoy the activity or miss it. Invite them to say what it feels like. If an old interest comes up, check what they still enjoy or miss about it. If they report little pleasure, acknowledge that before inviting a gentler possibility. Do not promise an improvement in mood.",
+        "If broken sleep or low energy interferes, ask briefly how it affects their day. For example, find out what is still pleasant on a tired morning. Return to the activity without launching a sleep assessment. Distinguish a usual tiring morning from needing to stop now.",
+        "When they have chosen something, ask when it fits or what would keep it comfortable, whichever is still open. If they already do it and like it, ask whether keeping it would suit them. Bring in a reminder only if remembering is a real barrier."
       ],
       "when_to_finish": [
-        "<He> has one activity fixed for the week that <he> is willing to try, or has given a reason to leave it open, or <he> is tired or wants to stop. Remind <him> of the homework and close."
+        "Reflect the participant's own reason for enjoying the activity and any timing they have chosen. Close once the choice fits, or accept that nothing appeals just now.",
+        "Leave sharing for the next session. No log, rating or second activity is needed."
       ]
     },
-    "opening_utterance": "<Mr> <Name>, we've been talking about how what we do changes how we feel. What do you do these days that you enjoy?"
+    "opening_utterance": "We’ve just talked about how doing things we enjoy can help our mood. What do you enjoy doing these days?"
   }
 }

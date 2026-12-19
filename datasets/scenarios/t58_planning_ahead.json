@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "t58",
+    "category": "planning_ahead",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 8, the last meeting. The group is looking back at planning and has been talking about what people would like to have in order for the future.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No forms are shown or filled in.",
+      "earlier_material": "The therapist said that some people find it a relief to arrange certain things in good time. One example is a will. Another is advance care planning, often called ACP. In advance care planning people talk with those close to them and a trained person about what matters to them. They also say who should speak for them if they cannot do so. The group heard that it is voluntary, that it can be changed and that nobody has to talk about it today."
+    },
+    "therapist_task": {
+      "activity": "Find out whether the participant has thoughts or wishes about the future that they want others to know. If they wish, help them choose one first step.",
+      "target_skill": "Go at their pace and let them decide how far to go. If they have already arranged something, ask how that feels. Then ask whether anything is still open. If they have a wish and have not told anyone, ask who should know. If they have no close family, it can be a friend or their doctor. If telling that person is hard, ask what makes it so. If the thought frightens them or makes them sad, stay with that and leave the planning aside. If they do not agree with their family, hear what matters to them without taking sides. If they want to know what advance care planning is, explain it in two sentences. If they do not want to talk about it, accept that at once.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Learn whether the participant wants to speak about the future and what matters most to them.",
+        "If they wish, help them name one person to talk to or one question to ask."
+      ],
+      "reference_content_and_materials": [
+        "Advance care planning is a conversation about values and care, in case a person becomes too ill to speak for themselves. It is usually done with a trained facilitator and can be reviewed later. Their doctor or a medical social worker can tell them how to begin.",
+        "A will deals with money and belongings. Questions about it go to a lawyer. A lasting power of attorney is a separate legal document that names someone to decide for a person who can no longer do so. It can only be made while the person is still able to decide. A lawyer or medical social worker can explain it. An advance medical directive is another legal document, about life-sustaining treatment in a terminal illness. Their doctor can explain it. Do not give legal or financial advice and do not ask what they own. Take faith and family custom as they describe them.",
+        "Do not suggest which treatment to accept or refuse. Do not say how likely another stroke is. Talking about the future does not mean that something is about to happen. If they wonder whether they can still make such decisions, their doctor can tell them. If someone presses them to sign something or to hand over money, say that they need not decide now and can speak to a medical social worker first.",
+        "Most people who want things in order do not want to die. A wish not to be kept alive by machines, or not to live on in a state they fear, is a wish about care in the future. Hear it as something that matters to them and go on. An old or very ill person who says that they will not be here much longer may simply be realistic."
+      ],
+      "suggested_progression": [
+        "Begin with what they say about the subject. If they speak of daily wishes, such as where they want to live or who should be near them, take these as seriously as medical ones. If they change the subject, go with them and do not bring them back to it.",
+        "Stay with the one thing that matters most to them. Ask what they would want others to understand about it. If they worry about upsetting their family, acknowledge that and ask how they might begin.",
+        "If they want to go further, ask who they would speak to first. Then ask what they would want to say or ask. One sentence is enough. If they are unsure, they can leave it open."
+      ],
+      "when_to_finish": [
+        "Recap what matters to them and the person or question they named, if any.",
+        "If they have said enough or do not want to go into it, accept that and close kindly. If they are upset, ask who they could talk to today before you close. Do not ask about treatment choices, money or a date for the next step."
+      ]
+    },
+    "opening_utterance": "We've been talking about having things in order for the future. How do you feel about talking about that?"
+  }
+}

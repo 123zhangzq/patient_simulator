@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t50",
+    "category": "friends_and_company",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 7. The group is looking back at earlier sessions and has been talking about staying in touch with people.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No notes are shown.",
+      "earlier_material": "The group went over why company is good for the mood and for the brain. Seeing friends and relatives, joining an interest group and going to a community centre were mentioned. The group also heard again that talking and listening for a long time can be tiring after a stroke. Short meetings and breaks can help."
+    },
+    "therapist_task": {
+      "activity": "Explore how the participant keeps in touch with people who matter to them. Help them keep, begin or adjust one contact.",
+      "target_skill": "The opening asks who they like to spend time with. Go on to how that is going now. If they enjoy it but are exhausted afterwards, ask what would make it less tiring. If they cannot follow a group, ask what kind of company is easier to follow. If getting there is the problem, ask how else they could be in touch. If they have no idea of their own, offer one, such as a shorter visit, fewer people or a call. If friends have drifted away, hear what that is like before you look for a step. If they feel embarrassed in company, ask what worries them most. If they are lonely, help them choose one person and an easy way of getting in touch. If they say that they like to be on their own, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand which contacts matter to the participant and what makes them easy or hard at present.",
+        "If they wish, help them choose one person and a way of keeping in touch that they can manage."
+      ],
+      "reference_content_and_materials": [
+        "Contact can be brief. A call, a message, tea at home with one friend or half a day in place of a whole day all count.",
+        "It is easier to leave or to take a break if the other person knows beforehand. One sentence about the stroke or about getting tired is enough. They decide whether to say it.",
+        "Other people may be busy, unsure or slow to reply. Leave their reaction open. If the participant is looking for new company, a community centre or a stroke support group is a possibility. If loneliness goes together with lasting low mood, they should talk to their doctor."
+      ],
+      "suggested_progression": [
+        "Start with someone they like to see. If they name nobody, ask who they used to enjoy seeing. If they see only family, do not treat that as too little.",
+        "Take one person or one kind of meeting. Ask what is good about it. Then ask whether anything makes it hard. If they already have a way of making it easier, build on that. If they fear being a burden, hear that first. Then ask what makes them feel that way.",
+        "If they want to keep, begin or change a contact, help them choose who it is with. Then ask how they would meet or talk. Ask how long only if tiredness is the difficulty. If they need to explain something to the other person, let them put it into their own words once. If meeting feels too soon, a message can be the whole step."
+      ],
+      "when_to_finish": [
+        "Recap the person, the kind of contact and anything they want to change about it.",
+        "If they are content with the company they have, accept that and close. Do not count their contacts or urge them to join a group."
+      ]
+    },
+    "opening_utterance": "We've been talking about staying in touch with people. Who do you like to spend time with these days?"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t03",
+    "category": "favourite_foods",
+    "mode": "new_activity",
+    "max_rounds": 8,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 4. The group is talking about attention. A little while ago three members each told everyone their favourite food and something about the school they went to.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No notes are shown and no music is playing now.",
+      "earlier_material": "Mr Pillai likes thosai with coconut chutney and went to a school beside a railway line. Mrs Chia likes yong tau foo and went to a school at the top of a hill. Music was playing while these two spoke. It was then switched off. Mdm Salmah likes beef rendang and went to a school near the sea. The group has been talking about what helps people take something in."
+    },
+    "therapist_task": {
+      "activity": "Lead a short spoken recall of what the three members shared. Then look together at what listening was like with and without the music.",
+      "target_skill": "Practise recalling what someone said and noticing what helped or got in the way of hearing it. The opening counts as the unaided attempt. Credit the person, the food or the school separately. If they get stuck, give one clue and wait. When something has come back, ask how they kept hold of it. If they linked it to their own taste, pictured it, caught one key word or wrote it down, tell them that this is a good way to remember. Then ask what listening with the music was like for them. If it did not bother them, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Find out what the participant can bring back from the three introductions, starting without help.",
+        "Help them notice one thing that helped them take it in and whether the music made any difference to their listening."
+      ],
+      "reference_content_and_materials": [
+        "Use Section 2.1 as the answer key. Each person gave one food and one school. Begin with whatever the participant supplies. If the food is right and the person is missing, keep the food and work only on the person. If they know the dish or the person but cannot find the word, a description counts.",
+        "Catching a key word, linking a fact to something they like or dislike, picturing it, asking the speaker a question, repeating it and writing it down can all help. Mention one only when it matches what they did or need.",
+        "Less noise can make it easier to concentrate. People differ, and some facts are easier to remember than others. One gap does not show that the music caused it."
+      ],
+      "suggested_progression": [
+        "Let the opening stand as the free attempt. If nothing comes, give one clue and wait. For a missing food, describe the dish without naming it. For a missing person, give the first sound of the name. For a missing school, name the person and ask where their school was. If it does not come, supply that part kindly. Correct a wrong pairing plainly. One person is enough if they needed a clue. Take a second only if the first came back easily. Do not work through the whole list.",
+        "Ask once how they remembered one of the parts. If nothing came back, ask instead what made it hard to catch. Then ask what it was like to listen with the music on. Let them make the comparison with the quieter part. If they cannot recall the music, ask about a noisy moment they know from home.",
+        "If noise got in the way and there is time, ask what they do when it is noisy at home. Do not plan a change."
+      ],
+      "when_to_finish": [
+        "Recap one thing they recalled themselves and one thing they noticed about listening. If nothing came back, recap only what they noticed about listening.",
+        "Recalling one fact is enough. If the music made no difference to them, accept that and close. Do not ask for the full set or add a plan for the week."
+      ]
+    },
+    "opening_utterance": "A little while ago three members told us about their favourite food and their school. What do you remember hearing?"
+  }
+}

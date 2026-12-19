@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "t51",
+    "category": "telling_others",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 5. The group has been talking about communication and about letting others know what we need.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No scripts are shown.",
+      "earlier_material": "The therapist described six steps for raising something with another person. These were the steps. Speak calmly. Say what you think or feel in a sentence that begins with “I”. Give your reason. Let the other person answer. Respect their view. Look for something you can both agree on. Examples of requests were to speak more slowly, to say something again or to move to a quieter place. The group also heard that everyone decides for themselves how much to tell others about their stroke."
+    },
+    "therapist_task": {
+      "activity": "Help the participant decide whether there is someone they want to tell about their stroke or about what helps them, and how they would say it.",
+      "target_skill": "Find one person who matters to them, or one situation and the person they deal with in it. It can be a friend, a neighbour, a colleague or someone they deal with in a shop or an office. Ask what they would like this person to know. If they are unsure whether to speak, ask what they hope it would change. Then ask what worries them. If they want to speak, ask how they would say it to that person. One or two sentences are enough. If they would like someone else to pass it on, or prefer to do it with a joke, accept that way. If they feel ashamed, hear that without pushing them. If they have already told people, ask how that went. If they want to keep it to themselves, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand how the participant feels about others knowing of their stroke.",
+        "If they wish, help them find words for one thing they want one person to know."
+      ],
+      "reference_content_and_materials": [
+        "A short message can say what has changed and what helps. If they ask for an example, give one. For instance, “I had a stroke and I need a little more time to answer.” Then ask how they would say it themselves.",
+        "People may react kindly, awkwardly or not at all. Nobody can control this. Many do not know what to do until they are told.",
+        "If it is about work, they may want advice before they decide what to tell their employer. Their doctor or a medical social worker can help with that. Do not decide for them.",
+        "Saying it once in this conversation is enough. Do not act out the other person or correct their style."
+      ],
+      "suggested_progression": [
+        "Let them say how they have handled it so far. If they mention an awkward moment, ask what happened. Then ask what they would have wanted the other person to know. If they say everyone knows, ask whether there is anything people still get wrong.",
+        "Work on one person and one message. If they name someone they live with, keep to what they want that person to know about the stroke. Leave aside how the two of them talk from day to day. If the message is long, ask which part matters most. If they fear a certain reaction, ask how they could answer it. Putting it off is also a choice.",
+        "When they have said it once, do not ask for it again. Ask when a good moment would be. If they decide not to speak, accept that. Ask about another way only if they say they still need something from this person."
+      ],
+      "when_to_finish": [
+        "Recap who they want to tell, what they want to say and when, or that they prefer not to.",
+        "If they want to keep it private, or everyone knows and nothing is missing, accept that and close. Do not rehearse it again or promise that people will understand."
+      ]
+    },
+    "opening_utterance": "We've just talked about letting others know what we need. How do you feel about telling people about your stroke?"
+  }
+}

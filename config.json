@@ -18,6 +18,25 @@
       "base_url": "https://openrouter.ai/api/v1",
       "api_key_env": "OPENROUTER_API_KEY"
     },
+    "patient_deepseek_flash_1214": {
+      "provider": "openrouter",
+      "model_id": "deepseek/deepseek-v4.1-flash-1214",
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key_env": "OPENROUTER_API_KEY"
+    },
+    "patient_qwen3_5_9b": {
+      "provider": "openrouter",
+      "model_id": "qwen/qwen3.5-9b",
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "extra_body": {"reasoning": {"enabled": false}}
+    },
+    "openai_gpt_6_sol": {
+      "provider": "openai",
+      "model_id": "gpt-6-sol",
+      "base_url": "https://api.openai.com/v1",
+      "api_key_env": "OPENAI_API_KEY"
+    },
     "qwen_local": {
       "provider": "local_qwen",
       "model_id": "Qwen/Qwen3.5-9B",
@@ -35,7 +54,7 @@
   "run": {
     "output_dir": "outputs",
     "repeats": 1,
-    "generation": {"max_new_tokens": 4096, "seed": 42}
+    "generation": {"max_new_tokens": 16384, "seed": 42}
   },
   "evaluation": {
     "generation": {"max_new_tokens": 4096}

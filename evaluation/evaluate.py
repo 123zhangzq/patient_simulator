@@ -15,13 +15,14 @@ if not __package__:
 
 from core.config import DEFAULT_CONFIG, PROJECT_DIR, load_config
 from core.providers import load_provider
+from core.runner import _strip_therapist_controls
 from core.usage import print_usage, usage_report
 
 # Questionnaire v1.0 item order: A1–A5 authenticity, B1–B5 training utility.
 ITEMS = ("A1", "A2", "A3", "A4", "A5", "B1", "B2", "B3", "B4", "B5")
 # Besides the dialogue the judge is given two modules of the texts, whatever prompting method the run used: the scenario
 # as the therapist text has it (module 2: the scenario info both sides were given, then the therapist's task) and the
-# patient profile as the instance's own patient text has it (module 3, all seven parts). The other modules (system
+# patient profile as the instance's own patient text has it (module 3, all eight parts). The other modules (system
 # prompt, rules, session) tell a model how to play its part. No questionnaire statement is about them, and they are what
 # a prompting method changes, so the judge is not given them. A human rater is shown the same two modules.
 JUDGE_MATERIAL = {"scenario": ("therapist", "# 2 Scenario for therapist"),
@@ -94,6 +95,10 @@ def session_input(batch, folder, meta):
                 or turn["source"] != ("fixed_opening" if index == 0 else "generated")
                 or not isinstance(turn["content"], str) or not turn["content"].strip()):
             raise ValueError(f"Invalid dialogue record at line {index + 1} in {folder}.")
+        if turn["speaker"] == "Therapist":
+            # The judge is given the spoken words. The runner keeps the therapist's STATE lines out of the content, but runs made
+            # before it did so have them there.
+            turn["content"] = _strip_therapist_controls(turn["content"])[0]
         turns.append(turn)
     if not turns or len(turns) != 2 * meta["completed_rounds"]:
         raise ValueError(f"Dialogue does not match completed_rounds in {folder}.")
@@ -148,7 +153,7 @@ def evaluate(config, batch, sessions, prompt, dry_run):
             print(f"  {folder.relative_to(batch)} ({meta['completed_rounds']} rounds)")
         return
 
-    if spec["provider"] == "openrouter":
+    if spec["provider"] != "local_qwen":  # every provider but the local model reads its key from .env
         from dotenv import load_dotenv
         load_dotenv(PROJECT_DIR / ".env", override=False, interpolate=False)
     judge = load_provider(spec)
@@ -161,6 +166,8 @@ def evaluate(config, batch, sessions, prompt, dry_run):
                 "judge_input": "module 2 of the therapist text (scenario), "
                                "module 3 of the instance's patient text (patient profile), dialogue",
                 "generation": generation, "sessions": [s.relative_to(batch).as_posix() for s, _ in sessions]}
+    if "extra_body" in spec:
+        settings["extra_body"] = spec["extra_body"]
     (out / "metadata.json").write_text(json.dumps(settings, indent=2) + "\n", encoding="utf-8")
     failures = 0
     run_usage = []

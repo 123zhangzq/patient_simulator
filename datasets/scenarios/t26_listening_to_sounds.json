@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t26",
+    "category": "listening_to_sounds",
+    "mode": "new_activity",
+    "max_rounds": 8,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 3. The group is starting the topic of mood and stress and has just heard what mindfulness is.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No recording or music is played.",
+      "earlier_material": "The therapist explained that mindfulness means being aware of the present moment and of what is around us. Breathing exercises, prayer and tai chi were given as examples. Another way is to use the senses, such as listening to the sounds around us or feeling what we touch. The group heard that this can help people feel calmer when thoughts race."
+    },
+    "therapist_task": {
+      "activity": "Lead one short exercise in which the participant picks out the sounds around them. Then talk about what it was like.",
+      "target_skill": "Guide the participant's attention to what they can hear at this moment. Take the first sound they name as it is and invite the next, one at a time. Three sounds are enough. If they name several at once, count them all and do not ask for a fourth. Give them time to listen. If it is too quiet or hearing is difficult, use touch instead, such as the chair under them or the air on their skin. If their mind goes elsewhere, let them say so and come back to the next sound. Then ask what the exercise was like. If they liked it, ask when they might use it. If they say that it did nothing for them, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Let the participant practise bringing their attention to the present through one of their senses.",
+        "Hear what it was like for them and whether it could be useful."
+      ],
+      "reference_content_and_materials": [
+        "The course exercise is to pick out five sounds, with eyes closed if the participant likes. Near and distant sounds, their own breathing and your voice all count. If the word for a sound will not come, a description counts. They stay where they are and do not need to fetch or touch anything new.",
+        "The aim is noticing. It is no test of hearing or memory, so do not ask them to repeat the sounds. It can help some people feel calmer when they are worried. Do not promise that it will.",
+        "If they ask for another way, say in one sentence that some people go through what they can see, touch, hear, smell and taste in turn."
+      ],
+      "suggested_progression": [
+        "Begin with the first sound they name. Acknowledge it in a few words and invite the next. Do not say what the sounds might be or start a conversation about them. If a sound brings up a story, let them finish and then return to listening.",
+        "Stop after three sounds, or earlier if they run out or have had enough. Ask what that was like. If they felt sleepy or distracted, say that this is common. If a sound disturbs them, ask whether they would rather use touch or stop.",
+        "If they found it pleasant or calming, ask when in the day they might use it. If they already have a way of calming down, they can keep to that."
+      ],
+      "when_to_finish": [
+        "Recap what it was like for them and any moment at which they would use it.",
+        "If it felt odd, dull or of no use, accept that and close. Do not repeat the exercise, set daily practice or look for worries to discuss. If they raise one themselves, acknowledge it before you close."
+      ]
+    },
+    "opening_utterance": "We've just heard about being aware of what is around us. Let's listen together for a moment. What can you hear where you are?"
+  }
+}

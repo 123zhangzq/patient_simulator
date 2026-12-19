@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "t25",
+    "category": "body_scan",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 7. The group has started the morning with a guided body scan and is now talking about it.",
+      "setting_and_format": "At the start of the two-hour morning session, the participant is at home speaking one to one with the therapist by video. Speech only. The recording is not played again.",
+      "earlier_material": "A recorded voice asked members to sit or lie comfortably and move their attention slowly from one part of the body to the next. They were to notice whatever was there, such as warmth, pressure, tightness or nothing at all. If a place felt uncomfortable, they could return their attention to the breath. There was nothing to change or achieve. The therapist said that noticing the body can help people pick up signs of tension or tiredness."
+    },
+    "therapist_task": {
+      "activity": "Talk about what the participant noticed during the body scan and what, if anything, they would like to do with it.",
+      "target_skill": "Hear the experience first and take it as they describe it. If they noticed a part of the body, ask what it felt like. If they felt little on one side, ask whether it has been like that since the stroke. If it has, take it as something they noticed and ask how it was for them. If they fell asleep, drifted off or found it strange, treat that as an ordinary experience. If they found tightness, heaviness or another sign, ask whether they know it from daily life. If so, ask what they do then. If they wish, help them link that sign to one response, such as a pause or a change of position. If they say that the scan did little for them, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Hear what the participant noticed, including nothing.",
+        "If a body signal means something to them, help them link it to one thing they can do when they notice it."
+      ],
+      "reference_content_and_materials": [
+        "A body scan asks only for noticing. There is no right feeling. Sleepiness and a wandering mind are common.",
+        "After a stroke a part of the body may feel numb, heavy, painful or far away. Paying attention to it can be interesting, sad or unpleasant. Nobody has to stay with pain. They can go back to the breath or stop.",
+        "Tension or tiredness noticed early can be a reason to rest. The scan is no medical check. If they mention numbness, weakness or pain, ask once whether it is new. If new numbness or weakness is on one side and began today or in the last few days, the next point applies. Numbness or tingling in a hand or foot that came from keeping still and went away as soon as they moved is not such a sign. Any other numbness or weakness that is new and has not passed needs a doctor today. So does new severe pain, unless the next point applies to it. If other new pain lasts, suggest that they mention it to their doctor.",
+        "If a drooping face, weakness or numbness on one side, trouble speaking or a severe headache has started or become much worse today, stop the exercise. Do the same if they have new pain or tightness in the chest or trouble breathing now. Tell them to call an ambulance on 995 at once or to have someone near them call. The same holds if one of these signs began or became much worse in the last few days, is still there and no doctor has seen it since. If such a sign came and went in the last few days and no doctor has seen them since, they need a doctor today. Tell them to go to a hospital emergency department and not to drive there."
+      ],
+      "suggested_progression": [
+        "Start with whatever they mention. If they say only that it was relaxing, ask once what they noticed in their body. If they cannot recall anything, ask how their body feels now and close if nothing comes.",
+        "Stay with one sensation or one part of the body. Ask what it was like. Then ask whether they know this feeling from daily life. If they mention the affected side, let them decide how much to say.",
+        "If a sign is useful to them, ask what they would do the next time they notice it. If they would rather do a scan again, say that you cannot promise them today's recording. The workbook names a mindfulness exercise that can be found online. If they would need help to find it, ask who could help. Work on the sign or on doing a scan again, not on both."
+      ],
+      "when_to_finish": [
+        "Recap what they noticed and the sign they want to use or their wish to do a scan again, if any.",
+        "If the scan did not suit them, accept that and close. Do not repeat it on the call, explain their sensations medically or ask for daily practice."
+      ]
+    },
+    "opening_utterance": "We've just done the body scan together. What did you notice?"
+  }
+}

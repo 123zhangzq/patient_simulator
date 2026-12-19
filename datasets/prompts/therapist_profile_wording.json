@@ -1,0 +1,87 @@
+{
+  "2_stroke_severity_course.subtype": {
+    "Ischaemic stroke": "Ischaemic stroke.",
+    "Haemorrhagic stroke": "Haemorrhagic stroke."
+  },
+  "2_stroke_severity_course.recurrence": {
+    "First-ever stroke": "First-ever stroke.",
+    "Recurrent stroke": "Recurrent stroke, with at least one earlier stroke before the most recent event."
+  },
+  "2_stroke_severity_course.phase": {
+    "Subacute phase": "Subacute phase, within the first six months of active recovery and adjustment to daily life.",
+    "Chronic phase": "Chronic phase, six months or more after the stroke."
+  },
+  "2_stroke_severity_course.hemisphere_archetype": {
+    "Left-hemisphere stroke": "Left-hemisphere stroke",
+    "Right-hemisphere stroke": "Right-hemisphere stroke",
+    "Posterior circulation stroke": "Posterior circulation stroke affecting the back of the brain",
+    "Subcortical small vessel disease stroke": "Subcortical small vessel disease"
+  },
+  "2_stroke_severity_course.strategic_location": {
+    "none": "",
+    "Strategic infarct in the left frontotemporal region": " involving the left frontotemporal region",
+    "Strategic infarct in the left thalamus": ", including the left thalamus",
+    "Strategic infarct in the right parietal lobe": " involving the right parietal lobe"
+  },
+  "2_stroke_severity_course.nihss_severity": {
+    "Mild stroke at onset": "mild initial neurological severity",
+    "Moderate stroke at onset": "moderate initial neurological severity",
+    "Severe stroke at onset": "severe initial neurological deficit"
+  },
+  "2_stroke_severity_course.mrs_current": {
+    "mRS 0": "mRS 0, no symptoms at all.",
+    "mRS 1": "mRS 1, no significant disability despite some symptoms. <He> is able to carry out all usual duties and activities.",
+    "mRS 2": "mRS 2, slight disability. <He> is unable to carry out all previous activities, and looks after <his> own basic daily affairs without physical assistance.",
+    "mRS 3": "mRS 3, moderate disability. <He> requires some help in daily life, and walks without assistance.",
+    "mRS 4": "mRS 4, moderately severe disability. <He> cannot walk without assistance and needs hands-on help with bodily care.",
+    "mRS 5": "mRS 5, severe disability. <He> is bedridden and incontinent, and requires constant nursing care and attention."
+  },
+  "2_stroke_severity_course.residual_physical_signs": {
+    "No significant remaining physical signs from the stroke recorded": "No significant remaining physical signs recorded.",
+    "Left-sided weakness": "Left-sided weakness affecting the arm and leg.",
+    "Right-sided weakness": "Right-sided weakness affecting the arm and leg.",
+    "Left spatial neglect": "Left spatial neglect: <he> tends to miss things on the left side, often without noticing.",
+    "Ataxia or imbalance": "Unsteady balance and coordination (ataxia), with a higher risk of falls.",
+    "Visual field loss": "Visual field loss: part of the field of vision on one side is missing, so objects on that side can be missed unless <he> turns <his> head.",
+    "Dysarthria": "Dysarthria (a motor speech problem): <his> speech can sound slurred or unclear."
+  },
+  "3_cognition.overall_vci": {
+    "Mild vascular cognitive impairment": "Mild vascular cognitive impairment.",
+    "Major vascular cognitive impairment": "Major vascular cognitive impairment."
+  },
+  "3_cognition.domains.executive": {
+    "Executive function intact": "Intact. Planning, organising familiar tasks and switching between steps are not recorded as impaired.",
+    "Mildly reduced executive function": "Mildly reduced. Familiar routines go fine, while planning multi-step tasks, organising, or switching between tasks sometimes takes extra effort.",
+    "Moderately reduced executive function": "Moderately reduced. <He> often has trouble planning and ordering the steps of a task, getting started, or adjusting when plans change, and manages better when steps are laid out one at a time.",
+    "Severely reduced executive function": "Severely reduced. <He> cannot plan or organise even simple multi-step tasks without step-by-step guidance, and <his> judgement and flexibility are clearly affected."
+  },
+  "3_cognition.domains.attention": {
+    "Attention and processing speed intact": "Intact. Keeping focus and taking in conversation at a normal pace are not recorded as impaired.",
+    "Mildly reduced attention and processing speed": "Mildly reduced. <He> takes in information a little more slowly and sometimes loses track when several things are said at once or with background distraction.",
+    "Moderately reduced attention and processing speed": "Moderately reduced. <He> is clearly slower to take in and respond to information, easily distracted, and often misses part of longer or faster explanations.",
+    "Severely reduced attention and processing speed": "Severely reduced. <He> is very slow to process information, can hold focus only briefly, and needs short, simple input one piece at a time."
+  },
+  "3_cognition.domains.memory": {
+    "Memory intact": "Intact. No problem remembering recent events, conversations or plans is recorded.",
+    "Mildly reduced memory": "Mildly reduced. <He> sometimes forgets recent details, such as what was said earlier or an upcoming appointment, and a brief reminder or cue usually brings it back.",
+    "Moderately reduced memory": "Moderately reduced. <He> often forgets recent conversations, events and plans and may repeat questions.",
+    "Severely reduced memory": "Severely reduced. Recent events and new information are mostly not retained even with cues, whereas older life memories and long-standing knowledge are better preserved."
+  },
+  "3_cognition.domains.verbal_language": {
+    "Verbal language intact": "Intact. Understanding ordinary speech, finding words and forming sentences are not recorded as impaired.",
+    "Mildly reduced verbal language": "Mildly reduced. <He> converses clearly overall, with occasional hesitation finding a specific word or explaining a complex idea.",
+    "Moderately reduced verbal language": "Moderately reduced. <He> has noticeable word-finding pauses, uses simpler sentences, and has some difficulty understanding long or complex speech.",
+    "Severely reduced verbal language": "Severely reduced. <He> has marked difficulty understanding and producing speech, and relies on short phrases, single words and yes or no answers."
+  },
+  "3_cognition.domains.visuospatial": {
+    "Visuospatial skills intact": "Intact. Judging distance, space and finding <his> way are not recorded as impaired.",
+    "Mildly reduced visuospatial skills": "Mildly reduced. <He> occasionally has difficulty judging distances or finding <his> way in unfamiliar places.",
+    "Moderately reduced visuospatial skills": "Moderately reduced. <He> often misjudges distance and space and has difficulty orienting or finding <his> way even in partly familiar places.",
+    "Severely reduced visuospatial skills": "Severely reduced. <He> has marked difficulty perceiving space and objects, finding <his> way even at home, or orienting clothing and objects."
+  },
+  "3_cognition.trajectory": {
+    "Cognition improving": "Cognition has been improving gradually in recent months.",
+    "Cognition stable": "Cognition has remained stable in recent months.",
+    "Cognition declining": "Thinking skills have felt gradually harder over recent months."
+  }
+}

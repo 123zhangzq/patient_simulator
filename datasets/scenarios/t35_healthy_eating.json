@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t35",
+    "category": "healthy_eating",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 2. The group has been talking about health and lifestyle and has just come to food and drink.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No pictures or recipes are shown.",
+      "earlier_material": "The therapist described a simple guide called My Healthy Plate. Half of the plate is vegetables and fruit. A quarter is wholegrain food such as brown rice. A quarter is fish, beans, eggs, meat or other protein. The group also heard about choosing water over sweet drinks and using less salt, sugar and fat. A doctor or dietitian can say what suits a person's own health."
+    },
+    "therapist_task": {
+      "activity": "Find out how the participant eats on an ordinary day. Help them keep one good habit or choose one small change that they would still enjoy.",
+      "target_skill": "Show interest in what they like and in who cooks before you speak of change. If they have already changed something, ask how they manage to keep it up. If they would miss a favourite food, ask how often or how much would feel right to them. If they eat out, ask what they can choose there. If someone else cooks, find the part they can decide or ask for. If a doctor or dietitian has told them what to eat, stay within that. If they ask about a supplement, a diet or fasting, send them to their doctor or pharmacist. If they say that they are content with the way they eat, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4. The home practice, if the participant chooses it, is one simple goal for their health this week.",
+      "objectives": [
+        "Understand what an ordinary day of eating and drinking looks like for the participant.",
+        "If they wish, help them choose one change that fits their taste, their household and any advice they have been given."
+      ],
+      "reference_content_and_materials": [
+        "Small changes count. Examples are one more serving of vegetables, less gravy, water with a meal, less sugar in coffee or tea, or brown rice mixed with white. Offer one or two only if they have no idea of their own.",
+        "Do not forbid any food. A smaller portion or a special day for a favourite dish may be easier to keep to than giving it up. Do not speak of weight unless they bring it up.",
+        "If they have diabetes, kidney disease or trouble with swallowing, or take a medicine that comes with rules about food, keep to the advice they have been given. A small step in the direction of the general advice, such as less sugar in a drink, needs no permission unless they were told otherwise. For anything larger, such as leaving out meals, eating much less rice or a special diet, the next step is to ask their doctor or dietitian. If swallowing is the difficulty, any change in food or drink goes to their doctor or speech and language therapist first. Do not give amounts, target values or a meal plan. A poor appetite or losing weight without trying is a reason to see the doctor."
+      ],
+      "suggested_progression": [
+        "Start with one meal on an ordinary day. If they describe a healthy habit, ask what makes it easy. If they know what they should eat but do not eat it, ask what gets in the way, without blame.",
+        "Let them name the one thing they would be willing to change. If they want to change everything, ask which would be easiest to start with. If cost, cooking or other people's wishes get in the way, look for a change that works in spite of that.",
+        "Work out when it would first happen. If they expect to be tempted, ask what they would do then. If the cook has to agree, let them say how they would ask. The cook may also say no."
+      ],
+      "when_to_finish": [
+        "Recap the habit they want to keep or the change they have chosen and when it starts.",
+        "If they want to leave things as they are, accept that and close. Do not check the rest of their diet or count what they eat."
+      ]
+    },
+    "opening_utterance": "We've just talked about food and the brain. What do you eat on an ordinary day?"
+  }
+}

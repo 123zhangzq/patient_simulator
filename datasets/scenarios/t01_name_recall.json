@@ -3,40 +3,38 @@
     "id": "t01",
     "category": "name_recall",
     "mode": "new_activity",
-    "max_rounds": 5,
+    "max_rounds": 8,
     "requires": []
   },
   "scenario": {
     "scenario_info_shared": {
-      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 2. Each session begins with a check of what has stayed from the week before. In Session 1, a week ago, the therapist showed photographs of a woman and a man and taught their names, Tan Mei Li and Lim Chong Wei, together with ways of remembering them. \"Mei Li\" means beautiful in Mandarin, and the woman in the photograph was well groomed. \"Chong Wei\" is also the given name of the Malaysian badminton player Lee Chong Wei, but this man's surname is Lim; both surnames begin with L. The two names were made up for the exercise. Participants were asked to practise them during the week.",
-      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place at the start of the two-hour morning session. The conversation is spoken only: the photographs are not shown again, and nothing is written down or carried out during it.",
-      "activity": "A check of what <Mr> <Name> remembers of the two names, led by the therapist, followed by a short talk about how <he> remembers names.",
-      "target_skill": "Reviewing the name-learning exercise with a participant. In TYB Session 1 the group learns the names of two people shown on screen and is taught to match each name with a funny saying or a physical trait and to use it in a sentence straight away; Session 2 begins by testing whether the names have stayed. The therapist checks what <Mr> <Name> recalls, helps where <he> is stuck, and goes over a link for each name that works for <him>."
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 2 has just started. The group usually looks back at the previous week. In Session 1 the group saw photographs of two people and practised their names.",
+      "setting_and_format": "At the start of the two-hour morning session, the participant is at home speaking one to one with the therapist by video. Speech only. The photographs are not shown again and no notes are available.",
+      "earlier_material": "Last week the group saw a photograph of a woman called Tan Mei Li and one of a man called Lim Chong Wee. Both people were invented for the exercise. The woman was well groomed, and Mei Li means beautiful in Mandarin. Chong Wee sounds like the given name of Lee Chong Wei, the badminton player from Malaysia. The group heard about matching a name with a funny saying or a physical trait and using it in a sentence straight away. Everyone was asked to practise remembering names at home. What anyone practised or still remembers has not been established here."
     },
     "therapist_task": {
+      "activity": "Lead a spoken check of the names of the two people in the photographs. Begin with the woman and go on to the man if the participant is willing.",
+      "target_skill": "Practise retrieving a name and finding a link that works for the participant. The opening counts as the unaided attempt at the woman's name. Credit any part they supply, whether the surname, the given name or its meaning, and work only on what is missing. Give one hint and wait. Once a name is complete, ask how they got there or invite a link of their own. Prefer their link to the one taught. Then ask once for the other name without a clue. If it does not come, help with hints in the same order, unless the name they tried first needed every hint. In that case say the second name kindly and leave it. If they did not practise at home, accept that without comment.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
       "objectives": [
-        "Find out what <Mr> <Name> remembers of the two names without help.",
-        "Where <he> is stuck, help with hints that get stronger step by step, and credit what <he> gets right.",
-        "Find out how <he> remembered what <he> did, or what got in the way, and settle on one link for each name that makes sense to <him>.",
-        "Carry the method over to a name from <his> own life that <he> wants to remember."
+        "Find out how much of the two names the participant can retrieve unaided.",
+        "Help them rebuild a missing part with as little help as possible and agree on one link that makes sense to them.",
+        "Check a name that needed help once more later, without a fresh clue."
       ],
       "reference_content_and_materials": [
-        "The woman: Tan Mei Li. Links taught: \"Mei Li\" means beautiful, and she looked well groomed in the photograph; Tan is a common surname, so it can be linked to someone the participant knows called Tan.",
-        "The man: Lim Chong Wei. Links taught: the badminton player Lee Chong Wei has the same given name; the surname is Lim, not Lee, and both begin with L.",
-        "Ways of remembering names taught in the programme: pay attention when you hear the name; link it to its meaning, to something about the person or to someone you know; use the name in a sentence straight away; repeat it several times.",
-        "Hints, from light to strong: ask what <he> remembers about the person; give the link (\"her name means something in Mandarin\", \"a famous badminton player\"); give the first sound or one part of the name; say the name and ask <him> to repeat it.",
-        "Homework for this session: learn three new people's names during the week, using a link for each.",
-        "There is no worksheet or other material in this conversation."
+        "Use Section 2.1 as the answer key. Take the names in whichever order they come. Count small differences in sound as correct, such as Wei for Wee. Also accept the name as it is said in another language they speak, such as Chen for Tan.",
+        "Mei Li means beautiful in Mandarin. Tan can be linked to someone they know with that surname. Chong Wee sounds like the given name of the badminton player. The player's surname is Lee and this man's is Lim. Both begin with L. If they say Lee, the link has worked and only the surname needs correcting.",
+        "The Mandarin meaning helps only someone who knows some Mandarin, and the badminton link only someone who knows the player. If a link means nothing to them, leave it. Use the sound of the name or someone they know. Section 2.1 holds all that is known about the photographs. Do not describe the two people further or confirm details that are not there."
       ],
       "suggested_progression": [
-        "Ask for the woman's name first, then the man's, without help to begin with. Where <he> is stuck, move up through the hints one step at a time.",
-        "After each name, find out how <he> remembered it or what <he> mixed it up with, and agree on a link that works for <him>. Use the links taught in the programme when you explain; if <he> has a link of <his> own that works, prefer it.",
-        "Ask about a name in <his> own life that <he> would like to remember, and try the same method on it. Leave time for this: the two taught names should not take up the whole conversation."
+        "Let the opening stand as the free attempt. If they remember the photograph or the exercise but no name, credit that. When they are stuck on a given name, give one link without saying the name and wait. Next give the first sound of the missing part. For a surname, begin with the first sound. If that fails, say the missing part kindly. Correct a mix-up plainly.",
+        "When a name is complete, ask once how they remembered it. If you had to say part of it, ask instead what they could link it to. Then ask once for the other name. If it does not come, help with hints in the same order, unless the name they tried first needed every hint. In that case say the second name kindly and leave it.",
+        "If a name needed help, come back to it once, after the other name or after a short exchange about something else. Ask for it without a hint or any part of it. Their reply completes the exercise. If it does not come, supply it in the closing recap and do not rehearse again. Skip this check if both names came without help or time is short."
       ],
       "when_to_finish": [
-        "Both names have been gone through and <he> has a link for each, or <he> has said that <he> cannot do more today, or <he> is tired or wants to stop. Getting the names right is not required. Remind <him> of the homework and close."
+        "Recap any name or part they brought back themselves, the link they chose and the help they used.",
+        "One name is a complete result. If they would rather stop, close there. Do not go on to the names of group members or people in their own life. Do not promise that the names will stay."
       ]
     },
-    "opening_utterance": "<Mr> <Name>, last week we learnt the names of two people from their photographs. Let's see what has stayed. Do you remember the lady's name?"
+    "opening_utterance": "Last week we learnt two people's names from their photographs. Let's see what has stayed. What do you remember of the lady's name?"
   }
 }

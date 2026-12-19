@@ -1,0 +1,41 @@
+{
+  "config": {
+    "id": "t16",
+    "category": "one_sided_neglect",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 7. The group is looking back at attention. Members have been talking about how a stroke can change how much people notice of their own body and of the things around them.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. They are talking only. Nothing is shown or demonstrated.",
+      "earlier_material": "The therapist explained that after a stroke some people notice less on one side. They may forget about an arm or a leg, or miss someone who speaks to them from that side. This is called neglect. Others have lost part of their sight on one side, which can look much the same. Both come from the stroke and are different from being careless or rude. The group heard that paying attention to that side on purpose can help and that it is all right to tell people which side to talk from."
+    },
+    "therapist_task": {
+      "activity": "Explore whether the participant misses things on one side of their body or surroundings and what that is like. If it matters to them, find one way to check that side or to let others know what helps.",
+      "target_skill": "Find out what the participant notices in daily life without assuming that they have this difficulty. Follow one situation, such as walking, eating or someone coming up to them. If they miss things on one side, ask how they find out. Then ask what they do about it. If people come up to them from that side, ask how that feels. Then ask what they would want these people to know. Help them choose one habit, such as turning to look, or one short request, such as asking someone to stand on the other side. If they say that both sides feel the same to them, accept that. Do not test them.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Hear whether the participant misses things on one side in an everyday situation and what that is like for them.",
+        "If it matters to them, help them choose one way to check that side or one thing to tell others."
+      ],
+      "reference_content_and_materials": [
+        "Someone with neglect may not know that they have missed something until they bump into it or another person says so. Loss of sight on one side, weakness, numbness and poor hearing are different things and can occur together with it. Leave the cause open and do not tell them that they have neglect.",
+        "Paying attention on purpose can mean pausing, turning the head to look or bringing a weak arm into view. Telling people where to stand is as ordinary as telling them which ear hears better. Other people usually cannot know this unless they are told. If their occupational therapist has asked people to approach from the side they miss, as practice, keep to that.",
+        "They or other people may have noticed that they miss things on one side. If they still drive or ride a motorcycle in that case, say plainly that they should not do so until their doctor knows about it and has agreed. Do not look for a habit that would help them drive. If they mean to go on, say it once more before you close and do not recap it as their choice or as something that works.",
+        "If it happens on the road, on stairs or at the stove, say that their doctor or occupational therapist should hear about it soon. Ask who could be with them at such moments until then. If there is nobody, ask what they could leave or do differently until then. Do not say that a habit makes these moments safe. If no doctor or therapist knows that they miss things on one side, suggest that they mention it at their next visit. Questions about going out alone or being tested go to the same people.",
+        "If loss of sight on one side, a drooping face, weakness or numbness on one side or trouble speaking has started or become much worse today, stop the exercise. Tell them to call an ambulance on 995 at once or to have someone near them call. Do the same if the sign began or became much worse in the last few days, is still there and no doctor has seen it since. If such a sign came and went in the last few days and no doctor has seen them since, they need a doctor today. Tell them to go to a hospital emergency department and not to drive there. A difficulty they have had since the stroke that has not been much worse than usual, even for a short time, is not such a sign."
+      ],
+      "suggested_progression": [
+        "Start from what they say. If what they describe sounds new, ask when it began. If they speak of a weak arm or leg, ask whether they ever forget about it. If they know only from others that they miss things, treat it as something others have noticed. If nothing comes, ask once whether anyone has mentioned something like this to them. Then accept their answer.",
+        "Take one situation and follow what happens. If they feel embarrassed or annoyed, acknowledge it. Ask what they do now. If they already turn to look, choose a seat or ask others to move, stay with that.",
+        "If they want something new, let them choose a habit or a request. Link a habit to a moment when it counts, such as before they get up, go through a doorway or reach for something. For a request, let them say it once in their own words."
+      ],
+      "when_to_finish": [
+        "Recap the situation and the habit or request they chose, or what already works for them.",
+        "If they notice no difference between the sides or do not want to tell anyone, accept that and close. Do not ask them to move, look around or show anything on the call."
+      ]
+    },
+    "opening_utterance": "We've been talking about how a stroke can change what we notice on one side. What have you noticed yourself?"
+  }
+}

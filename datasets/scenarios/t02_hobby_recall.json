@@ -3,42 +3,36 @@
     "id": "t02",
     "category": "hobby_recall",
     "mode": "new_activity",
-    "max_rounds": 6,
+    "max_rounds": 8,
     "requires": []
   },
   "scenario": {
     "scenario_info_shared": {
-      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 1. The session began with a round of introductions in which each member of the group gave a name and a hobby. Four members of <Mr> <Name>'s group said the following. Mr Yusof goes fishing from a jetty most Sunday mornings with his brother-in-law. Mrs Lau bakes, and every Chinese New Year she makes pineapple tarts for her whole block. Mr Gopal plays the harmonica, which he learnt as a boy from an uncle. Mrs Fernandez goes line dancing twice a week at her community centre and wears red boots for it. <Mr> <Name> also introduced <himself>. The therapist then went through ways of remembering new information: pay attention, link it to something you already know or care about, notice an unusual detail, make a short story of it, and repeat it. The group was told that the introductions would be checked later in the session.",
-      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place late in the two-hour morning session, more than an hour after the introductions. The conversation is spoken only: nothing is shown, written down or carried out during it.",
-      "activity": "A check of what <Mr> <Name> remembers of the other members' hobbies, led by the therapist, with practice in tying a name to a hobby.",
-      "target_skill": "Helping a participant remember the other members' names and hobbies. In TYB Session 1 the members introduce themselves with their hobbies and are encouraged to remember each other's names and any special features, and the session teaches ways of improving memory, among them linking new information to what one already knows and making a short story of it. The therapist checks what <Mr> <Name> recalls of who said which hobby, helps where <he> is stuck, and practises with <him> a link or a story for a pair that did not stay."
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 1. More than an hour ago, each member introduced themselves once, with a name and a hobby. The group was told it would return to the introductions later.",
+      "setting_and_format": "Late in the two-hour morning group session, the participant is at home speaking one to one with the therapist by video. Speech only. No photos or notes are available.",
+      "earlier_material": "Mr Yusof goes fishing from a jetty on Sunday mornings with his brother-in-law. Mrs Lau bakes pineapple tarts for her whole block every Chinese New Year. Mr Gopal plays the harmonica, which he learnt as a boy from his uncle. Mrs Fernandez goes line dancing twice a week at her community centre and wears red boots. The participant also introduced themselves. Later the group heard about paying attention, making familiar links, noticing distinctive details, telling a short story and repeating things aloud."
     },
     "therapist_task": {
+      "activity": "Lead a spoken memory exercise using one name and hobby from the group introductions.",
+      "target_skill": "Practise one name and hobby. The opening counts as the unaided attempt. Build on what they supply. If they get stuck, offer one clue and wait. Use their link or help them picture the person doing the activity. If they wish to continue and time allows, ask one unrelated question about a familiar preference unlikely to suggest the pair. Go straight from their reply to the recall check without echoing it or giving a clue. If a related word came up, describe what they recalled and allow for the possibility that it served as a cue.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
       "objectives": [
-        "Find out which of the four members and hobbies <Mr> <Name> remembers without help.",
-        "Where <he> is stuck, help with hints that get stronger step by step, and credit what <he> gets right.",
-        "Work out with <him> a link or a short story for one or two of the pairs that did not stay, using <his> own hobby or experience where it fits.",
-        "Later in the conversation, come back to one pair that needed help and see whether it has stayed."
+        "Lead one spoken memory exercise. Find out what the participant can retrieve unaided, help them connect one name and hobby, then give them a later opportunity to retrieve the pair without a fresh clue.",
+        "The four introductions are the material for choosing a pair."
       ],
       "reference_content_and_materials": [
-        "The four introductions. Mr Yusof: fishing from a jetty on Sunday mornings, with his brother-in-law. Mrs Lau: baking; pineapple tarts for her whole block every Chinese New Year. Mr Gopal: the harmonica, learnt as a boy from an uncle. Mrs Fernandez: line dancing twice a week at her community centre, in red boots.",
-        "Ways of remembering taught in this session, under the programme's phrase AS GOOD AS: Attention; Sorting into groups; Good linkage, which means tying something new to something already known; Acronyms; Storytelling. Then repeat, repeat, repeat.",
-        "What makes a pair stick: a link to the person's own interests, an unusual detail, a small story, and saying it aloud more than once.",
-        "Hints, from light to strong: ask what <he> remembers about the person; give the kind of hobby or the unusual detail; give the first sound of the name; say the pair and ask <him> to repeat it.",
-        "After a stroke it can take longer to bring something back. Slow is not the same as lost, so leave time before helping.",
-        "Homework for this session: remember three new people's names during the week, with a link or a story for each.",
-        "There is no worksheet or other material in this conversation."
+        "Use the pairings in Section 2.1 as the answer key. Begin with a detail they remember. If the hobby is right and the name is missing, keep the hobby and work only on the name. If they recall a name first, ask for the activity.",
+        "For a familiar link, invite them to picture the person doing the activity or to connect the sound of the name with someone they know. Use their link if they have one. Offer one simple association only if they need it. Repeating the pair once can help them practise."
       ],
       "suggested_progression": [
-        "Ask what <he> remembers of the others' hobbies, without help to begin with, and take the members one at a time. Where <he> is stuck, move up through the hints one step at a time.",
-        "Find out what <he> told the group about <his> own hobby and use it. A link to something <he> cares about holds best.",
-        "For one or two pairs that needed help, work out a link or a short story with <him>. If <he> has an idea of <his> own that works, prefer it.",
-        "A few exchanges later, come back to one pair that needed help and ask again, without a hint at first."
+        "Let the opening stand as the free attempt. Saying how many hobbies they remember is an invitation to ask for one. If you named the instrument or activity in the question, it was your clue. Do not say they recalled it. If they are close, wait for completion. When stuck, offer one relevant clue from the introduction without giving the missing word. If they ask for the initial, give just that letter and wait. When the name alone is missing, a first sound can help more than another detail of a hobby you just named. If the hint fails, give the missing part kindly. Correct a wrong pairing without endorsing it.",
+        "Affirm the detail they supplied. Bring the correct pair and their link together briefly. If you gave them the name, give them credit for the association they made.",
+        "After practice, use exactly one intervening exchange on a different familiar subject. The moment they have answered that unrelated question, return to the memory check. Do not pursue the new subject. Keep the pair and its clues out of the gap. Then ask which name and hobby they remember practising. Include no hint, alternatives or part of the pair in this check. If they need the question repeated, repeat it without clues. If they say they cannot recall it on this later check, the attempt is complete. Supply the pair in the closing recap and end. Do not start another rehearsal or ask them to repeat the answer. If the pair was just repeated, allow another gap if time permits."
       ],
       "when_to_finish": [
-        "The four members have been gone through and at least one link or story has been made and checked again, or <he> has said that <he> cannot do more today, or <he> is tired or wants to stop. Getting the pairs right is not required. Remind <him> of the homework and close."
+        "If they would prefer to try later, respect that and close without a diversion. Otherwise briefly recap the pair, the link and what help they used after the later attempt.",
+        "If time runs out before a separate check, leave later recall unknown. Close without requiring all four pairs or a promise to remember."
       ]
     },
-    "opening_utterance": "<Mr> <Name>, this morning everyone told us their name and a hobby. Let's see what has stayed. Whose hobby do you remember?"
+    "opening_utterance": "This morning everyone told us their name and a hobby. Let's see what has stayed. Whose hobby do you remember?"
   }
 }

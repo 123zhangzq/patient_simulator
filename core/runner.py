@@ -2,11 +2,27 @@
 from __future__ import annotations
 
 import json
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 
+from core.utils import DEFAULT_CLOSE_FOLLOWUPS, check_close_followups, close_decision
 from core.providers import load_provider
 from core.usage import print_usage, usage_report
+
+# The tag a therapist text asks for on the line after the spoken words, such as [STATE: stage=2 | open=detail].
+STATE_TAG_RE = re.compile(r"\s*\[STATE\b:?([^\]\n]*)\]?", re.IGNORECASE)
+
+
+def _strip_therapist_controls(content):
+    """Split a therapist reply into the spoken words, whether it closes the session ([END_SESSION] as the last line), and what its
+    STATE tag says (None without one). A tag is taken out wherever the model put it, so that none is left in the words."""
+    states = STATE_TAG_RE.findall(content)
+    content = STATE_TAG_RE.sub("", content).strip()
+    closing = content.splitlines()[-1:] == ["[END_SESSION]"]
+    if closing:
+        content = content[: -len("[END_SESSION]")].strip()
+    return content, closing, states[-1].strip() if states else None
 
 
 def _write_json(path, data):
@@ -36,9 +52,9 @@ def _generate(model, prompt, history, speaker, generation, number):
         parameters["seed"] = (parameters["seed"] + 2 * (number - 1) + int(speaker == "Patient")) % 2**32
     reply = model.reply(_messages(prompt, history, speaker, number), generation=parameters)
     content = reply["content"].strip()
-    closing = speaker == "Therapist" and content.splitlines()[-1:] == ["[END_SESSION]"]
-    if closing:
-        content = content[: -len("[END_SESSION]")].strip()
+    closing, state = False, None
+    if speaker == "Therapist":
+        content, closing, state = _strip_therapist_controls(content)
     if not content:
         raise ValueError(f"{speaker} returned no spoken text in round {number}.")
     usage = {k: reply[k] for k in ("input_tokens", "output_tokens", "total_tokens",
@@ -47,16 +63,20 @@ def _generate(model, prompt, history, speaker, generation, number):
                                     "model", "revision", "request_id") if k in reply}
     if "seed" in parameters:
         usage["requested_seed"] = parameters["seed"]
+    if state:
+        usage["therapist_state"] = state
     return content, closing, usage
 
 
-def _session(folder, instance, therapist, patient, generation, repeat, info, run_usage):
+def _session(folder, instance, therapist, patient, generation, repeat, info, run_usage, *, show_state=False,
+             close_followups=DEFAULT_CLOSE_FOLLOWUPS):
     folder.mkdir(parents=True, exist_ok=False)
-    history = []
+    # The patient is sent the spoken words only. The therapist is sent the same turns with its own STATE lines left in.
+    history, therapist_history = [], []
     session_usage = []
     early_history = instance["therapist"].partition("\n[Earlier conversation]\n")[2].split("\n\n", 1)[0].strip()
     info.update(status="running", repeat=repeat, completed_rounds=0, max_rounds=instance["max_rounds"],
-                generation=generation, therapist_sha256=instance["therapist_sha256"],
+                close_followups=close_followups, generation=generation, therapist_sha256=instance["therapist_sha256"],
                 patient_sha256=instance["patient_sha256"], dataset_version=instance["dataset_version"],
                 mode=instance["mode"], modified=instance.get("modified", False), method=instance.get("method"))
     if "patient_before_method_sha256" in instance:
@@ -73,6 +93,8 @@ def _session(folder, instance, therapist, patient, generation, repeat, info, run
                 readable.write("## Supplied earlier conversation\n\n")
                 readable.write(early_history.replace("\n", "\n\n") + "\n\n")
             readable.write("## New dialogue\n\n")
+            # The round of the therapist's first [END_SESSION]. The session may go on after it (close_decision in core/utils.py).
+            since = stop_reason = None
             for number in range(1, instance["max_rounds"] + 1):
                 closing = False
                 for speaker, model in (("Therapist", therapist), ("Patient", patient)):
@@ -81,13 +103,26 @@ def _session(folder, instance, therapist, patient, generation, repeat, info, run
                     if supplied:
                         content = instance["opening"]
                     else:
+                        seen = therapist_history if speaker == "Therapist" else history
                         content, wants_close, usage = _generate(
-                            model, instance[speaker.lower()], history, speaker, generation, number)
+                            model, instance[speaker.lower()], seen, speaker, generation, number)
                         closing = closing or wants_close
                     turn = {"speaker": speaker, "content": content}
                     history.append(turn)
+                    state_line = f"[STATE: {usage['therapist_state']}]" if "therapist_state" in usage else ""
+                    therapist_history.append(dict(turn, content=f"{content}\n{state_line}") if state_line else turn)
                     source = "fixed_opening" if supplied else "generated"
                     record = {"round": number, **turn, "source": source, **usage}
+                    review = None
+                    if speaker == "Therapist" and closing:
+                        record["therapist_requested_close"] = True
+                    if speaker == "Patient":
+                        # Only now is it decided whether the session ends: the reply to [END_SESSION] may still need an answer.
+                        stop_reason, review = close_decision(history, closing, number, instance["max_rounds"], close_followups, since)
+                        if review is not None:
+                            since = review["since"]
+                            record["close_review"] = review
+                            info.setdefault("close_reviews", []).append({"round": number, **review})
                     log.write(json.dumps(record, ensure_ascii=False) + "\n")
                     log.flush()
                     if not supplied:
@@ -98,10 +133,14 @@ def _session(folder, instance, therapist, patient, generation, repeat, info, run
                     readable.write(f"**{label}**\n\n{content}\n\n")
                     readable.flush()
                     print(f"[Round {number}] {speaker}: {content}", flush=True)
+                    if show_state and state_line:
+                        print(state_line, flush=True)
+                    if review is not None:
+                        print(f"[Round {number}] Close review: {review['signal']}, {review['decision']}", flush=True)
                 info["completed_rounds"] = number
-                if closing:
+                if stop_reason is not None:
                     break
-            info.update(status="completed", stop_reason="therapist_close" if closing else "round_limit")
+            info.update(status="completed", stop_reason=stop_reason)
     except (Exception, KeyboardInterrupt) as exc:
         info["status"] = "interrupted" if isinstance(exc, KeyboardInterrupt) else "failed"
         info["error_type"] = type(exc).__name__
@@ -111,8 +150,10 @@ def _session(folder, instance, therapist, patient, generation, repeat, info, run
         _write_json(meta_path, info)
 
 
-def run(config, instances):
-    """Benchmark every selected patient against one fixed therapist."""
+def run(config, instances, *, show_state=False, close_followups=DEFAULT_CLOSE_FOLLOWUPS):
+    """Benchmark every selected patient against one fixed therapist. show_state prints the therapist's STATE lines as well.
+    close_followups is how many rounds a session may go on after the therapist's [END_SESSION] (close_decision in core/utils.py)."""
+    close_followups = check_close_followups(close_followups)
     models, roles, options = config["models"], config["roles"], config["run"]
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S_%fZ")
     output = Path(options["output_dir"]) / stamp
@@ -123,12 +164,13 @@ def run(config, instances):
     if any(method != methods[0] for method in methods):
         raise ValueError("The instances of one run must all use the same method.")
     # Only record public model settings, never credentials or request headers.
-    public_fields = ("provider", "model_id", "revision", "dtype", "max_context_tokens")
+    public_fields = ("provider", "model_id", "revision", "dtype", "max_context_tokens", "extra_body")
     meta = {"status": "running", "roles": roles, "models": {
         alias: {k: models[alias][k] for k in public_fields if k in models[alias]}
         for alias in (roles["therapist"], *roles["patients"])},
         "instances": [item["id"] for item in instances], "repeats": options["repeats"],
-        "generation": options["generation"], "method": methods[0] if methods else None, "completed_sessions": 0}
+        "generation": options["generation"], "close_followups": close_followups, "method": methods[0] if methods else None,
+        "completed_sessions": 0}
     batch_path = output / "batch_metadata.json"
     run_usage = []
     _write_json(batch_path, meta)
@@ -155,7 +197,7 @@ def run(config, instances):
                     print(f"\n{alias} / {instance['id']} / repeat {repeat}", flush=True)
                     _session(folder, instance, therapist, patient, generation, repeat,
                              {"instance": instance["id"], "therapist": roles["therapist"], "patient": alias},
-                             run_usage)
+                             run_usage, show_state=show_state, close_followups=close_followups)
                     meta["completed_sessions"] += 1
                     _write_json(batch_path, meta)
             del patient

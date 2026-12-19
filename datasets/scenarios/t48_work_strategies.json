@@ -3,43 +3,39 @@
     "id": "t48",
     "category": "work_strategies",
     "mode": "new_activity",
-    "max_rounds": 7,
+    "max_rounds": 12,
     "requires": [
       "works_now"
     ]
   },
   "scenario": {
     "scenario_info_shared": {
-      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 6, the review session. The therapist has gone back over the tips from the last two sessions. For focus: a regular weekly routine, the best time of day for demanding tasks, one thing at a time, fewer distractions, taking notes and repeating things back, knowing one's limits and taking breaks, and managing anxiety. For planning and organising: the steps of goal management, SMART goals, a fixed and labelled place for things, and written instructions and checklists. Participants who are working are now asked how they manage at work.",
-      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place in the second half of the two-hour morning session, after the tea break. The conversation is spoken only: nothing is shown, written down or carried out during it.",
-      "activity": "A talk about how <Mr> <Name> manages <his> tasks at work, led by the therapist.",
-      "target_skill": "Helping a participant use the programme's strategies at work. TYB Session 6 revises what the earlier sessions taught, including the tips for focus and for planning and organisation, and asks the participants to give their own examples as much as possible. The therapist finds out where things go wrong for <Mr> <Name> at work and what <he> already does about it, names what works as one of these strategies, and adds one that fits a problem still open."
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 7. The group is talking about staying well at work after a stroke and has gone back over tips from earlier sessions.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No work documents are shown.",
+      "earlier_material": "These tips were repeated. Do one task at a time and start with the most important one. Write tasks down and keep notes of the steps. Cut down on interruptions. Check whether you are doing what you planned. Take regular breaks. The group also heard that people can ask their employer for changes such as written instructions, other hours, a quieter place or a colleague who checks the work."
     },
     "therapist_task": {
+      "activity": "Take one thing that is difficult for the participant at work. Help them keep, adapt or add one way of managing it.",
+      "target_skill": "Work from one recent example in their working day. Ask what the task was. Then ask at which point it became difficult. If they have a method of their own, ask what makes it work and leave it in place. If they lose track, ask about their notes, the order of their tasks or the interruptions, whichever fits. If mistakes happen when they are tired, ask when they check their work or when they rest, whichever fits. If too much is asked of them, help them put one request into words. If they do not want people at work to know about the stroke, respect that and look for something they can do on their own. If they say that work is going well, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4. The home practice, if the participant chooses it, is to look for one task at work that might need a change or some support.",
       "objectives": [
-        "Find out what <Mr> <Name>'s work involves now and where things go wrong, with a recent example.",
-        "Find out what <he> already does to manage, and name what works as a strategy.",
-        "Add one strategy, or adjust one <he> has, for a problem that is still open, and agree when <he> will first use it."
+        "Understand one difficulty in the participant's working day and what they already do about it.",
+        "If they wish, help them choose one way of managing it that their work allows."
       ],
       "reference_content_and_materials": [
-        "Tips for focus, as taught: follow a regular weekly routine, which frees attention for new things. Put demanding tasks at the best time of day. Do one task at a time: break it down, set priorities, make a list, let go of what is not essential. Cut down distractions and interruptions. Take written notes, and repeat new information back to check it. Know your limits: allow more time, take regular short breaks. Calm down before a task that needs full concentration.",
-        "Steps of goal management: stop and ask what the goal is, define the main task, list the steps, write them down, do one at a time, and check that what is being done is what was planned.",
-        "Tips for organising: keep things in a fixed, labelled place; use written instructions or a checklist for a new system; keep the system up daily until it is a habit.",
-        "At work it is reasonable to ask for a small adjustment, such as instructions in writing, a quieter place for a demanding task, or a short break.",
-        "One deliberate check at the end of a task works better than checking over and over, and checking works better after a short break than when tired.",
-        "Homework for this session: use the one strategy agreed today at work this week.",
-        "There is no worksheet or other material in this conversation."
+        "Useful ways include a short list for the day, notes of the steps for a new task and a set time for messages. Others are a quiet time for demanding work, repeating an instruction back and one careful check after a break. Ask for their own idea first. If they have none, offer one that fits the example. For talking at work, they can prepare a few sentences beforehand, ask for the main points in writing or say that they need a moment.",
+        "A request to a manager or colleague can be short. The participant can say calmly what is difficult and what would help, and ask what is possible. The other person may say no or suggest something else.",
+        "Do not judge whether they can do the job. Do not advise them to resign, to tell people about their stroke or to hide it. Stay within any limits their doctor has set, such as on lifting or hours. If a slip could hurt them or someone else, for example when driving or using a machine, say plainly that they should ask their doctor before they go on with that task."
       ],
       "suggested_progression": [
-        "Ask what <his> working day looks like and get a recent example of something that went wrong.",
-        "Find out what <he> already does to manage. Name each thing that works as a strategy and say why it works.",
-        "Take one problem that is still open and work out one strategy for it, starting from what <he> already does.",
-        "Agree when <he> will first use it and how <he> will tell whether it helps."
+        "Begin with a recent day at work. If they say only that it is stressful or busy, ask for one moment when it got too much. If they say all is well, ask what helps and leave it there. If they have not started again yet, ask which part of the job they expect to be hardest and work on that.",
+        "Stay with the example. Find out whether the trouble is remembering, concentrating, finding words, speed, tiredness or other people's demands. Build on what they already do. If a tip would not be possible in their job, drop it and ask what would be.",
+        "If they have chosen something, ask when they would first try it. If the plan is still vague, ask how it would look on that day. If it needs a manager or colleague to agree, let them say how they would ask."
       ],
       "when_to_finish": [
-        "<He> has one strategy to use at work this week that <he> thinks is workable, or has given a reason to leave things as they are, or <he> is tired or wants to stop. Remind <him> of the homework and close."
+        "Recap the situation and the way they want to manage it, or what already works.",
+        "If they want to leave things as they are, accept that and close. Do not go on to another problem at work or ask about their performance."
       ]
     },
-    "opening_utterance": "<Mr> <Name>, you're one of the people here who is working. How do you manage your tasks at work these days?"
+    "opening_utterance": "We've been talking about managing at work after a stroke. How are things with work at the moment?"
   }
 }

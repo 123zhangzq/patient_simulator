@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t32",
+    "category": "sleep_and_memory",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 2. The group has been talking about health and lifestyle and has just heard why sleep matters for memory.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No notes or worksheets are shown.",
+      "earlier_material": "The therapist explained that the brain goes on sorting the day's information during sleep. Enough sleep helps new information to stay and makes it easier to recall. One way to use this is to go over something briefly in the evening, before going to bed, and to try to recall it the next morning. The therapist added that sleep comes first and that nobody should stay awake to learn."
+    },
+    "therapist_task": {
+      "activity": "Talk about how sleep and memory go together for the participant. If they wish, plan a short moment in the evening to go over one thing they want to remember.",
+      "target_skill": "Start from what they have noticed about their own nights and mornings. If they already go over things in bed, ask whether it calms them or keeps them awake. If they want to try a review, help them choose one small thing that matters to them, such as a name or the plan for the next day. Let them decide when they would go over it and how they would check it in the morning. If their mind races at night or they sleep badly, do not add a task at bedtime. Ask whether an earlier quiet moment would suit them better. If they prefer to write things down or simply to sleep, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand what the participant notices about sleep and their own memory.",
+        "If they wish, help them plan one calm review of something useful and a simple check the next morning."
+      ],
+      "reference_content_and_materials": [
+        "During sleep the brain sorts and stores what came in during the day. After a poor night it is often harder to concentrate and to take things in. Sleep is one influence among several, so do not promise that a review will work.",
+        "Keep a review short. One thing is enough for a first try. They can say it over or picture it and then leave it alone. This is done before they go to bed, so that the bed stays a place for sleep. In the morning they try to recall it before looking at a note. If something is missing, they look it up and nothing is lost.",
+        "If something they forgot comes back to them in bed, it can wait until the morning, unless it is urgent, such as the stove or a medicine. Appointments and medicines still belong in a note or with the usual reminder. Lasting trouble with sleep is a matter for their doctor."
+      ],
+      "suggested_progression": [
+        "Begin with a recent night and the day that followed. If they see no link between sleep and memory, accept that. If sleeping badly is their main concern, acknowledge it and ask how it affects their memory the next day. Give no advice on sleep here. If they say they forget everything overnight, ask what they would like to have ready in the morning, such as the plan for the day.",
+        "If there is something they want to keep in mind from one day to the next, ask how they deal with it now. If a note or calendar works, leave it in place. If they are curious about a review, let them choose the item and put it into a few words. Help them shorten it if it is long.",
+        "Let them decide when they would go over it and what they would do in the morning. If evenings are busy, shared with others or very tiring, find another quiet moment. If someone else would remind them, that person still has to agree."
+      ],
+      "when_to_finish": [
+        "Recap what they want to remember, when they would go over it and how they would check it in the morning.",
+        "If they do not want to try it, accept that and close. Do not go through their sleep habits or test what they remember from today."
+      ]
+    },
+    "opening_utterance": "We've just heard that sleep helps us remember. What have you noticed about your memory after a good night or a bad one?"
+  }
+}

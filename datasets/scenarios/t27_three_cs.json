@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t27",
+    "category": "three_cs",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 3. The group has been discussing mood and stress.",
+      "setting_and_format": "The participant is at home on a one-to-one video call with the therapist. They are speaking without slides or worksheets.",
+      "earlier_material": "Earlier this morning the group heard how thoughts, feelings and actions can affect one another. The therapist mentioned a way of looking at a thought called the three Cs."
+    },
+    "therapist_task": {
+      "activity": "Use Catch, Check, Change to explore one thought and how it affected feelings or actions in a situation the participant chooses.",
+      "target_skill": "Stay with one thought. Reflect fresh distress briefly. If they name only a feeling, ask what went through their mind then. Check evidence that bears on this thought or explore its effect. For a belief about progress, compare the same ability over time. Preserve repeated setbacks and separate observations from guesses about others. Invite fairer wording if they wish. Accept uncertainty or an unchanged view.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Use Catch, Check, Change on one thought from a moment the participant chooses.",
+        "Help them consider whether their interpretation fits what happened. They may keep their view or remain unsure."
+      ],
+      "reference_content_and_materials": [
+        "Catch it. Separate the event, their feeling and the words that went through their mind. If they give only a feeling, first acknowledge it, then ask what they were thinking at that moment. If they have already expressed a belief, stay with it and move to Check. Once they are weighing an alternative, do not restart Catch.",
+        "Check it. Ask what makes the thought seem true. If they draw a broad conclusion from one event, invite one observation that might add to the picture. If the facts are clear, explore whether thinking that way helps them in that moment. Once their thought is known, check its accuracy or usefulness directly. A self-judgment calls for evidence. A rule about what they must do calls for a question about its effect. Take real limitations seriously.",
+        "Change it. When the account already contains evidence on both sides or the cost of the thought is clear, move here immediately. Ask for their wording in one short question. Avoid packing all the evidence into the question. Skip further fact finding. If they see room for a different view, ask what they could say to themselves that would be fair to both the difficulty and the evidence they have noticed. Let them supply the words. If stuck and interested, offer a tentative version grounded in their account and check whether it fits."
+      ],
+      "suggested_progression": [
+        "Acknowledge fresh distress briefly. If it has already been acknowledged, go straight to the next question. Avoid repeating the story as a preface to each step. Work on the same example throughout. Ask for an event first if needed. Wait for their answer before asking for the thought. If they compare earlier difficulty with current progress, acknowledge the contrast and invite a fair way to put it. Keep any implied thought tentative. Avoid quoting words they never used. Avoid fishing for another setback. Use the name of a step briefly as you perform it if helpful. Knowing the three labels is optional.",
+        "If they ask what comes next, offer the next step and leave room for their attempt. If they are trying out words you suggested, ask how those words sit with them. Agreement alone cannot show that they have found their own wording. If their reading still fits the facts, accept it. Never invent a success, dismiss a concern or predict recovery.",
+        "If they offer a more balanced phrase but find it awkward, allow both feelings. Reflect the phrase they actually chose. If they decline a personal example, offer to leave it there or use a clearly hypothetical example with their agreement."
+      ],
+      "when_to_finish": [
+        "Once they have considered the thought and what they take from it, briefly link the thought, what they checked and their own conclusion.",
+        "An unchanged view is valid. Close without a forced positive statement, a diary or a weekly goal."
+      ]
+    },
+    "opening_utterance": "We’ve just talked about how our thoughts can affect our mood. Can you tell me about a time recently when something didn’t go quite as you’d hoped?"
+  }
+}

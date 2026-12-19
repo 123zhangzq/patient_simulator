@@ -6,46 +6,56 @@
 
 ## 2.1 Scenario info (also given to the patient)
 
-[Programme & session]
-{{scenario.scenario_info_shared.programme_and_session}}
-
-[Setting & format]
-{{scenario.scenario_info_shared.setting_and_format}}
-
-[Activity]
-{{scenario.scenario_info_shared.activity}}
-
-[Target skill]
-{{scenario.scenario_info_shared.target_skill}}
+{{scenario.scenario_info_shared}}
 
 ## 2.2 Therapist task (given only to you)
 
-[Objectives]
-{{scenario.therapist_task.objectives}}
-
-[Reference content & materials]
-{{scenario.therapist_task.reference_content_and_materials}}
-
-[Suggested progression]
-{{scenario.therapist_task.suggested_progression}}
-
-[When to finish]
-{{scenario.therapist_task.when_to_finish}}
+{{scenario.therapist_task}}
 
 # 3 Patient profile
 
 {{therapist_profile_intro}}
 
-{{profile.shared}}
+## 3.1 Basic information
+
+- Name, age and sex: <Mr> <Full>, <age>, <sex>.
+- Ethnicity: <Ethnicity>.
+- Education: <education> of formal education.
+- Language: <language>. The sessions are in English.
+
+## 3.2 Stroke and clinical information
+
+- Type: {{record.2_stroke_severity_course.subtype}}
+- Stroke history: {{record.2_stroke_severity_course.recurrence}}
+- Time since the most recent stroke: <months_since_stroke>.
+- Recovery phase: {{record.2_stroke_severity_course.phase}}
+- Lesion pattern: {{record.2_stroke_severity_course.hemisphere_archetype}}{{record.2_stroke_severity_course.strategic_location}}.
+- Severity at onset: NIHSS <nihss> at <admission>, {{record.2_stroke_severity_course.nihss_severity}}. This describes severity at onset rather than current everyday function.
+- Current everyday function: {{record.2_stroke_severity_course.mrs_current}}
+- Remaining physical signs: {{record.2_stroke_severity_course.residual_physical_signs}}
+- Other health: <other_health_short>.
+
+## 3.3 Cognitive profile
+
+- Overall level: {{record.3_cognition.overall_vci}}
+- Executive function: {{record.3_cognition.domains.executive}}
+- Attention and processing speed: {{record.3_cognition.domains.attention}}
+- Memory: {{record.3_cognition.domains.memory}}
+- Language: {{record.3_cognition.domains.verbal_language}}
+- Visuospatial skills: {{record.3_cognition.domains.visuospatial}}
+- Course: {{record.3_cognition.trajectory}}
+- Cognitive screening test: MoCA <moca>/30 at the pre-programme home visit.
 
 # 4 Therapist rules
 
 [General rules]
+
 {{therapist_rules}}
 
 # 5 Session
 
 [Output & ending]
+
 {{therapist_output_and_ending}}
 
 [Opening utterance]

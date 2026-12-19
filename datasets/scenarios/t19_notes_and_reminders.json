@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t19",
+    "category": "notes_and_reminders",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 5. The group has been talking about planning and organisation, including writing things down.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No worksheets or notes are shown.",
+      "earlier_material": "The therapist described aids that keep information for us. A diary, a wall calendar, a checklist, a notebook, an alarm on the phone, a photograph and a voice recording were given as examples. The group heard that nobody can hold everything in mind and that writing something down leaves more room for thinking."
+    },
+    "therapist_task": {
+      "activity": "Review how the participant keeps track of one thing they need to remember. Help them keep their method or put right the step at which it could fail.",
+      "target_skill": "Take one real thing they need to remember in the next few days. Follow it from the moment they heard about it to the moment they need it. Ask first how they keep track of it. If it is written down or stored, ask where it is kept and then what makes them look. Work only on the step that could fail. If they do not record it and it sometimes gets lost, ask what would be the easiest way for them to record it. If they record it but forget to look, tie looking at it to something they already do. If they look but cannot make sense of it, ask which detail was missing. If writing or reading is hard, ask about an alarm, a photograph or a recording. If someone else keeps track for them, ask whether they would like to do some of it themselves. A method that works is enough.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand how the participant keeps track of one appointment, task or message at present.",
+        "Help them keep that method or put one weak step right."
+      ],
+      "reference_content_and_materials": [
+        "Think of three steps. The information has to be recorded, kept where it can be found and looked at in time. One place works better than many scraps of paper.",
+        "A useful note says what, when and where. A list can be ticked off. An alarm needs to say what it is for. Paper and phone are equally good.",
+        "Using an aid is a way of managing. It is no sign of failure. If medicines are what they forget, a reminder at the usual time is fine. The time and the way of taking a medicine stay as prescribed. If doses are often missed, suggest that they tell their doctor or pharmacist."
+      ],
+      "suggested_progression": [
+        "Start with the thing they name and ask how they are keeping track of it. If nothing is coming up, take something that comes round regularly, such as a bill or a visit, or the last thing they had to remember. If they keep things in their head and that works for them, accept it.",
+        "Go through it step by step and find the step that could fail, if there is one. Ask how they would put it right before you offer an idea. If notes end up in many places, ask which one place at home they pass every day and could keep them in. If the method works but they keep checking it, hear that first. Then ask what would show them that they have already checked.",
+        "Let them say what they will do for this one thing. If it needs a purchase, a setting on the phone or another person, do not count on it yet. Ask how they would manage until then."
+      ],
+      "when_to_finish": [
+        "Recap what they will record, where it will be and what will make them look.",
+        "If they say that their method works or they prefer to rely on someone else, accept that and close. Do not introduce a second tool or test their memory."
+      ]
+    },
+    "opening_utterance": "We've been talking about notes, calendars and reminders. What's coming up that you need to remember?"
+  }
+}

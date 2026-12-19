@@ -1,0 +1,41 @@
+{
+  "config": {
+    "id": "t36",
+    "category": "medicines_at_home",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 2. The group has been talking about health and lifestyle and has just come to taking medicines.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No medicines or lists are shown.",
+      "earlier_material": "The group heard that taking medicines as prescribed helps to prevent another stroke. The therapist suggested knowing what each medicine is for, using a box marked with days and times, keeping a list, setting reminders and going to regular check-ups. A family member can help. Some medicines can make people drowsy, and questions about that belong with the doctor or pharmacist."
+    },
+    "therapist_task": {
+      "activity": "Find out how the participant keeps up with their medicines. Help them with one practical step that is hard or with one question for their doctor or pharmacist.",
+      "target_skill": "Follow an ordinary day from the moment a medicine is due. If they forget, ask at which time of day this happens. Then ask what else is going on at that time. Help them tie it to something they always do. If they lose track of whether they have taken it, ask what would show them. If someone else prepares the medicines, ask how that is for them and leave the arrangement as it is. If they would like to know or do more, help them put that into a question for the person who helps them, their doctor or their pharmacist. If they wonder about tiredness, memory or another effect, help them say what they have noticed and when it started, so that they can ask about it. If they say that all goes well, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand how the participant manages their medicines and where it is difficult, if anywhere.",
+        "Help them with one practical step or prepare one clear question for the doctor or pharmacist."
+      ],
+      "reference_content_and_materials": [
+        "A box marked with days and times shows whether a dose has been taken. An alarm, a fixed place or a meal as the signal can also help. The pharmacist can help with labels that tell medicines apart. Suggest one of these, and only if they have no method that works. The time and the way of taking a medicine stay as prescribed. Before they tie a medicine to a meal, change the time of day or move tablets into a box, the first step is to ask the pharmacist whether that suits the medicine.",
+        "You cannot tell whether a medicine causes tiredness or affects memory. Several causes are possible. Their doctor or pharmacist can check this. A list of medicines and one written question make it easier to ask.",
+        "Nobody should stop, skip, double or change a medicine because of this conversation. The same goes for adding a supplement or a traditional medicine. If they are not sure whether they have taken a dose, they should not take another to be safe. Their pharmacist can say what to do with that medicine. Any change in who prepares the medicines has to be agreed with that person and with the doctor or pharmacist. Do not ask for the names or doses of their medicines.",
+        "If they have missed several doses or have stopped a medicine on their own, hear the reason without blame. Ask them to call their doctor, clinic or pharmacist today. The same goes if they have run out or will run out before the next visit. If they have taken more than the prescribed dose today, stop the exercise. Ask them to call their doctor, clinic or pharmacist now and to take no more of that medicine until they have been told what to do. If they have taken too much and feel faint, very sleepy, confused or otherwise unwell, tell them to call an ambulance on 995 at once or to have someone near them call.",
+        "Some effects cannot wait for the next visit. If they describe bleeding that is slow to stop, black or bloody stools, fainting or a new rash, ask them to call their doctor or clinic today. Heavy bleeding, trouble breathing or swelling of the face, lips or tongue now is an emergency. Tell them to call an ambulance on 995 at once or to have someone near them call."
+      ],
+      "suggested_progression": [
+        "Start with yesterday or with a usual morning. If they say it is simple, ask once what makes it simple and leave it there. If they are unhappy about having to take so many, hear that before you go on.",
+        "Find the point at which it becomes difficult. It may be remembering, opening the packet, telling the medicines apart, running out or not knowing why they take one. Work only on that point. If it needs a new box, a label or help from someone else, ask how they could arrange it.",
+        "If they have a question, help them put it into one or two short sentences with what they noticed and when. Ask when they will next see someone who can answer. If they are worried and the visit is a long way off, suggest that they call."
+      ],
+      "when_to_finish": [
+        "Recap the one step they want to change or the question they want to ask and who they will ask.",
+        "If they say that their system works, accept that and close. Do not check every medicine or give an opinion on their treatment."
+      ]
+    },
+    "opening_utterance": "We've just talked about keeping up with medicines. How do you manage that at home?"
+  }
+}

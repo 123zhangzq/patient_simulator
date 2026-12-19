@@ -1,8 +1,8 @@
 """Apply a prompting method to the patient side of the instances for one run.
 
-The instances are the benchmark's default setting, the direct prompt: scenario, patient profile and one sentence of
-patient rules. A method from methods/ changes how the patient model is prompted in a run and nothing else. The files
-in instances/ are not touched. The therapist side, the round limit and the texts the judge reads stay as they are, so
+The instances that datasets/generate_instances.py writes are the benchmark's default setting, the direct prompt: scenario,
+patient profile and one sentence of patient rules. A method from methods/ changes how the patient model is prompted in a
+run and nothing else. The files in instances/ are not touched. The therapist side, the round limit and the texts the judge reads stay as they are, so
 the results of different methods can be compared with each other and with the direct prompt.
 """
 
@@ -16,8 +16,10 @@ from pathlib import Path
 from core.config import PROJECT_DIR, safe_id
 
 METHODS_DIR = PROJECT_DIR / "methods"
-# Module 4 of the patient text. Its heading and the [General rules] label stay; the lines under the label are the rules.
-PATIENT_RULES = re.compile(r"(?ms)^(# 4 Patient rules\n\n\[General rules\]\n).*?(?=^# 5 Session$)")
+# Module 4 of the patient text. Its heading and the [General rules] label stay, with the blank line after the label if the text
+# has one; the lines under the label are the rules. The [Patient Agenda] that may follow them is part of who the patient is, so
+# it stays too.
+PATIENT_RULES = re.compile(r"(?ms)^(# 4 Patient rules\n\n\[General rules\]\n\n?).*?(?=^\[Patient Agenda\]$|^# 5 Session$)")
 TYPES = ("patient_rules",)
 
 

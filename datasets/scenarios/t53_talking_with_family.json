@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "t53",
+    "category": "talking_with_family",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 5 has just started. The group is looking back at attention and is about to go on to communication.",
+      "setting_and_format": "At the start of the two-hour morning session, the participant is at home speaking one to one with the therapist by video. Speech only. Nobody else takes part in the conversation.",
+      "earlier_material": "Last week the group heard that noise and interruptions make it harder to pay attention and that it can help to turn the television off. Saying something back is a way of checking that it was understood. Thinking can be slower after a stroke, so it helps to allow more time."
+    },
+    "therapist_task": {
+      "activity": "Explore one kind of everyday conversation that goes wrong or causes tension. If there is one, help the participant find one way of making it easier.",
+      "target_skill": "Take one recent conversation and find out what was difficult. If too much came at once, ask what would have helped them follow. If reminders annoy them, hear how that feels and ask how they would like to be reminded. If plans changed suddenly, ask how much notice they need. If the problem was the tone or the words used, ask what they would prefer. If they lost their temper, ask what came just before. Help them choose one step. It can be something they do themselves, such as turning the television off or saying the main point back, or one thing to ask for. If their conversations go well, ask what makes them work and leave it there.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand one kind of everyday conversation from the participant's point of view.",
+        "If they wish, help them decide on one way of making it easier, either by doing something or by asking for something."
+      ],
+      "reference_content_and_materials": [
+        "It can help to turn off the television, face each other, keep to one topic, use short sentences, say the main point back or ask for a pause. A note or a calendar that both can see can take the place of some reminders. Leave reminders about medicines, the stove or going out alone in place.",
+        "A request is easier to hear at a calm moment. It can be one sentence that says what helps, such as being told a day ahead. The other person may see things differently and needs a chance to answer.",
+        "You know only one side. Do not explain why the other person behaves as they do or decide who is right. If they say that they have hit or threatened someone, or fear that they might, do not look for a tip. Say plainly that their doctor should know about this, and ask when they could tell the doctor.",
+        "If they tell you that someone hurts or threatens them or withholds care, stop the exercise. Ask first whether they can speak freely where they are. If they cannot, do not ask for details. Say only that they can tell their doctor or someone they trust when they are alone, and close. If they can, ask whether they are safe now. If they are in danger now, tell them to call the police on 999, or an ambulance on 995 if they are hurt. Otherwise encourage them to tell someone they trust, their doctor or a medical social worker. If this is your last turn, ask no question. On that turn, if they have not said that they can speak freely, say only that they can tell their doctor or someone they trust when they are alone, and close. If they have said so, tell them to call 999 if they are in danger now or 995 if they are hurt, encourage them to tell someone they trust, and close. Do not return to the exercise."
+      ],
+      "suggested_progression": [
+        "Start with a recent example. If they say only that the family talks too much or does not listen, ask for one moment this week. If they cannot recall one, ask what usually happens. If they have no family at home, use a conversation with a helper, a friend or a relative.",
+        "Find the point at which it went wrong and what they did then. If they have found something that works with one person, ask whether it could work with others. If they feel treated like a child, acknowledge that before you look for a solution.",
+        "Help them decide on one step. If it is something they do, such as repeating the main point, ask when they would try it. If it is a request, let them say it once in their own words. You cannot know how the other person will answer."
+      ],
+      "when_to_finish": [
+        "Recap the situation and what they want to do or ask for.",
+        "If they would rather leave it as it is, accept that and close. Do not act out the argument or offer to speak to the family."
+      ]
+    },
+    "opening_utterance": "We've been talking about what makes it easier to follow what people say. How do you find conversations with the people you see most?"
+  }
+}

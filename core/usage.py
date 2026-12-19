@@ -37,6 +37,7 @@ def usage_report(records):
 
 
 def print_usage(summary, label="Usage"):
+    """Only OpenRouter reports what a call cost. The vendors' own APIs report tokens only, so their calls count as unreported."""
     def display(field, money=False):
         value = summary[field]
         if value is None:
@@ -49,5 +50,5 @@ def print_usage(summary, label="Usage"):
 
     print(f"[{label}] {summary['calls']} call(s) | "
           f"input={display('input_tokens')}, output={display('output_tokens')}, "
-          f"total={display('total_tokens')} tokens | OpenRouter cost={display('cost_usd', True)} USD",
+          f"total={display('total_tokens')} tokens | reported cost={display('cost_usd', True)} USD",
           flush=True)

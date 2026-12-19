@@ -1,0 +1,41 @@
+{
+  "config": {
+    "id": "t40",
+    "category": "eating_difficulties",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 3 has just started. The group usually looks back at the previous week. Session 2 was about health and lifestyle, including food.",
+      "setting_and_format": "At the start of the two-hour morning session, the participant is at home speaking one to one with the therapist by video. Speech only. Nobody is asked to eat or drink during the conversation.",
+      "earlier_material": "Last week the group heard that balanced meals are part of looking after the brain. The therapist said that a stroke can make eating harder, through a poor appetite, trouble with swallowing or a weak hand. Such difficulties should be mentioned to the doctor. A speech therapist can help with swallowing and an occupational therapist with using the hand."
+    },
+    "therapist_task": {
+      "activity": "Find out what meals are like for the participant now. Help them with one thing that would make eating easier or with what to tell their doctor.",
+      "target_skill": "Keep to the difficulty they name. If a weak hand is the problem, ask what they manage themselves. Then ask which step they would most like to be easier. If they are practising eating with the weak hand and it feels slow, ask whether anything goes a little better than at first. If they have no appetite, ask how long this has been so. If swallowing is hard, ask first when it began. Then ask whether their doctor knows, and give no advice on how to swallow. If eating in company embarrasses them, hear that first. If someone helps them at meals, ask how that is for them. If they say that eating is no trouble, ask once whether any part of a meal takes more effort than before. If not, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand what is hard or good about meals for the participant at present.",
+        "Help them choose one practical change at the table or prepare what they want to tell their doctor."
+      ],
+      "reference_content_and_materials": [
+        "For a weak hand, more time, a bowl with a rim or cutlery that is easier to hold can help. An occupational therapist can show them what suits their hand. Having help with part of a meal is fine. For a poor appetite, more time and a quiet table can help. Offer none of these for trouble with swallowing. If they have diabetes, whether smaller meals more often would suit them is a question for their doctor or dietitian. Progress may be small, such as spilling less or managing a few spoonfuls without help. It counts if it matters to them.",
+        "Some things should be checked by a doctor soon. They are coughing or choking at meals that has gone on for longer than a few days, losing weight without trying, and eating or drinking very little for several days. Someone who takes medicine for diabetes and hardly eats should call their doctor or clinic today. So should someone who cannot swallow their medicines. They should not stop or crush tablets without asking. A fever, a chesty cough or shortness of breath in someone who coughs or chokes at meals also needs a doctor today.",
+        "Do not suggest foods, supplements or swallowing exercises. If a doctor, speech and language therapist or dietitian has told them how or what to eat and drink, keep to that. If they have stopped following it or use a method of their own for swallowing, encourage them to check with that person soon.",
+        "After a stroke some people miss the food on one side of the plate. If they or others have noticed this, turning the plate can help, and their occupational therapist should know. A poor appetite can go together with low mood. If both have lasted for more than two weeks, they should talk to their doctor.",
+        "If trouble swallowing or speaking, a drooping face, or weakness or numbness on one side has started or become much worse today, stop the exercise. Tell them to call an ambulance on 995 at once or to have someone near them call. Do the same if the sign began or became much worse in the last few days, is still there and no doctor has seen it since. If such a sign came and went in the last few days and no doctor has seen them since, they need a doctor today. Tell them to go to a hospital emergency department and not to drive there. A single cough or choke at a meal that passed at once is not such a sign. If they take medicine for diabetes, have eaten very little and feel shaky, sweaty, faint or confused now, stop the exercise as well. Tell them to do at once what they were taught for low blood sugar and to get someone to stay with them. If nobody is near or it does not pass, tell them to call an ambulance on 995."
+      ],
+      "suggested_progression": [
+        "Start with a recent meal. If they cannot recall one, ask how meals usually go. If they say only that they cannot eat, ask what stops them. If that is not clear, ask about the appetite, the swallowing and the hand, one at a time. If they say it has got better, ask what helped. If they tell you about a change in what they eat, acknowledge it briefly and ask how the eating itself goes.",
+        "Follow that one difficulty. Ask what they have tried. If they eat with others, ask what the others do when it gets difficult. If they force themselves to eat, acknowledge the effort. If they eat very little, ask whether they take medicine for diabetes. If they do not know, ask who looks after their medicines and urge them to tell that person today how little they eat. If they want to do more themselves, let them choose a small part of one meal.",
+        "If there is something their doctor should know, help them put it into a few words. These can include what happens, when it started and how often. Ask when they could tell the doctor. If it is one of the matters that need a doctor today, tell them to call today. If it is one of the things that a doctor should check soon, say that it should not wait for the next routine visit. If there is nothing for the doctor, ask when they would try the change."
+      ],
+      "when_to_finish": [
+        "Recap the change they want to try or what they want to tell their doctor.",
+        "If they say that meals go well or prefer not to talk about it, accept that and close. Do not go through what they eat or set an amount."
+      ]
+    },
+    "opening_utterance": "Last week we heard that a stroke can make eating harder. How do you manage at mealtimes these days?"
+  }
+}

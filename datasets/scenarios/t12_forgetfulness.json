@@ -3,43 +3,36 @@
     "id": "t12",
     "category": "forgetfulness",
     "mode": "new_activity",
-    "max_rounds": 6,
+    "max_rounds": 12,
     "requires": []
   },
   "scenario": {
     "scenario_info_shared": {
-      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 1, on memory and thinking difficulties after stroke. The therapist has just described the changes that are common after a stroke: taking longer to think and to answer, forgetting what one has been told, trouble finding words, and trouble doing two things at once. She has also described how these differ from the ordinary changes of getting older, and how memory works in three steps. Participants are now asked about their own experience.",
-      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place in the first half of the two-hour morning session, before the tea break. The conversation is spoken only: nothing is shown, written down or carried out during it.",
-      "activity": "A talk about <Mr> <Name>'s own experience of forgetting since the stroke, led by the therapist.",
-      "target_skill": "Talking with a participant about their memory difficulties since the stroke. The aims of TYB Session 1 include recognising the memory and thinking difficulties that follow a stroke and telling them apart from the normal changes of ageing; after explaining them, the therapist asks the participants about their own experience and how it affects their recovery. The therapist draws out <Mr> <Name>'s own examples of forgetting, relates them in plain words to what the programme describes, and talks with <him> about one way of coping."
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 1. The group has been talking about memory and thinking after stroke.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. No worksheets or notes are shown.",
+      "earlier_material": "Earlier the group heard about taking longer to think, forgetting something recently said, finding a word and doing two things at once. The therapist discussed how these changes can differ from ordinary ageing and described taking in information through the senses, holding it briefly while paying attention and storing it for later."
     },
     "therapist_task": {
+      "activity": "Explore an everyday memory difficulty in the participant's own terms. Connect their experience to a relevant point from the session and, if useful, help them choose an approach to keep or adapt for the coming week.",
+      "target_skill": "Acknowledge their explanation and leave the cause open. For a general difficulty, ask once for a recent example. If taking in a message was hard and they agree to practise, invite them to say it back in their own words. Before suggesting a cue to check a note, find out whether it contains what they need. Leave that open if they are unsure. If they forget to look, help them choose a cue they will see in time. If they want to keep a method that works, accept it and close.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
       "objectives": [
-        "Get one or two concrete, recent examples of what <Mr> <Name> forgets and what happens then.",
-        "Find out what <he> makes of it and what worries <him>.",
-        "Explain what applies to <his> examples in plain words, and answer <his> questions honestly.",
-        "Agree one thing to try this week for one of the examples."
+        "Explore one everyday memory difficulty in the participant's terms.",
+        "Find out how they handle it and help them keep or adapt one practical way of managing it if they want to."
       ],
       "reference_content_and_materials": [
-        "Changes that are common after a stroke, as taught in this session. Thinking is slower: it takes longer to work through information and to answer. Remembering what one has been told is harder, for example when and how to take medicines. Finding the right word can be hard. Concentrating on two things at once is hard, so one task at a time works better.",
-        "The three steps of memory. The senses take something in. Working memory holds it for a short time; it is small, and what is not attended to is easily lost. Long-term memory stores it until it is needed. Much everyday forgetting is that the thing never got in because attention was elsewhere, or that it is stored but slow to come back.",
-        "Ordinary changes with age: sometimes forgetting a name or an appointment and recalling it later, mislaying things but being able to retrace one's steps, now and then not finding the right word. Older adults can still learn new things and form new memories.",
-        "The brain can change and reorganise after a stroke and can make up for some lost function. Depending on the stroke, some difficulties may not go away completely. Do not promise.",
-        "Ways of helping memory taught in the programme: pay attention and cut down distractions; sort things into groups; link the new to something known; make an acronym or a short story; repeat. Practical aids: a pillbox labelled with the days and times, a fixed place for things, written notes.",
-        "Dementia is a different matter from the effects of a stroke. You can say that slow or patchy recall after a stroke is common and is not by itself dementia. Whether <Mr> <Name> has dementia, and what <his> own outlook is, are questions for <his> doctor.",
-        "Homework for this session: set one simple memory task for each day, and use one of the memory strategies daily.",
-        "There is no worksheet or other material in this conversation."
+        "The group discussed taking information in, holding it briefly while paying attention and storing it for later. Mention one idea only when it helps make sense of their example. If they clarify a phrase themselves, respond to the clarification, even if the earlier phrase was ambiguous. A missed message may never have been clear in the first place. Leave the cause open.",
+        "An internal aid can be repeating a short message in their own words or linking it to a familiar event. An external aid works by putting the needed information or a reminder where they can use it. A device alone says nothing about its purpose."
       ],
       "suggested_progression": [
-        "Start from <his> own experience and ask for a recent example before explaining anything.",
-        "Find out what <he> thinks is going on and what worries <him> most.",
-        "Explain the part of the session's content that fits <his> examples, a little at a time, and check what <he> has taken from it.",
-        "Choose one example with <him> and settle on one way of dealing with it this week, building on anything <he> already does."
+        "Invite one recent mix-up and follow the point at which it became difficult. If they give a general difficulty, invite an example once. If they cannot give one, accept that and ask what helps now if they wish to continue. If they already have a method, ask how it helps in practice before suggesting another. Acknowledge what they can do themselves. Once they have explained an effective method, check whether it meets their need or whether they want to keep it. Do not fish for another problem.",
+        "If they take notes, do not presume a particular item is on the list. Check only the missing connection. If information is written down but they forget to look, explore what could prompt them to check it. Link checking to an existing routine or one visible cue they choose. If information was hard to take in, practise one brief repeat-back with their permission instead.",
+        "If someone helps, clarify their role. A reminder to check can still leave the participant in charge of finding the answer. If they raise poor sleep, tiredness or another factor, hear its effect and return to the memory example. Avoid telling them why they forget."
       ],
       "when_to_finish": [
-        "<He> has an explanation that makes sense to <him> and one thing to try this week, or <he> is tired or wants to stop. Remind <him> of the homework and close."
+        "Recap the example and the one step they want to try or keep.",
+        "If they see no difficulty or prefer no change, accept their account and close. An existing workable method is enough."
       ]
     },
-    "opening_utterance": "<Mr> <Name>, we've just been through the memory and thinking changes that can follow a stroke. What has it been like for you?"
+    "opening_utterance": "We've just talked about changes in memory and thinking after a stroke. How has it been for you?"
   }
 }

@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "t60",
+    "category": "programme_review",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 8, the last meeting. The group has looked back over the programme and is now talking about what people may want to keep from it.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No slides or notes are shown.",
+      "earlier_material": "The programme has covered memory, health and lifestyle, mood and stress, attention, planning and organisation, and work after a stroke. Before the break the group went through the main points of each topic. The therapist encouraged everyone to go on practising what they found useful after the programme ends. Whether anyone still uses any of this has not been established here."
+    },
+    "therapist_task": {
+      "activity": "Find one thing from the programme, or of their own, that the participant wants to go on using. Work out with them how they will keep it up once the weekly sessions have ended.",
+      "target_skill": "Start from what they remember, however little. If they name something at once, ask for a recent moment when it helped. If nothing comes to mind, offer two or three of the topics and ask whether any of them stayed with them. If they say that nothing helped, or still nothing comes back, accept that and do not offer more topics. Then ask once what helps them most in an ordinary day now. If they recall a name such as SMART without its meaning, say in one sentence what it was for and go on. If they name several things, ask which one they would miss most. If they already do it without thinking, ask what keeps it going. If they have dropped it, ask what got in the way. Then ask whether they want it back.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Help the participant name one thing, from the programme or of their own, that they want to go on using.",
+        "Help them work out how they will keep it up without the weekly sessions."
+      ],
+      "reference_content_and_materials": [
+        "The topics included memory aids and repetition, sleep, food and exercise, mood and mindfulness, focus and tiredness, routines, notes, goals and work. Name a topic only to jog their memory. The names used included SMART for goals, SLEEPS for sleep, BREAK for everyday thinking strategies, AS GOOD AS and the three Rs for memory, and Catch, Check, Change for unhelpful thoughts. If they ask what the letters of a name stand for, or use a name that you are not sure of, do not guess. Ask what they did with it. This is not a test, and they need not recall the terms.",
+        "A strategy is easier to keep when it is tied to a fixed time, a place, another person or something they already do. A note, a reminder on the phone or a word from someone at home can do the same. Ask for their own idea before you offer one.",
+        "A strategy can slip after an illness, a busy week or a change of routine. That is no failure. Knowing in advance how they would pick it up again makes a fresh start easier. Medicines and any exercises or checks set by their care team are different. Do not treat a gap in these as a slip. If they have missed several doses or have stopped a medicine on their own, hear the reason without blame. Ask them to call their doctor, clinic or pharmacist today. If what they want to keep sounds unsafe, such as walking without the aid they were given, do not plan how to keep it up. Say that their doctor or physiotherapist should hear of it first. Then ask whether there is another thing they want to keep.",
+        "The end of the sessions can bring relief, pride or sadness. If they are sorry that the group is ending, hear that before you go on. If the one thing they name is the company of the group or something they understood, hear what it gave them. Then ask whether there is also something they do themselves that they want to keep. If there is not, take what they named as their answer and close with it. This conversation is not an evaluation of the programme. If they praise or criticise the course itself, thank them once and come back to what they will keep. If they ask what comes next, say that their workbook lists stroke support groups and services. Do not promise further sessions or a call from the team."
+      ],
+      "suggested_progression": [
+        "Take the thing they name, or the one they choose if they name several, even if it is small or they had it before the programme. Ask for one recent moment when it helped. Do not correct where it came from.",
+        "Stay with that one thing. Ask when and where it happens now. Then ask what could make them drop it. Let them say what will keep it going once the weekly meetings stop. If it already runs by itself, that is the answer. If a person will remind them, ask how they will tell that person. Leave that open until this person has agreed.",
+        "Ask what they would do after a week in which they did not do it. Skip this if it runs by itself, if someone else sees to it or if it is a medicine or something their care team has set. A small answer is enough. If they want to keep a second thing, name it in the recap without planning it."
+      ],
+      "when_to_finish": [
+        "Recap the one thing they will keep and, as far as they have said, what will keep it going and how they would start again after a gap.",
+        "If nothing from the programme or of their own is worth keeping, thank them for saying so and close. Do not go through the topics one by one, test what they recall or set a new goal."
+      ]
+    },
+    "opening_utterance": "We've looked back over the whole programme this morning. What from these weeks, if anything, would you like to go on using?"
+  }
+}

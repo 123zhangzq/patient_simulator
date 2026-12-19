@@ -1,6 +1,6 @@
 # 提示方法（methods）
 
-`instances/` 里的实例是 benchmark 的默认设定，称为 **direct prompt**：患者文本只给场景和患者档案，第四模块 `# 4 Patient rules` 只有一句「说标准英语」。比较不同的患者模型时用它。
+由 `datasets/generate_instances.py` 生成的实例是 benchmark 的默认设定，称为 **direct prompt**：患者拿到的就是实例自己的 `patient.txt`，第四模块的规则只有一句「说标准英语」，不加别的提示。比较不同的患者模型时用它。
 
 **方法**是在同一批实例上换一种方式提示患者模型，其余全部不变。它回答另一个问题：同一个模型，用某种提示方法当标准化患者，会不会比 direct prompt 好。每个方法在本目录下占一个文件夹；我们自己的 SP 指导是其中之一，其他论文的方法（例如 PATIENT-Ψ、Roleplay-doh）以后也放在这里。
 
@@ -12,6 +12,8 @@
 python run_dialogue.py --instance t17_smart_goal_syn_0007 --method sp_guidance --dry-run
 python run_dialogue.py --instance t17_smart_goal_syn_0007 --method sp_guidance
 ```
+
+实例由 `python datasets/generate_instances.py` 生成，默认在 `instances/`（见 [README](../README.md)）。
 
 `--method` 后面是本目录下的文件夹名，一次运行用一种方法；不带 `--method` 就是 direct prompt。`--dry-run` 会打印套用方法之后实际要发给患者模型的文本。`--patient`、`--instance`、`--rounds`、`--seed` 等参数照常使用。
 
@@ -26,28 +28,25 @@ python run_dialogue.py --instance t17_smart_goal_syn_0007 --method sp_guidance
 
 | 文件夹 | 类型 | 内容 |
 |---|---|---|
-| [sp_guidance](sp_guidance/) | `patient_rules` | 关于「当标准化患者意味着什么」的指导，加一段参与者说话形态的描述 |
+| [sp_guidance](sp_guidance/) | `patient_rules` | 定稿的患者通则（v005）：怎样作为档案里这个人说话，共七条 |
 
 ### sp_guidance：SP 指导
 
-用 `--method sp_guidance` 运行。它把患者文本第四模块 `[General rules]` 下面的内容换成 [sp_guidance/patient_rules.txt](sp_guidance/patient_rules.txt)（1,030 词），其余不变。
+用 `--method sp_guidance` 运行。它把患者文本第四模块 `[General rules]` 下面的内容换成 [sp_guidance/patient_rules.txt](sp_guidance/patient_rules.txt)（1,091 词），后面的 `[Patient Agenda]` 和其余模块不变。
 
-**内容。** 患者文本的第一模块只说了一句「你在一场给治疗师练习的对话里担任标准化患者」。这份文本说明这句话对患者的表现意味着什么。全文是描述，不是命令，不带例句，并写明档案另有说法时以档案为准。共九段，依次是：
+**内容。** 定稿的患者通则（v005，2026-12-15）。全文用第二人称对扮演者说话，共七条，每条一个标题句加几行说明：
 
-1. 标准化患者是什么：这场对话是给治疗师练习用的，场景里的目标技能就是练习的内容。
-2. 目标技能里的活归治疗师：患者带来愿望、经历和困难的原样，不自己先把结果做出来；被问到就照实回答。
-3. 档案里的困难体现在患者怎样参与这场对话，而不只是可以谈论的内容：出现得有多频繁、提示有多大用处、有多容易累，都按档案。
-4. 治疗师只能听到说出来的话。患者把自己的困难说出来多少，按档案里他怎样看待自己的困难来定。
-5. 患者下一句取决于治疗师刚才做了什么：合适就显出来，不合适也显出来。
-6. 治疗师主持会谈：患者不定下一步、不主动总结、不收尾，但可以表达意愿、拒绝建议。
-7. 说明接下来两段的来源和范围：取自真实会谈的录音，只讲口头回应的形态，不改变这位患者要说的内容。
-8. 参与者在这个课程里怎样说话：回应长短不一（给了大致的比例，例如一半在十个词以内），一件事在一轮里说一遍，答应去试时不复述计划，用平常的词，没有书面标点。
-9. 原来那句「说标准英语」。
+1. Speak as the person in Section 3：用档案里这个人的关注、能力和看法去理解情境和问题。
+2. Let your usual style and the question guide how much you say：说多少由这个人平时的风格和问题决定，想好的话不必拆成几轮说。
+3. Keep track of what you know first hand, what you suspect and what you cannot tell：分清亲身经历、听来的和猜的，不为迎合问题编出事情或承诺。
+4. Use only what you could take in and bring to mind now：注意、记忆和语言按档案；听到、认出、复述和事后想起是不同的事。
+5. You can want an outcome yet find a suggestion unworkable：可以想要结果而不接受某个建议；客气的同意、相信和决定去做是分开的。
+6. Use your own spoken English：用自己的口语；累了、没有隐私时可以少说，想停就说。
+7. Finish when you have said your piece：说完就结束，不另加承诺、总结或新话题；分数、病例说明和临床标签不说出口。
 
-**来源。**
+它没有 direct prompt 的那句 `The patient speaks standard English, …`，语言上的要求由第 6 条给出。
 
-- 第 1–6 段依据标准化患者教育的两份文献写成：ASPE Standards of Best Practice（Lewis 等，2017）关于给 SP 的病例信息和培训内容的条目，以及 MaSP（Wind 等，2004）里与 SP 身份有关的真实性条目（不无故隐瞒、始终在角色里、不考验学员）。
-- 第 7、8 段来自本课程真实会谈录音的统计（参与者回应的长短分布和用语习惯）。统计在本地完成，文本里没有录音的原话。
+**来源。** 合作者交付的定稿文本 `materials/from_Pengxiang/Finalized spec/General Rules for Patient.txt`，这里是它的逐字节副本。之前的 0.1 版是另一份文本，在 git 历史里。
 
 ## 文件夹里有什么
 
@@ -71,10 +70,10 @@ methods/<方法名>/
 
 目前只有一种。
 
-**`patient_rules`**：把患者文本第四模块里 `[General rules]` 标签下面的内容整段换成 `rules_file` 的文本。标题 `# 4 Patient rules` 和标签保留，第一、二、三、五模块逐字不变。对规则文本的要求：
+**`patient_rules`**：把患者文本第四模块里 `[General rules]` 标签下面的内容整段换成 `rules_file` 的文本。标题 `# 4 Patient rules`、标签和后面的 `[Patient Agenda]` 保留，第一、二、三、五模块逐字不变。对规则文本的要求：
 
 - 不能有以 `#` 开头的行，否则会被当成患者文本的模块标题。
-- 是整段替换，所以原来那句 `The patient speaks standard English, without dialect words or particles.` 要自己带上（一般放在最后一行），除非这个方法就是要改语言上的要求。
+- 是整段替换，direct prompt 的那句 `The patient speaks standard English, without dialect words or particles.` 不会留下。方法要保留它就自己带上；`sp_guidance` 用自己的第 6 条代替它。
 - 同一份文本用在所有实例上，所以只用 the patient、the therapist、the profile 这样的说法，不写任何一位患者或一个场景的具体内容。
 
 ## 运行记录

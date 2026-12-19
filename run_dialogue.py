@@ -6,6 +6,7 @@ import argparse
 import json
 from pathlib import Path
 
+from core.utils import DEFAULT_CLOSE_FOLLOWUPS, MAX_CLOSE_FOLLOWUPS
 from core.config import DEFAULT_CONFIG, PROJECT_DIR, load_config, validate_roles
 from core.instances import load_instances
 
@@ -20,12 +21,20 @@ def main(argv=None):
     parser.add_argument("--method", metavar="NAME", help="Prompting method from methods/ for the patient side. "
                         "Without it the instances run as they are (direct prompt).")
     parser.add_argument("--rounds", type=int, help="Override the maximum new rounds for this run.")
+    parser.add_argument("--close-followups", type=int, default=DEFAULT_CLOSE_FOLLOWUPS, metavar="N",
+                        help="After the therapist's [END_SESSION], go on for up to N more rounds while the patient's reply still "
+                             f"needs an answer (0 to {MAX_CLOSE_FOLLOWUPS}, default {DEFAULT_CLOSE_FOLLOWUPS}). They count toward the round "
+                             "limit. 0 ends the session after the patient's reply to [END_SESSION].")
     parser.add_argument("--seed", type=int, help="Override the sampling seed.")
     parser.add_argument("--allow-edited-prompts", action="store_true", help="Run locally modified prompt text and record its actual hash.")
+    parser.add_argument("--show-state", action="store_true", help="Also print the therapist's [STATE: ...] lines on the terminal. "
+                        "They are never sent to the patient or the judge, with or without this option.")
     modes = parser.add_mutually_exclusive_group()
     modes.add_argument("--list-instances", action="store_true", help="List instances without loading a model.")
     modes.add_argument("--dry-run", action="store_true", help="Show selected models, instances and prompts without calling a model.")
     args = parser.parse_args(argv)
+    if not 0 <= args.close_followups <= MAX_CLOSE_FOLLOWUPS:
+        parser.error(f"--close-followups must be from 0 to {MAX_CLOSE_FOLLOWUPS}.")
     try:
         config = load_config(args.config)
         roles = config["roles"]
@@ -64,17 +73,19 @@ def main(argv=None):
         if args.dry_run:
             # The patient text shown is the one that would be sent. The text it was made from is in the dataset.
             shown = [{k: v for k, v in i.items() if k != "patient_before_method"} for i in instances]
-            print(json.dumps({"roles": roles, "run": config["run"], "method": method, "instances": shown},
+            print(json.dumps({"roles": roles, "run": dict(config["run"], close_followups=args.close_followups), "method": method,
+                              "instances": shown},
                              indent=2, ensure_ascii=False))
             return
-        if any(config["models"][alias]["provider"] == "openrouter" for alias in [roles["therapist"], *roles["patients"]]):
+        # Every provider but the local model reads its key from the environment, which .env fills in.
+        if any(config["models"][alias]["provider"] != "local_qwen" for alias in [roles["therapist"], *roles["patients"]]):
             try:
                 from dotenv import load_dotenv
             except ImportError:
                 parser.error("Install API dependencies with: python -m pip install -r requirements.txt")
             load_dotenv(PROJECT_DIR / ".env", override=False, interpolate=False)
         from core.runner import run
-        run(config, instances)
+        run(config, instances, show_state=args.show_state, close_followups=args.close_followups)
     except (OSError, ValueError, RuntimeError) as error:
         parser.exit(1, f"Error: {error}\n")
 

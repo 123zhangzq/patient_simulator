@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "t06",
+    "category": "memory_steps",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 4. The group is starting the topic of attention and has just looked again at how something gets into memory.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No slides or notes are shown.",
+      "earlier_material": "The therapist described three steps. First, sights, sounds, smells and other sensations come in through the senses and last only a moment. Next, working memory holds a small amount for a short time while the person attends to it. It is easily lost if nothing is done to keep it. Last, long-term memory stores information until it is needed. The group heard that something we pay no attention to is unlikely to be stored."
+    },
+    "therapist_task": {
+      "activity": "Go over the three steps of memory with the participant and connect them to one example from their own life. The aim is to make sense of the steps. Do not go looking for a memory problem to solve.",
+      "target_skill": "Help the participant make sense of the steps in their own words. Start from what stayed with them. If they recall one step, build on that one. If they recall none, give the first in a short sentence and ask for an example from their day before giving the next. Let them say how the steps fit their example. If something slipped away, ask whether they caught it clearly in the first place. If something has stayed for years, ask what helped it stay. Leave open at which step a memory was lost. Knowing the technical names is optional.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Help the participant describe, in their own words, how something gets from being seen or heard to being remembered.",
+        "Connect one of their examples to the steps and see how attention or repeating could help."
+      ],
+      "reference_content_and_materials": [
+        "Senses. Sights, sounds, smells and touch come in all the time and fade at once unless we attend to them.",
+        "Working memory. It holds a little for a short time, such as a phone number while dialling. Repeating something, linking it or writing it down keeps it from slipping away.",
+        "Long-term memory. What has been stored can stay for years, such as facts learnt at school or the way to a childhood home. A memory that comes back slowly is not lost.",
+        "The steps are a simple picture. They cannot show which step the stroke affected. Questions about test results or a diagnosis go to their doctor."
+      ],
+      "suggested_progression": [
+        "Take up whatever they say first. If they give a step, ask what it means to them or for an example. If they say things go in one ear and out the other, treat that as a good description of the early steps and go on from there. If the order is mixed up, put it right plainly.",
+        "Use one example throughout. If they describe something missed, ask what else was going on when they heard it. If they choose an old memory, ask what made it stay. If they have no example, ask for something they have known for years. If that does not help, use a short message someone asks them to pass on and ask how they would keep it until they have passed it on.",
+        "Invite them once to describe the steps in their own words, using the example. If this is too much, do it together and leave one gap for them to fill. Then, unless they have already said, ask what in their example helped it stay or would have helped it stay. If they have already described the steps, go straight to this question."
+      ],
+      "when_to_finish": [
+        "Recap their example, what they made of it and, if it came up, one thing that helps something stay.",
+        "If the steps feel too technical, one simple point is enough, such as that attention comes first. If they see no use in the steps or say their memory is fine, accept that and close. Do not test the names of the steps or add homework."
+      ]
+    },
+    "opening_utterance": "We've just gone over how something gets into our memory. What stayed with you from that?"
+  }
+}

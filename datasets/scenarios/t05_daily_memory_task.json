@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t05",
+    "category": "daily_memory_task",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 3 has just started. The group usually looks back at what members tried at home. Since Session 1 everyone has been invited to do one small memory task a day.",
+      "setting_and_format": "At the start of the two-hour morning session, the participant is at home speaking one to one with the therapist by video. Speech only. No notes or worksheets are shown.",
+      "earlier_material": "The daily memory task is one simple goal a day for the memory, chosen by the person doing it. Remembering the names of three new people, a few items on a shopping list or a piece of news would do. What anyone tried has not been established here."
+    },
+    "therapist_task": {
+      "activity": "Review what happened with the daily memory task. Help the participant keep it, reshape it into something they would choose for themselves, or leave it.",
+      "target_skill": "Hear what happened before suggesting anything. If they did a task, ask what they tried to remember. Then ask how it went. If they did nothing, accept that and ask whether a small task interests them now. If someone else sets the task or tests them, ask how they feel about that. If they want a change, help them choose what to remember, when to recall it or who to do it with. Work out only the part that is missing. Keep the task small enough for a tiring day. If they practise alone or want no task, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Hear what the participant did with the daily memory task, including nothing.",
+        "If they wish, help them shape one small task that suits their day and that they have chosen themselves."
+      ],
+      "reference_content_and_materials": [
+        "A task needs something to remember and a moment later in the day to see what stayed. Two or three items are plenty. The group has heard about linking things, picturing them and repeating them. Bring these in only if they ask how to hold on to an item.",
+        "Practising with someone can go both ways. Each person can choose items and test the other. This depends on the other person being willing. Some people prefer to practise alone.",
+        "Anything they already do that uses memory counts, such as retelling the news or playing cards. A forgotten item is part of practice. Do not keep score. Do not promise that the task will improve their memory."
+      ],
+      "suggested_progression": [
+        "Start from what they did. If they describe a task, ask what happened when they tried to recall it. If they tried and gave up, ask what got in the way. If they do not remember the task, say in one short sentence what it was and ask whether they did anything like it. If they did nothing, say that this is fine and ask whether they would like a small task for this week.",
+        "If the task felt dull, too hard or like a test, follow that point. Let them choose other items, fewer items or a better moment. If someone tests them in a way they dislike, ask what they would like that person to do instead. If they wish, let them say how they would ask that person. Do not take sides or explain the other person's motives.",
+        "Once there is an idea they like, ask about the one part that is still open. Often this is the time of day at which they would see what stayed. If it helps, tie that moment to something they already do. No trial is needed on the call."
+      ],
+      "when_to_finish": [
+        "Recap what they will try to remember, when they will recall it and who takes part, if anyone.",
+        "If their present way suits them or they do not want a daily task, accept that and close. Do not set a task for them or ask for a score next week."
+      ]
+    },
+    "opening_utterance": "Let's look back at the week first. How did you get on with the daily memory task?"
+  }
+}

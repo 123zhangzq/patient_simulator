@@ -3,41 +3,36 @@
     "id": "t31",
     "category": "sleep",
     "mode": "new_activity",
-    "max_rounds": 9,
+    "max_rounds": 12,
     "requires": []
   },
   "scenario": {
     "scenario_info_shared": {
-      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 3. Each session begins with a look back at the week. In Session 2, on health and lifestyle, the therapist explained that enough sleep helps memory and taught habits for good sleep, summed up in the word SLEEPS: Select a regular bedtime and wake time; Limit the use of the bedroom to sleeping; Exit the bedroom if you are not asleep after ten to fifteen minutes; Eliminate naps; Put your feet on the floor at the Same time every morning. Participants were asked to try one of these habits during the week.",
-      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place at the start of the two-hour morning session. The conversation is spoken only: nothing is shown, written down or carried out during it.",
-      "activity": "A talk about how <Mr> <Name> has been sleeping and one change to <his> sleep habits, led by the therapist.",
-      "target_skill": "Reviewing a participant's sleep habits and agreeing one change. TYB Session 2 teaches that enough sleep helps memory, with habits for good sleep such as a regular sleep schedule, and aims at small changes to lifestyle set as daily or weekly goals; Session 3 begins with what each participant tried. The therapist finds out how <Mr> <Name> actually sleeps, checks what <he> remembers of the sleep habits taught, and agrees with <him> one small change to try."
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 3 has just started. The group usually looks back at the previous week. Session 2 was about health and lifestyle.",
+      "setting_and_format": "At the start of the two-hour morning session, the participant is at home speaking one to one with the therapist by video. Speech only. No notes or worksheets are shown.",
+      "earlier_material": "Last week the therapist talked about sleep and thinking. The group heard the course mnemonic SLEEPS. Select a regular bedtime and wake time. Limit the bedroom to sleep. Exit the bedroom if still awake after ten to fifteen minutes. Eliminate naps. Put your feet on the floor at the Same time each morning. The group was asked to try one habit. What anyone actually tried or remembers has not been established here."
     },
     "therapist_task": {
+      "activity": "Review one part of the participant's sleep routine in light of a relevant SLEEPS habit. If they wish, help them choose one manageable adjustment for the coming week.",
+      "target_skill": "Help them choose whether to keep or adjust one routine. If both bedtime and waking in the night come up, clarify which occasion they mean when it affects their choice. If a habit was hard to follow, ask what got in the way. If they want a change, help them fit one relevant sleep habit into that part of the day. Link only what they chose to the relevant sleep habit and any everyday sign they chose to notice.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
       "objectives": [
-        "Pin down <Mr> <Name>'s actual sleep pattern: when <he> goes to bed, how long <he> takes to fall asleep, waking in the night, when <he> gets up, naps, and what <he> does in bed and before it.",
-        "Find out what <he> tried from last week and what <he> remembers of the sleep habits.",
-        "Agree one change for this week that fits <his> pattern, and how <he> will tell whether it helped."
+        "Find one part of the participant's routine that matters to them.",
+        "Link it to a relevant sleep habit from last week and help them decide whether to try one adjustment. Let them say how they would notice a difference."
       ],
       "reference_content_and_materials": [
-        "SLEEPS, as taught: Select a regular bedtime and wake time. Limit the use of the bedroom to sleeping, so no phone, television or work in bed. Exit the bedroom if you are not asleep after ten to fifteen minutes, and come back when sleepy. Eliminate naps. Put your feet on the floor at the Same time every morning.",
-        "On naps, the therapist's practical line is that a short nap of about half an hour early in the afternoon is acceptable, and that long or late naps make it harder to sleep at night.",
-        "How much sleep: seven to nine hours for adults, seven to eight for those aged 65 and over. Enough sleep helps new information to stay.",
-        "Before bed: avoid coffee and tea, alcohol, screens and hard exercise. Take about an hour to wind down, for example with stretching, soft music or reading.",
-        "Sleeping tablets, and medical reasons for poor sleep, are for the doctor.",
-        "Homework for this session: keep to the one change agreed today.",
-        "There is no worksheet or other material in this conversation."
+        "SLEEPS is the course memory aid. Select a regular bedtime and waking time. Limit use of the bedroom to sleep. Exit the bedroom if still awake after ten to fifteen minutes and return when sleepy, where safe. Eliminate naps is the course wording. Put your feet on the floor at the Same time each morning. The last phrase carries P and S together.",
+        "Use only the idea that fits. If the participant stays active in bed, explore moving that activity to another time or place while keeping what they enjoy. If their hours vary, ask which regular time would be realistic. For long or late naps, distinguish them from a short early rest when tired. Avoid rigid instructions to push through tiredness. Leave medical causes and sleep medicines to their doctor."
       ],
       "suggested_progression": [
-        "Ask how <he> has been sleeping, and pin down the actual pattern before giving any advice.",
-        "Find out what <he> remembers of SLEEPS. Keep this to a quick check, not a quiz on the letters: help with a hint if needed, then fill in what matters for <him> in a sentence or two.",
-        "Choose with <him> one change that fits <his> pattern, starting from anything <he> already does or has tried.",
-        "Agree how <he> will tell whether it helped."
+        "Start from the problem the participant describes. If they mention waking, find out what happens next and whether they get back to sleep. If a habit may also occur at bedtime, check before making the connection. If the difficulty is mainly in the morning, follow that thread. If they say their sleep suits them, accept it and invite at most one reflection on what works, without looking for a complaint. Omit unrelated parts of the day.",
+        "If they identify a habit they could not follow, ask what got in the way. Once the obstacle is clear, invite a small adaptation of that habit. If they name part of a habit accurately, confirm that part before clarifying an unfinished thought. Ask about an actual attempt only if that would help. Remembering a suggestion does not make it their choice. Once a relevant routine is clear, move now to the matching SLEEPS point. Occasional behaviour is enough to discuss it. Do not wait for proof of cause. For example, if they describe doing other things in bed, ask what L meant. If they cannot recall it, supply the point briefly, then invite their way of applying it.",
+        "If several alternatives matter, let them choose. Explore one feasible change and how it fits their routine. If they are already trying the habit and have given specific times, ask what difference they notice on days they manage it. Consider another barrier only if they want help with one. An effect they already describe is enough. Use it to help them decide whether to keep or adapt the current trial. If they have given a morning sign, use it in a brief recap and check only an unsettled choice. Avoid asking for another time, symptom or measurement."
       ],
       "when_to_finish": [
-        "<He> has one change to <his> sleep habits that <he> is willing to try this week, or has given a reason to leave things as they are, or <he> is tired or wants to stop. Remind <him> of the homework and close."
+        "Briefly link the agreed change to the relevant sleep habit and any everyday sign they chose.",
+        "Close without a second target, sleep diary or full survey. Respect a plan to keep things as they are."
       ]
     },
-    "opening_utterance": "<Mr> <Name>, last week we talked about sleep. How have you been sleeping?"
+    "opening_utterance": "We've talked about managing sleep. How have you been sleeping?"
   }
 }

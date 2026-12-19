@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t21",
+    "category": "phone_and_diary_backup",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 7. The group is looking back at planning and organisation. Members have been talking about relying on a phone or a diary.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No phone, diary or notes are shown.",
+      "earlier_material": "The group heard again that phones, calendars and written lists can hold appointments and other things we need to remember. Someone pointed out that a phone can break or get lost and that a paper diary can go missing too. The therapist agreed that a second copy of important things is worth having. It can be on paper, on a computer, in online storage or with someone we trust."
+    },
+    "therapist_task": {
+      "activity": "Find out which information the participant would miss most if their phone or diary were gone. If they wish, help them plan one simple second copy.",
+      "target_skill": "Think through one realistic situation together. The opening asks what they rely on, whether a phone, a diary, a calendar or a person. Ask what they would miss most if it were not there. Then ask how they would manage a day without it. If they already have a second copy, ask how they keep it up to date. If they have none, help them choose the simplest kind that they, or the person who helps them, could keep up. If they do not use a phone, work with the diary, the calendar or the person they rely on. If they say that this does not worry them, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Help the participant see where their most important information is kept and what would happen without it.",
+        "If they wish, help them choose one second copy that they can make and keep up."
+      ],
+      "reference_content_and_materials": [
+        "A second copy can be a short list of phone numbers in a wallet or a paper calendar at home. It can also be a photograph of a page or a copy on a computer or online. A photograph kept on the phone is lost together with the phone. Start with one kind of information, such as the next appointments or the numbers they would call first.",
+        "A copy is useful only if it is kept up to date. That is easier when it is tied to something regular, such as writing each new appointment in both places at once.",
+        "Let them say what kind of information it is without giving you the details. Do not ask for phone numbers, passwords or medical information. Passwords should not go on a list that others can read. Do not suggest that they give a password or a PIN to another person or leave a copy of it with someone. If passwords are what they would miss, say that the course mentions password managers and that someone they trust can help them set one up. Leave technical steps to someone they trust who can show them. Give no instructions for a particular phone."
+      ],
+      "suggested_progression": [
+        "Start with what they rely on. If they use several things, ask which one they rely on most. Then ask what they would miss most if it were gone. If someone else keeps their calendar, ask how they would find out about an appointment if that person were away.",
+        "Let them picture a day without it and say what they would need first. If they have ever lost a phone or diary, ask what they missed most. Then ask how they managed. Use that to decide what deserves a copy.",
+        "If they want a copy, help them choose where it will be. Then ask when they would update it. If they would need help, ask who could help them. That person still has to agree. If the plan grows, go back to one kind of information."
+      ],
+      "when_to_finish": [
+        "Recap the information they would miss most, where the second copy will be and when they will update it.",
+        "If they are content without a copy or already have one, accept that and close. Do not go through every kind of information or set anything up during the call."
+      ]
+    },
+    "opening_utterance": "We've been talking about phones that break and diaries that go missing. What do you rely on to keep track of things?"
+  }
+}

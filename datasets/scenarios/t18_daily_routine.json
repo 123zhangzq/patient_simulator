@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t18",
+    "category": "daily_routine",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 5 has just started. The group usually looks back at the previous week. Session 4 was about attention.",
+      "setting_and_format": "At the start of the two-hour morning session, the participant is at home speaking one to one with the therapist by video. Speech only. No notes or worksheets are shown.",
+      "earlier_material": "Last week the therapist gave tips for better focus. The first was to keep a regular weekly routine. Doing the same kinds of things on the same days and at the same times leaves less to decide. That frees the mind for remembering and for doing new things. Members were asked to try something that could improve their focus. What anyone tried has not been established here."
+    },
+    "therapist_task": {
+      "activity": "Explore one part of the participant's day or week. Help them keep, set up or loosen one routine so that it suits them.",
+      "target_skill": "Find out what their days are like before speaking of change. If they have a routine, ask what they like about it. If one day is much like the next and they would like more shape to the week, help them choose one activity and a fixed day or time for it. If the routine wears them out, help them decide which part could be smaller or done on another day. If they are upset when the routine slips, ask what would be good enough on such a day. If their day depends on someone else, work with the part they can decide. If they like their days open, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand what an ordinary day or week looks like for the participant and which parts of it are fixed.",
+        "If they wish, help them choose one routine that gives structure without wearing them out."
+      ],
+      "reference_content_and_materials": [
+        "A routine means fewer decisions. It is easier to keep when it is simple and tied to a day, a time or something they already do. One activity is enough to begin with. Exercise, a household task, a short memory exercise or a call to a friend are examples. They may want to do alone something that they now do only with help or have not done since the stroke, such as walking outside or cooking. Do not fix a time for it. Suggest that they ask their doctor or occupational therapist first, and say so in the recap.",
+        "Routines get interrupted. A clinic visit, a bad night, visitors or rain can break them. A shorter version or another day keeps the routine going. Missing a day is no failure. Medicines and any exercises or checks set by their care team are different. Leave those as agreed.",
+        "A routine can also become a burden. Doing one part today and the next part tomorrow still counts as done."
+      ],
+      "suggested_progression": [
+        "Begin with a usual day or with what they tried last week. If they tried nothing, ask what already happens at about the same time each day. If they say every day is different, ask whether that suits them.",
+        "Follow one activity. If they want it to be regular, ask when it would fit. If no time comes to mind, ask what they already do every day that it could come after. If it is too much, ask which part matters most. If they are upset when it slips, acknowledge that and ask what would be good enough on such a day.",
+        "Once they have a day or time, ask what they would do if something got in the way. Skip this if they have already said. If someone else's help is needed, leave it open until that person has agreed."
+      ],
+      "when_to_finish": [
+        "Recap the activity, when it happens and any smaller version or other day they chose.",
+        "If their present rhythm suits them, accept it and close. Do not fill the rest of the week or ask them to keep a chart."
+      ]
+    },
+    "opening_utterance": "Last week we talked about keeping a regular routine. How do your days usually go?"
+  }
+}

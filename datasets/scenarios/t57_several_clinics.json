@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "t57",
+    "category": "several_clinics",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 7. The group is looking back at planning and organisation. Members have been talking about keeping track of appointments and medical advice.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No letters or medical records are shown.",
+      "earlier_material": "The group heard that many people go to several clinics after a stroke, such as a polyclinic, a hospital specialist and a physiotherapist. It can be hard to keep up with the appointments, and the advice does not always agree. The therapist suggested writing questions down beforehand, keeping one list of medicines, taking someone along and asking which doctor has the overall picture."
+    },
+    "therapist_task": {
+      "activity": "Find out how the participant keeps track of their appointments and the advice they are given. Help them sort out one point that is unclear or too much.",
+      "target_skill": "Follow one real situation. If two pieces of advice do not agree, help them say what each person told them and what they want to ask. If they leave a visit without remembering what was said, look for one thing that would help during the visit. It could be a note, someone who comes with them or a request to the doctor to write it down. If there are too many appointments, ask which ones wear them out. Help them ask the clinic whether visits can be combined or moved. Do not say which visit they could leave out. If someone else manages everything, ask whether they would like to know more about what is planned. If they say that it works well, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand how the participant manages appointments and medical advice and where it becomes difficult.",
+        "If they wish, help them prepare one question or one practical step, and decide who it is for."
+      ],
+      "reference_content_and_materials": [
+        "A good question is short. It says what they were told, who said it and what is unclear. They can write it down, or have someone write it, and hand it to the doctor.",
+        "One sheet can hold the medicines, the next appointments and the questions. Someone they trust can keep a copy. They can ask their family doctor or the polyclinic who is in charge of the overall plan.",
+        "Do not say which doctor is right or explain what the advice means. If the two pieces of advice are about a medicine or a treatment, say that they should not choose between them on their own. They should ask the clinic or a pharmacist today what to do until it is cleared up. If they are unsure how to take a medicine today, or have already stopped or changed one, they should call the clinic or a pharmacist today. If they have stopped or changed a medicine and feel very unwell now, for example faint, confused or short of breath, this is an emergency. Tell them to call an ambulance on 995 at once or to have someone near them call.",
+        "If they have stopped going to a clinic or mean to, do not argue. Ask them to tell that clinic or their family doctor first, so that medicines and checks are not lost."
+      ],
+      "suggested_progression": [
+        "Start with their last visit or the next one. If they say it is all confusing, ask which part troubles them most. If they speak only about remembering the dates, ask once how they get on with what the doctors tell them. If the dates are the only difficulty, stay with them and use the one sheet. If they go to only one doctor, ask how they prepare for that visit.",
+        "Work on the one point. Let them tell you what they heard in their own words. If they are not sure, keep that as something to ask. If they feel rushed or find it hard to speak up there, acknowledge it and look for one thing that would give them more time.",
+        "If they want to go on, help them put the question into one or two sentences, or let them name the step. Ask when they could raise it, at the next visit or by telephone. If someone would go with them, leave that open until this person has agreed."
+      ],
+      "when_to_finish": [
+        "Recap the question or step, who it is for and when they can raise it.",
+        "If they say that their care is well arranged, accept that and close. Do not go through all their appointments, conditions or medicines."
+      ]
+    },
+    "opening_utterance": "We've been talking about clinic visits and what the doctors tell us there. How do you find your visits?"
+  }
+}

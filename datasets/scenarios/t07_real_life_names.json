@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t07",
+    "category": "real_life_names",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 6. The group is going over what it learnt in earlier sessions and has just come back to remembering names.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No photographs or notes are shown.",
+      "earlier_material": "The group heard again about learning a new name. These were the steps. Say the name back. Match it with something funny or a feature of the person. Use it in a sentence straight away. Asking about the name, picturing it and using it once more when saying goodbye can also help."
+    },
+    "therapist_task": {
+      "activity": "Help the participant work on remembering one real name that matters to them.",
+      "target_skill": "Find out whether names are hard for them in their own life, and when. Then work with one person or one occasion that is coming up. If they meet few people now, take someone they see or speak to, such as a neighbour or a nurse. Ask what they do now when a name will not come. If they choose a person, let them find the link, such as a feature, a sound, a meaning or someone with the same name. Then invite them to say one sentence with the name in it that they could say to this person. If they stay away from people because of names, hear what that is like and make the target smaller, such as one name at the next gathering. If asking again or checking a photograph already works, accept it.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand how remembering names affects the participant in a real situation.",
+        "Help them choose one name and one way of holding on to it, or keep a method that already works."
+      ],
+      "reference_content_and_materials": [
+        "The course method is to say the name back, link it and use it straight away. Asking how it is said or what it means, picturing it and using it when saying goodbye are ways of going over it again. Offer the one that fits the situation.",
+        "For someone they will meet again, a photograph labelled with the name, a contact list or a short note can help. The name they would call the person by is enough for this exercise. A link about someone's looks can stay private.",
+        "Meeting many people at once, background noise or a covered face can make it harder to catch a name. Leave the cause open. If they now lose the names of people they know well and this is new or getting worse, suggest that they tell their doctor. One name on one occasion is enough. Asking someone to repeat their name is an ordinary thing to do."
+      ],
+      "suggested_progression": [
+        "Follow the situation they bring. If they say only that they are bad with names, ask once about the last time it happened. If they cannot recall one, ask whose name they would like to have ready. If names are no trouble for them, ask what works for them and leave it there.",
+        "With a real person in view, ask what they notice or know about that person and let them build the link. If none comes, show the idea with a different name, such as Rose and the flower, and ask for theirs. Do not make up a meaning for the name they are working on. If the name itself has gone, work on how they could find it out.",
+        "Let them try the name in one sentence now. If the occasion is still to come, ask how they would catch a name there. Keep to one person or one occasion."
+      ],
+      "when_to_finish": [
+        "Recap the person or occasion, the link or method they chose and how they would use it.",
+        "If forgetting names does not trouble them or they prefer to ask again, accept that and close. Do not test them on group members' names or set a number to learn."
+      ]
+    },
+    "opening_utterance": "We've been talking about remembering names. How do you get on with people's names these days?"
+  }
+}

@@ -1,1 +1,5 @@
-The speaker labels identify who said each line. Return only your next turn: <Mr> <Name>'s actual spoken words, without a speaker label, quotation marks, stage directions or anything else.
+- The speaker labels identify who said each line.
+- Return only your next turn, consisting of this person's actual spoken words.
+- Do not include a speaker label, quotation marks, stage directions, internal thoughts, explanations of your reasoning, clinical terminology or any other additional text.
+- Use natural spoken punctuation.
+- Do not use bullet points, dashes, semicolons or colons.

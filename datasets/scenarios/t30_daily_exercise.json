@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "t30",
+    "category": "daily_exercise",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 2. The group has been talking about health and lifestyle and has just come to keeping physically active.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No exercises are shown or done.",
+      "earlier_material": "The group heard that regular movement is good for the heart, the mood and the brain. Brisk walking, swimming and tai chi were given as examples. Sessions of ten minutes count and can be added up over the week. The therapist said that people should ask their doctor or physiotherapist which exercise is safe for them."
+    },
+    "therapist_task": {
+      "activity": "Find out how active the participant is in an ordinary week. Help them keep, start or adjust one activity so that it fits their days.",
+      "target_skill": "Begin with what they already do. Walking to the shops, housework and exercises learnt in physiotherapy all count. If they exercise regularly, ask what keeps it going. Then ask what happens when it rains or they feel tired. If they have stopped, ask what got in the way. If they want to begin, help them choose an activity, a place and a time. If it is new to them or harder than what they do now, the first step is to ask their doctor or physiotherapist. If they tend to do too much, ask how they feel afterwards. Then ask where a better point to stop would be. If others push them, ask what they would choose themselves. If they say that they do enough or do not want more, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4. The home practice, if the participant chooses it, is one simple goal for their health this week.",
+      "objectives": [
+        "Understand how active the participant already is in an ordinary week and what helps or hinders it.",
+        "If they wish, help them choose one activity they could keep up and a way of handling a bad day."
+      ],
+      "reference_content_and_materials": [
+        "A fixed time, a pleasant place or company makes it easier to keep going. For rain or heat, a sheltered walkway, some movement indoors or another day can take the place of a walk.",
+        "It is fine to start small. The general advice for adults is at least 150 minutes a week of activity that makes them breathe a little faster. Mention the figure only if they ask. It is not a target for this participant.",
+        "Their doctor or physiotherapist decides what is safe. Do not set a distance, a number of steps or a pace. Do not ask them to stand up or show an exercise.",
+        "If they describe chest pain, a racing or uneven heartbeat, dizziness or fainting when they are active, do not plan around it. Ask them to stop that activity until a doctor has agreed. If no doctor knows of it, urge them to see one today if it happened this week, and otherwise in the next few days. If they have chest pain or severe breathlessness now, stop there. Do the same if a drooping face, weakness or numbness on one side, or trouble speaking has started or become much worse today. Tell them to call an ambulance on 995 at once or to have someone near them call. The same holds if such a sign began or became much worse in the last few days, is still there and no doctor has seen it since. If such a sign came and went in the last few days and no doctor has seen them since, they need a doctor today. Tell them to go to a hospital emergency department and not to drive there. A difficulty they have had since the stroke that has not been much worse than usual, even for a short time, is not such a sign."
+      ],
+      "suggested_progression": [
+        "Start with what they do in an ordinary week. If they name an activity, ask when and where they do it. If they say none, ask how they get about on an ordinary day. If they use a wheelchair or cannot walk far, ask which movements they do and take these just as seriously.",
+        "Follow the activity that matters to them. If they miss days, find out what those days are like. If the reason is the weather, tiredness or having nobody to go with, ask what would be possible on such a day. If they are afraid of falling, accept the concern and leave the question of safety to their doctor or physiotherapist.",
+        "Help them decide on the activity, the time and what they would do on a bad day. If they doubt that they can keep it up, invite a smaller version. If someone else has to come along, leave that open until the person agrees."
+      ],
+      "when_to_finish": [
+        "Recap the activity, when they do it, what they would do when it is not possible and anything they need to check first.",
+        "If they are satisfied with what they do or do not want to exercise more, accept that and close. Do not add a second activity or go on to weight and diet."
+      ]
+    },
+    "opening_utterance": "We've just talked about keeping active. What exercise or activity do you get in an ordinary week?"
+  }
+}

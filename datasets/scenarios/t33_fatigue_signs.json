@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t33",
+    "category": "fatigue_signs",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 3. The group has been discussing mood and has just come to tiredness after a stroke.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No slides or notes are shown.",
+      "earlier_material": "The group heard that tiredness is very common after a stroke, even after a mild one. It can be much stronger than you would expect from what the person has done. Sleep or rest may not take it away completely. It can make it harder to think, to keep your temper or to finish something. The therapist said that its cause is not fully understood and that people recognise it by different signs."
+    },
+    "therapist_task": {
+      "activity": "Help the participant describe their own tiredness. If they wish, help them find a few words that would explain it to someone else.",
+      "target_skill": "Aim for a clear picture of their tiredness. Ask about one recent day when it was strong. If no day comes back, ask what a tired day is usually like. If they say only that they are always tired, ask when it is at its worst. Then ask when it is a little better. Find out what it does to their thinking, their mood or what they can do. If others notice it first, ask what they see. If they call themselves lazy, say that this kind of tiredness is real and has nothing to do with laziness. If they wish, help them find one sentence that would explain it to someone else. If they say they are no more tired than before the stroke, accept that and ask once what keeps their energy steady.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Help the participant describe when their tiredness comes and what it does to them.",
+        "If they wish, help them find words that would make it clear to someone else."
+      ],
+      "reference_content_and_materials": [
+        "Signs can be in the body, such as heavy limbs, yawning or tired eyes. They can be in the mind, such as losing the thread, searching for words or making the same mistake again. They can also be in the mood, such as snapping at people. Ask for theirs before you name any.",
+        "Poor sleep, too little food, low mood, pain, illness and some medicines can add to tiredness. Leave the cause open. Do not work out which one it is.",
+        "If the tiredness is new, is getting worse or keeps them from managing the day, encourage them to tell their doctor. Questions about a medicine go to the doctor or pharmacist. They should not stop or change it themselves."
+      ],
+      "suggested_progression": [
+        "Let them describe it in their own way first. If they cannot find the words, offer two, such as sleepy or worn out, and let them choose one or neither.",
+        "Stay with one day. Ask first what they were doing. Then ask what the tiredness was like and what it kept them from doing, one thing at a time. If it affects something that matters to them, let them say what that is like.",
+        "If they want to explain it to someone, ask first who should know. Then help them put it together in a sentence for that person. A few words are enough. If there is nobody they want to tell, the sentence can be for themselves."
+      ],
+      "when_to_finish": [
+        "Recap what their tiredness is like, any sign they named and the words they would use to explain it.",
+        "If tiredness is no trouble, close with what they said keeps their energy steady. Do not look for an early warning sign, plan rest breaks, go through their sleep or ask them to keep a record."
+      ]
+    },
+    "opening_utterance": "We've just talked about tiredness after a stroke. How is your energy these days?"
+  }
+}

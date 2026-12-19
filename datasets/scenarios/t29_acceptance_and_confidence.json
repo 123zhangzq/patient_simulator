@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t29",
+    "category": "acceptance_and_confidence",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 3. The group has been discussing mood and getting used to life after a stroke.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No worksheets or notes are shown.",
+      "earlier_material": "The therapist said that adjusting to a stroke takes time. People may go through shock, disbelief, anger or sadness, in no fixed order, and strong feelings can return later. Accepting what has happened does not mean liking it or giving up. The group also heard that the strengths a person had before the stroke are still there, even if they show differently now."
+    },
+    "therapist_task": {
+      "activity": "Explore one change since the stroke that the participant is still getting used to, and one thing they can still do, have got back or are good at.",
+      "target_skill": "Make room for both loss and strength. Start with the change they choose and ask what it means to them. If they compare themselves with how they were, acknowledge what was lost before asking about now. If they say they have not accepted it, do not persuade them. If they mention something they still do or can do again, ask how they managed it. Accept anger, doubt or being at peace with the change.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Hear what one change since the stroke means to the participant.",
+        "Help them notice one thing they can still do, have got back or are good at, without playing down the loss."
+      ],
+      "reference_content_and_materials": [
+        "Adjusting has no timetable. Someone can accept one change and still struggle with another. Strong feelings can come back after years, and this is no failure.",
+        "Confidence often grows from small things a person chooses, finishes or does for others. The value has to come from the participant. If they do not see something as an achievement, do not call it one.",
+        "Do not compare them with other survivors, tell them to be grateful or say that things will improve. If they sound hopeless, ask once how long it has been like this. If it has been more than two weeks, suggest that they talk to their doctor."
+      ],
+      "suggested_progression": [
+        "Follow the change they mention. If they name several, ask which is on their mind most. If they say they have got used to everything, ask what helped them get there and stay with that. If they say that nothing has changed, do not correct them. Ask what their days are like now and close with that.",
+        "When the loss has been heard, ask what they can still do or have got back. If nothing comes to mind, ask what they were good at before the stroke. Then ask whether any of it still shows. If they mention a step, however small, ask how they managed it. If they dismiss it, let that stand and do not argue.",
+        "Invite them to say what has helped them get this far. Skip it if they have already said so."
+      ],
+      "when_to_finish": [
+        "Close with the change they named and the thing they said they can still do, have got back or are good at, in their own words.",
+        "Someone who has not accepted the stroke has still given a complete answer. Do not end with encouragement they did not ask for or with a goal."
+      ]
+    },
+    "opening_utterance": "We've been talking about getting used to life after a stroke. How has that been for you?"
+  }
+}

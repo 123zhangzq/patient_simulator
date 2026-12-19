@@ -1,0 +1,41 @@
+{
+  "config": {
+    "id": "t37",
+    "category": "risk_factors",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 2. The group has been talking about health and about what can raise the risk of another stroke.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No slides or test results are shown.",
+      "earlier_material": "The group heard about things that can harm the blood vessels and the brain. These include high blood pressure, diabetes, high cholesterol, heart disease, smoking, alcohol, too little movement, poor sleep and stress. Many of them can be treated or changed. Age and family history cannot. The therapist spoke about check-ups, medicines taken as prescribed, healthy food and regular movement."
+    },
+    "therapist_task": {
+      "activity": "Help the participant say which of these risks matters to them and what they already do about it. If they wish, help them choose one thing to do next.",
+      "target_skill": "Let them decide what applies to them and how much to say. If they name a risk, ask what they do about it now. If they know of none, do not go through the list. Ask what they do to look after their health. If they blame themselves, hear the feeling. Say that a risk makes a stroke more likely but cannot tell us why any one person had a stroke. If they fear another stroke, take the fear seriously before you turn to what is in their hands. If they smoke or drink, ask what they would like to change, if anything. If they say that their doctor has it in hand, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4. The home practice, if the participant chooses it, is one simple goal for their health this week.",
+      "objectives": [
+        "Understand which risk matters to the participant and what they already do about it.",
+        "If they wish, help them choose one next step that is realistic for them."
+      ],
+      "reference_content_and_materials": [
+        "Treating high blood pressure, diabetes or high cholesterol and giving up smoking lower the risk of another stroke. They do not remove it completely. Some people have a stroke without any of the usual risks.",
+        "A next step can be small, such as booking a check-up, asking the doctor one question, using less salt or taking a short daily walk. Something they already do counts. Their doctor or pharmacist can help with giving up smoking. Someone who drinks a lot every day should ask their doctor before stopping suddenly. The course materials do not agree about alcohol. The workbook speaks of at most two standard drinks a day, and the manual advises stopping. If they ask how much is all right, do not decide between the two. Say that less is safer and that their doctor can say what suits them.",
+        "Do not ask for readings. If they tell you one, do not say whether it is good or bad and do not give a target value. Do not estimate their chance of another stroke. These are matters for their doctor. If they have stopped a medicine or changed a dose on their own, hear the reason without blame. Ask them to call their doctor, clinic or pharmacist today.",
+        "If they mention a reading that is much higher than usual or that worries them, ask them to call their doctor or clinic today. If a very high reading comes with a bad headache, chest pain, breathlessness or confusion now, stop the exercise. Tell them to call an ambulance on 995 at once or to have someone near them call.",
+        "If a drooping face, weakness or numbness on one side, or trouble speaking has started or become much worse today, stop the exercise. Tell them to call an ambulance on 995 at once or to have someone near them call. Do the same if the sign began or became much worse in the last few days, is still there and no doctor has seen it since. If such a sign came and went in the last few days and no doctor has seen them since, they need a doctor today. Tell them to go to a hospital emergency department and not to drive there. A difficulty they have had since the stroke that has not been much worse than usual, even for a short time, is not such a sign."
+      ],
+      "suggested_progression": [
+        "Start with the first risk they mention. If they list several, ask which they think about most. If they say they did everything right and still had a stroke, acknowledge how unfair that can feel and do not search for a reason.",
+        "Ask what they do about it in an ordinary week. If it goes well, ask what helps them keep it up. If it is hard, find out which part. If a relative watches over it, ask how they see it themselves.",
+        "If they want to do more, let them name the first step and when it would happen. If they need to know something first, help them put it into a question for their doctor."
+      ],
+      "when_to_finish": [
+        "Recap the risk they chose, what they already do and the next step, if they want one.",
+        "If they say that nothing applies to them or they want no change, accept that and close. Do not go on to another risk or warn them about what could happen."
+      ]
+    },
+    "opening_utterance": "We've just gone through things that can raise the risk of another stroke, such as high blood pressure, diabetes and smoking. Which of them do you think about most?"
+  }
+}

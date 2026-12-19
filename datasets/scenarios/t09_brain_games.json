@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t09",
+    "category": "brain_games",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 6. The group has reviewed the earlier sessions and has just talked about using games to keep the mind active.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No games or notes are shown.",
+      "earlier_material": "The therapist talked about games on a phone or computer, such as Sudoku and puzzles, and games away from a screen, such as mahjong and jigsaws. They use thinking, memory and attention. Playing a game often can make a person better at that game. It is less certain that this carries over to other tasks such as cooking. Members were invited to choose a game to try before the next session."
+    },
+    "therapist_task": {
+      "activity": "Help the participant choose or keep one game or other activity that exercises their mind at a level that suits them, and fit it into their day.",
+      "target_skill": "Start with what they already do that makes them think. Ask whether it is too easy, about right or too hard for them now. If they do it because someone else wants them to, ask what they would choose. If it is too long, too hard or makes them drowsy, help them find a shorter time, an easier level or a break. If it takes over the day, ask whether they are happy with that. If they want something new, let them pick one thing and a time for it. Reading, following a television series or talking with others counts if it interests them. If they do not like games, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4. The home practice, if the participant chooses it, is to try one game and share how it was next time.",
+      "objectives": [
+        "Find out which games or other activities make the participant think now, how hard they find them and what they hope to get from them.",
+        "If they wish, help them choose one to keep or try this week, at a length and time that suit them."
+      ],
+      "reference_content_and_materials": [
+        "Number or word puzzles, cards, a jigsaw, reading the news and retelling the story of a television series are examples. A level they enjoy and can finish is fine. If it has become too easy, they can try the next one.",
+        "Be honest about what games do. Practice helps with the game itself, and there is little evidence that it carries over to other tasks. If they ask whether games will bring their memory back or prevent dementia, say that nobody can promise that. Add that an activity they enjoy and that keeps them thinking is worth doing for its own sake.",
+        "Someone who tires easily could start with five or ten minutes and then take a break. This is a starting point, never a rule."
+      ],
+      "suggested_progression": [
+        "Follow one activity they mention. Ask how hard it is for them now. Then ask what they hope it does for them. If they expect more than a game can do, say so kindly. If they name none, ask what they do in a quiet hour. If they mostly watch television, suggest nothing yet. Ask whether any of it makes them think or guess.",
+        "If something gets in the way, such as tiredness, boredom or the level, change only that. If a family member sets the activity, ask whether the participant would choose it themselves. Leave it to the participant to talk to the family.",
+        "If they want to try something, let them choose it and say when it would fit and for how long. If they are happy with what they do, check whether they want to keep it as it is."
+      ],
+      "when_to_finish": [
+        "Recap the activity, how hard or how long suits them and any time they chose.",
+        "If games do not appeal, an everyday interest is enough. Close without a score, a level to reach or a second game."
+      ]
+    },
+    "opening_utterance": "We've just talked about games and keeping the mind active. What do you do these days that gets you thinking?"
+  }
+}

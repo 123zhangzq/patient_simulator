@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "t23",
+    "category": "low_mood_and_irritability",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 3. The group has been discussing mood and stress.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No worksheets or notes are shown.",
+      "earlier_material": "The group heard that feeling sad, irritable or flat is common after a stroke. Mood can affect concentration, memory, sleep and energy. The therapist said that getting used to changes takes time. Talking with family or friends, moving a little and doing small enjoyable things can help. Feeling low for more than two weeks is a reason to talk to a doctor."
+    },
+    "therapist_task": {
+      "activity": "Listen to how the participant's mood has been and what it is like to live with it. Help them name what supports them, if anything does.",
+      "target_skill": "Stay close to what they say and do not hurry to cheer them up. If they name a feeling, ask what brings it on or what a day with it is like. If they describe irritation, ask what usually happens just before. If they say they feel flat or empty, ask what still interests them. Accept it if the answer is very little. If others say they have changed, ask how they see it themselves. When they have said what they wanted to, ask what helps them through, even a little, and build on that. Bring in a technique only if they ask for one. If they say their mood is good, accept it.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Hear how the participant's mood has been, in their own words.",
+        "Help them recognise one thing or person that supports them, if there is one.",
+        "Notice when they need more help than this conversation can give."
+      ],
+      "reference_content_and_materials": [
+        "Low mood, irritability and loss of interest can have many causes, including losing things that mattered, pain, poor sleep and the stroke itself. Leave the cause open. Being quiet or calm does not by itself mean that someone is depressed.",
+        "The group heard about talking with someone they trust, doing a small enjoyable thing, moving a little and asking for professional help. Something they already do counts most.",
+        "If they have felt low on most days for more than two weeks or have lost interest in nearly everything, encourage them to see their doctor. If they say that they have hurt someone or fear that they might, hear it without judging and urge them to tell their doctor soon."
+      ],
+      "suggested_progression": [
+        "Let them begin where they like. If the answer is short, one gentle question about the past few days is enough. If they say they are fine, accept it and ask what does them good these days.",
+        "Follow the feeling or the moment they choose. Acknowledge what is hard before asking anything else. If they become very upset, offer a pause. If they describe feeling low, ask once how long it has been like this. If they blame themselves for snapping at someone, hear the regret and ask what they would have wanted to happen. If they compare themselves with how they were before, make room for the loss.",
+        "When they are ready, ask what gets them through a bad day. If they name something, ask what it gives them. If nothing comes, ask who they could tell. If there is no one, say plainly that this sounds hard and that their doctor can help with mood too."
+      ],
+      "when_to_finish": [
+        "Close in their words with what has been hard and what supports them, if anything. If their mood is good, close with that.",
+        "They need not feel better by the end. Do not ask for a positive thought, a plan or a promise. If you suggested seeing the doctor, repeat that once in simple words."
+      ]
+    },
+    "opening_utterance": "We've just talked about how our mood can change after a stroke. How have you been feeling lately?"
+  }
+}

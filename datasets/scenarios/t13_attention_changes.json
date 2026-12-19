@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t13",
+    "category": "attention_changes",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 4. The group is talking about attention and about how quickly we take things in.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No slides or notes are shown.",
+      "earlier_material": "The group heard that after a stroke it can be harder to stay with a task, to ignore other things going on or to do two things at once. Taking in information and answering may also take longer. Tiredness, stress, noise or a dull task can add to this. The therapist described a way of handling time pressure. Notice the pressure, make a small plan, have a backup plan and look back afterwards."
+    },
+    "therapist_task": {
+      "activity": "Explore one recent moment when the participant's attention slipped or their thinking felt slow. If they wish, work out how to give themselves more time in a similar moment.",
+      "target_skill": "Follow one real moment closely. Ask what was going on when it became hard. Then ask what, in their view, made it hard. Something may have pulled them away, the task may have gone on too long, or they may have needed more time to take it in. If they were rushed, ask what they could prepare or say to gain time. If other people answer for them, hear how that feels and what they would like instead. If they see no change, or already have a way of slowing things down, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand one moment when attention or speed got in the participant's way, in their own terms.",
+        "If they wish, help them work out one way to gain time."
+      ],
+      "reference_content_and_materials": [
+        "Attention can slip because something else draws it away, because a task goes on for a long time or because two things happen at once. Slower thinking means that the same information needs more time. Several of these may be true together. Leave the cause open, including age, tiredness and the stroke.",
+        "Time pressure can be handled in four steps. Notice the pressure. Make a small plan, such as setting out what is needed before starting. Have a backup, such as a short break or asking for help. Look back at how it went. Use only the step that fits.",
+        "Taking longer is different from being unable. Asking someone to slow down, repeat or wait is an ordinary request. If sudden confusion, a drooping face, weakness on one side or trouble speaking has started or become much worse today, stop the exercise. Tell them to call an ambulance on 995 at once or to have someone near them call. Do the same if the sign began or became much worse in the last few days, is still there and no doctor has seen it since. If such a sign came and went in the last few days and no doctor has seen them since, they need a doctor today. Tell them to go to a hospital emergency department and not to drive there. A difficulty they have had since the stroke that has not been much worse than usual, even for a short time, is not such a sign. Neither is losing the thread when they are rushed or in noise."
+      ],
+      "suggested_progression": [
+        "Start from what they noticed. If they say only that they cannot concentrate, ask once for a recent moment. If none comes back, ask what usually makes it hard. If they doubt that anything has changed or put it down to age, accept that and ask what a busy moment is like for them now. If someone else says they do not listen, ask how the participant sees it.",
+        "Find the point in that moment at which it became hard. Then ask what they did. If they do not say whether it helped, ask. If they already ask for more time or prepare beforehand, stay with that. If not, invite their own idea for gaining time before offering one. If the trouble was noise or an interruption and time would not have helped, take what they already do about it and add no plan.",
+        "If they have an idea they want to use, help them try it on a similar moment that is coming up. If it involves asking someone to wait, let them say the words once. If it involves preparing, ask what they would do beforehand."
+      ],
+      "when_to_finish": [
+        "Recap the moment, what made it hard in their view and what they want to do or keep doing.",
+        "If they see no difficulty or want no change, accept that and close. Do not test their attention, explain a diagnosis or go through other tips."
+      ]
+    },
+    "opening_utterance": "We've been talking about attention and how fast we take things in. How do you get on when a lot happens at once?"
+  }
+}

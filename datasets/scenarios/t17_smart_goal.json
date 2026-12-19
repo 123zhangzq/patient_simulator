@@ -3,38 +3,41 @@
     "id": "t17",
     "category": "smart_goal",
     "mode": "new_activity",
-    "max_rounds": 9,
+    "max_rounds": 12,
     "requires": []
   },
   "scenario": {
     "scenario_info_shared": {
-      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 5, on planning and organisation. Earlier in the session the therapist explained the steps of goal management and what makes a goal SMART: specific, measurable, achievable, realistic or relevant, and timed. Each participant now works on a goal of their own, and the homework is to write down one SMART goal for the week and share it at the next session. In Session 1 every participant wrote down three recovery goals for the programme.",
-      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place in the second half of the two-hour morning session, after the tea break. The conversation is spoken only: nothing is shown, written down or carried out during it.",
-      "activity": "SMART goal-setting, led by the therapist. The therapist helps <Mr> <Name> choose one goal of <his> own and work it into a plan for the coming week or weeks.",
-      "target_skill": "Guiding a participant through setting a SMART goal. TYB Session 5 teaches the steps of goal management and SMART goals; in its activity each participant talks about what makes setting goals hard and what helps them manage goals, then uses SMART to set a goal of their own (the session's aim: \"SMART Plan, Organised Brain\"). The therapist helps <Mr> <Name> choose a goal that matters to <him> and make it specific, measurable, achievable, realistic and timed, with small first steps."
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 5. The group has been talking about planning and organisation. In Session 1 members noted three things they hoped to work towards during recovery.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No worksheets or notes are shown.",
+      "earlier_material": "The therapist described steps for managing goals. Earlier in the session the group heard the word SMART explained as specific, measurable, achievable, realistic or relevant, and timed."
     },
     "therapist_task": {
+      "activity": "Use SMART to shape one personal priority into a manageable goal for the coming week.",
+      "target_skill": "Teach the participant to build and say one SMART goal for the coming week. Lead the process while they choose the goal. Let them do the thinking and bring the parts together before your closing summary.\n\nStart with their priority. Use SMART out loud at the first gap. If they have only named a broad activity, ask “What does the S in SMART stand for?” and wait. If they say “Specific”, connect it to their activity and ask what exactly they want to do. If the action is clear, acknowledge it. At the next gap, ask what the letter means only if they haven't shown that already. If they know the meaning, move straight to applying it.\n\nStay with the same goal. Ask at most one question at a time, either about a letter or about applying it.\n- S, Specific. Turn the wish into one observable action they choose.\n- M, Measurable. Ask how they will know they have done it. A count, duration or clear finish point can suffice.\n- A, Achievable. Ask which part they can manage under current conditions. If a barrier arises, check how they would manage the step it affects. Recognise their adjustment. Leave unresolved safety questions open.\n- R, Realistic or Relevant. Accept either word. Use the participant's reasons and the resources actually available. If help is essential, check what the other person has agreed to do. Being at home does not mean they have agreed to help.\n- T, Timed. Identify an occasion this week. Narrow a vague time only as far as needed. A previous routine alone leaves this week's choice open.\n\nApply a recalled term to the same activity on the next turn. If they ask for a letter, give just that letter and wait. If the meaning escapes them, explain it briefly and invite one practical choice. Skip steps they have already shown. Let them take over as they get going. Avoid a quiz on all five words.\n\nIf the pieces came out across turns, save room for one invitation before you finish. “How would you put your goal for this week in your own words?” Wait for their attempt without dictating the answer. If this is too much, help with one missing link. If they already gave the plan together, skip the invitation. Respect a refusal or a need to stop. Briefly recognise what they worked out, recap the agreed action, amount and time once, keep unconfirmed help conditional and close.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4. The original home practice is one SMART goal for the week, with an opportunity to share how it went next time.",
       "objectives": [
-        "Find out, in <Mr> <Name>'s own words, which goal matters to <him> now and why.",
-        "Help <him> shape it into a SMART goal for the coming week or weeks: what exactly <he> will do, how <he> will know it is going well, whether it fits <his> present circumstances, and by when.",
-        "Help <him> break it into small first steps and think about what could get in the way. <He> should finish with a goal that <he> can state <himself> and considers manageable."
+        "Guide the participant through shaping one personally meaningful goal for the coming week. Lead the process while they choose the activity and the amount.",
+        "Stay with the current activity once a proposal or practice example is on the table. Use SMART to fill gaps in it.",
+        "A forgotten letter calls for help with that same activity, never a return to choosing a goal."
       ],
       "reference_content_and_materials": [
-        "SMART, as taught in the programme. Specific: say exactly what the goal is and divide it into smaller steps or sub-goals; useful prompts are What? Where? How? Measurable: a measure gives feedback on progress towards the goal. Achievable: consider the person's present circumstances, for example weakness on one side of the body before setting a physical goal. Realistic or relevant: challenging yet attainable with the resources and time available; realistic goals build confidence. Timed: a time frame that is challenging but realistic.",
-        "Steps for goal management, taught earlier in this session. Stop and ask \"what are my goals today?\" Define the main task. List the steps. Write the steps down, using a diary or planner. Do it, one activity at a time. Check: \"am I doing what I planned to do?\"",
-        "Homework for this session: write down one SMART goal for the week and share it at the next session.",
-        "There is no worksheet or other material in this conversation."
+        "Specific. If the wish is broad, ask what they would actually do and where. Pick one observable action.",
+        "Measurable. If success is vague, ask how they would know they had done it. Their own count, duration or a clear finish point can work.",
+        "Achievable. If balance, fatigue or another obstacle matters, ask which part feels manageable. Scale down the first step or choose an already safe way of doing it. Check needed assistance before depending on it.",
+        "Realistic or Relevant. Accept either wording. Link the action to what they value and check that it fits their real circumstances. A meaningful goal can still need adjustment.",
+        "Timed. If timing is open, ask when it would fit this week. Clarify days or an existing routine only as needed. A useful schedule can also make the goal measurable."
       ],
       "suggested_progression": [
-        "Start from what <he> wants to work towards and what it means to <him>. Work with the goal <he> brings; it stays <his> own, in <his> words. Find out where things stand now and what <he> has already tried before suggesting anything.",
-        "Before you start shaping the goal, find out what <he> remembers of SMART from earlier in the session. Keep this to a quick check, not a quiz on the letters: help with a hint if needed, then fill in what is missing in a sentence or two.",
-        "Work the goal into something usable: what <he> will do, when and how often, what makes it manageable for <him>, and how <he> could tell how it went. Use SMART as a planning aid, not a script: follow what is still unclear rather than a fixed order.",
-        "Agree small first steps and one or two things that could get in the way. Ask <him> to say the goal in <his> own words."
+        "If several goals arise, let them choose one. With a concrete aim in view, use the next missing SMART element. Invite recall of its meaning and apply it to that same activity. If they say the whole acronym correctly, apply the first missing element directly. If they give an activity and a typical amount but no schedule, ask when it would fit this week. A typical amount is only a reference until they choose it. If their present routine already covers most elements, invite the participant to say how they want to put them together this week. A place matters only if it changes feasibility. For example, after they identify Specific, ask what doing that would look like this week. Skip any element they have already demonstrated.",
+        "If they ask for a missing letter, give the letter and pause. If they need the meaning, give it in a short clause followed by one application question. For M, ask what amount of this activity they could manage. If you proposed the example, keep it hypothetical until they choose it. After a few successful steps, let them take the lead in putting the remaining details together. A full recitation is unnecessary.",
+        "Invite them to put the plan in their own words if it is still scattered. Check the one gap that would affect feasibility. If they need a reminder, link a familiar calendar or cue to the agreed action and time. No materials are used during the call."
       ],
       "when_to_finish": [
-        "<He> has a goal and first steps that <he> considers useful and manageable and has put into <his> own words, or <he> has given a reason to leave the plan open, or <he> is tired or wants to stop. A fully specified goal is not required. Remind <him> of the homework and close."
+        "If you proposed the details and they agreed, call it what you agreed together. When the chosen action, manageable amount, personal fit and timing form a workable plan, affirm their contribution, recap the plan once and close.",
+        "Leave a condition explicit if help or safety needs checking.",
+        "Do not prescribe a physical task, promise someone will assist or reopen a complete plan to add tracking."
       ]
     },
-    "opening_utterance": "<Mr> <Name>, we've just gone through what makes a goal SMART. Now let's work on a goal of your own. What is one thing you'd like to work towards?"
+    "opening_utterance": "We've just talked about SMART goals. What would you like to work on?"
   }
 }

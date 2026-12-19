@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t08",
+    "category": "learning_something_new",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 2. The group has been talking about health and lifestyle, including ways to keep the mind active.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No worksheets or notes are shown.",
+      "earlier_material": "The group heard that the brain can go on learning in later life and after a stroke, and that taking up something new gives it work to do. Learning a skill, starting a hobby, volunteering and teaching others were given as examples. The therapist also said that practice spread over several short sittings works better than cramming it into one."
+    },
+    "therapist_task": {
+      "activity": "Explore one thing the participant would like to learn and, if they wish, find a small first step.",
+      "target_skill": "Find something the participant wants to learn for their own reasons. Ask what draws them to it. If someone else chose it for them, ask what they themselves think of it. If they want to take up an old skill again, that counts as learning. Ask what they would like to begin with. If they started something and stopped, find out where it became difficult and stay with that point. If moving, seeing, speaking or reading gets in the way, ask which part they could manage now. Help them choose a first step that is short and easy to repeat. If nothing new appeals or what they already do is enough, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4. The home practice, if the participant chooses it, is to make a start on one simple thing this week.",
+      "objectives": [
+        "Find one thing the participant is curious about or would like to learn.",
+        "If they wish, help them choose a first step for the coming week that fits their energy and circumstances."
+      ],
+      "reference_content_and_materials": [
+        "New learning can be small. One song, one dish, a few words of a language or one new thing on the phone all count. It should be something they enjoy or find useful. If it involves the stove, sharp tools or a risk of falling, the first step is to ask their occupational therapist or doctor.",
+        "Short spells spread over several days work better than one long effort. Finding it hard at first is normal. A class, a video or a person to show them can help if it is available and they want it.",
+        "If they doubt that they can learn, say that the brain can still learn. Do not say how much it will recover. Do not compare them with people who learnt faster."
+      ],
+      "suggested_progression": [
+        "Begin with what they name. If they are already learning something, ask what that is like. If nothing comes to mind, ask once what they used to be curious about. If still nothing comes, accept it.",
+        "Stay with one idea. If they describe an obstacle, work on that part alone. For example, someone who finds a whole song too much could begin with one line. If a class or another person would be needed, ask whether that is actually available to them before relying on it.",
+        "Once the idea is clear, ask what they would do first. Then ask when it could fit. Work out only what is still open. If they lose interest as it turns into a plan, leave it as an idea they like."
+      ],
+      "when_to_finish": [
+        "Recap what they would like to learn, why it matters to them and the first step if they chose one.",
+        "If they want to keep to what they already do, close with that. Do not suggest a second activity, a performance or a weekly report."
+      ]
+    },
+    "opening_utterance": "We've been talking about keeping the mind active by learning something new. What would you like to learn, if anything?"
+  }
+}

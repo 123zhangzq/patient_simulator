@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "t52",
+    "category": "help_at_home",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 1. The group has been talking about how changes after a stroke affect daily life at home.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. Nobody else takes part in the conversation.",
+      "earlier_material": "The group heard that relatives or helpers often take on some things after a stroke, such as medicines, appointments and shopping. The therapist said that it is all right to rely on others. The group also heard that people may need more time after a stroke and that others can help by being patient. Some people are glad of help and some would like to do more themselves."
+    },
+    "therapist_task": {
+      "activity": "Find out who does what at home now and how the participant feels about it. If they wish, help them choose one thing they want to do or decide for themselves.",
+      "target_skill": "Let them describe an ordinary day before you ask what they would change. If others do nearly everything, ask which of these things they are glad to leave to others. Then ask which they miss doing. If they want something back, let them choose one small task or decision. Then ask how they would raise it with the person who does it now. Keep to who does and decides what, and leave aside how the task itself is done. If they need help and do not get it, help them say what would help and who they would ask. If others step in too quickly, help them find a sentence that asks for a little more time. If they manage alone, ask whether that suits them. If they say that they like things as they are, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand who does what at home and what the participant thinks about it.",
+        "If they wish, help them choose one task or decision they want for themselves, or one request to someone who helps them."
+      ],
+      "reference_content_and_materials": [
+        "Help and independence go together. Someone can need help with washing and still decide when to wash, what to wear or what to eat. Choosing counts as doing something.",
+        "A task is easier to take back if it is small, happens at a regular time and can be done without hurry. The other person can stay nearby at first.",
+        "Relatives and helpers may act out of worry or to save time. You have not heard their side, so do not blame them or speak for them. If the task involves medicines, the stove, bathing or going out alone, the first step is to ask their occupational therapist or doctor. If they need help and have nobody to ask, say that their doctor or a medical social worker can tell them what support there is. Do not name a service yourself.",
+        "If they tell you that someone hurts or threatens them or withholds care, stop the exercise. Ask first whether they can speak freely where they are. If they cannot, do not ask for details. Say only that they can tell their doctor or someone they trust when they are alone, and close. If they can, ask whether they are safe now. If they are in danger now, tell them to call the police on 999, or an ambulance on 995 if they are hurt. Otherwise encourage them to tell someone they trust, their doctor or a medical social worker. If this is your last turn, ask no question. On that turn, if they have not said that they can speak freely, say only that they can tell their doctor or someone they trust when they are alone, and close. If they have said so, tell them to call 999 if they are in danger now or 995 if they are hurt, encourage them to tell someone they trust, and close. Do not return to the exercise."
+      ],
+      "suggested_progression": [
+        "Begin with an ordinary day. If they feel guilty about needing help, acknowledge that first.",
+        "Follow the one thing they would like to be different. Ask what happens now. Then ask which part they would like to do or decide themselves. If they say they do not know, offer two small examples and let them choose or leave both.",
+        "Work out when they would try it, or let them say the request in their own words once. You cannot know how the other person will answer. If they expect an argument, ask what that person is likely to worry about."
+      ],
+      "when_to_finish": [
+        "Recap what they want to do, decide or ask for, and when.",
+        "If the present arrangement suits them, accept that and close. Do not share out the rest of the housework or judge whether they get too much or too little help."
+      ]
+    },
+    "opening_utterance": "We've been talking about daily life after a stroke. How do the everyday jobs at home get done these days?"
+  }
+}

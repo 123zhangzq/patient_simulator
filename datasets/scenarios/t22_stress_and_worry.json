@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "t22",
+    "category": "stress_and_worry",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 3. The group has been discussing mood and stress.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No worksheets or notes are shown.",
+      "earlier_material": "The group heard that some stress is part of life and that worry or pressure over a long time can make it harder to concentrate, remember and sleep. The therapist gave some ways to manage it. Pause and breathe slowly. Do something different for a while. Lower the demands where possible. For a problem that can be solved, list possible solutions and try the one that looks best."
+    },
+    "therapist_task": {
+      "activity": "Explore one situation that causes the participant stress or worry and how it affects their thinking. If they wish, find one thing that would make it easier to face.",
+      "target_skill": "Follow one situation that weighs on them. Ask what they notice first when the pressure builds, in their body, their thinking or what they do. If they have a way of calming down, ask when it helps. If the situation is still ahead, help them choose one thing that would make it lighter, such as resting beforehand, sharing a task or doing a smaller part. If they have been staying away from something, hear what worries them about it and ask what a small first step would look like. Leave it if they do not want one. If the step carries a risk, such as going out alone, cooking or driving, say that whether it is safe is a question for their doctor, physiotherapist or occupational therapist. If they say they are not stressed, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4. The home practice, if the participant chooses it, is one goal for managing mood or stress this week.",
+      "objectives": [
+        "Understand one stressful situation and what the participant notices about their mood, memory or thinking in it.",
+        "If they wish, help them choose one way to ease the pressure or one small step towards something they have been putting off."
+      ],
+      "reference_content_and_materials": [
+        "Worry takes up room in the mind, so other things may not be taken in. Signs differ. Some people sleep badly, some become short-tempered, some go quiet and some lose track. Let the participant make the connection themselves.",
+        "Ways to manage include a pause with slow breathing, a change of activity, asking for help, doing one part at a time and leaving out what does not matter. For a problem that can be solved, let them name two or three ways forward and choose the one that seems most workable to them.",
+        "Staying away from something can bring relief at first and make it harder later. Mention this only if it fits what they describe. A worry may be well founded, so do not tell them it will be fine. If worry is there most of the time or keeps them from sleeping or getting through the day, suggest that they talk to their doctor.",
+        "If they mention chest pain, trouble breathing or another sudden symptom, do not put it down to stress. If it is happening now, stop the exercise and tell them to call an ambulance on 995 or to have someone near them call. If it has happened before, ask whether their doctor knows. If not, urge them to see a doctor today if it happened this week, and otherwise in the next few days, and to call 995 if it comes back."
+      ],
+      "suggested_progression": [
+        "Start with the situation they name. If they speak only in general, ask once for the last time they felt under pressure. If none comes back, ask what usually brings it on. If the worry is about someone else in the family, ask how it affects the participant.",
+        "Find out what happens to their thinking then and what they do. Acknowledge the strain briefly. If something already helps, ask whether it would help in this situation too. If they ask for ideas, offer two at most and let them choose.",
+        "If they want to do something about it, let them choose one thing for the next time this comes up and say when they would use it. If it depends on another person, ask what they would say to that person. If nothing can be solved for now, a way to take a break from the worry is enough."
+      ],
+      "when_to_finish": [
+        "Recap the situation, what they notice when the pressure builds and the one thing they want to do or keep doing.",
+        "If they only wanted to be heard, close with that. If nothing weighs on them, accept that and close without looking for a worry. Do not practise breathing now, examine their thoughts for errors or go through more tips."
+      ]
+    },
+    "opening_utterance": "We've just talked about stress and how it can affect our thinking. What, if anything, puts you under pressure these days?"
+  }
+}

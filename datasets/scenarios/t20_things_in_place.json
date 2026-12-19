@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t20",
+    "category": "things_in_place",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 5. The group has been talking about planning and organisation and has just gone through tips for keeping things in order.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No slides or objects are shown.",
+      "earlier_material": "The group heard that it can be harder after a stroke to keep track of where things are kept. These were some of the tips. Sort things into groups. Give them a label, a colour or a fixed place. Use written or picture instructions for a new system. Put one thing in order each day. Keep checking the system until it becomes a habit."
+    },
+    "therapist_task": {
+      "activity": "Help the participant choose a fixed place or a clear mark for one thing they often have to look for.",
+      "target_skill": "Find one object that goes missing and matters to them, such as keys, glasses or a wallet. Ask where it turned up last time. If they remember putting it down, ask what they were doing then. Let them choose a place they pass every day or can reach from where they usually sit. Then ask how it will get back there after use, because that is often where the habit breaks. If similar things get mixed up, ask what mark would tell them apart. If others at home move things, ask what they could agree with those people. If someone else has arranged things for them, ask whether it works. If their own system works, leave it alone.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4. The home practice, if the participant chooses it, is one goal for getting organised this week.",
+      "objectives": [
+        "Find one thing that is hard to find or easy to mix up and that matters to the participant.",
+        "If they wish, help them decide on one place or mark for it and a way of putting it back."
+      ],
+      "reference_content_and_materials": [
+        "A good place is the same every time, easy to reach and close to where the thing is used or put down. A basket on a table or a hook near the door can be enough. Small things that leave the house together can share one place.",
+        "Colours, labels or different covers tell similar things apart. The mark has to make sense to the person who uses it. If the things they mix up are medicines, do not work out a mark for them on the call. Say that the pharmacist can help with labels or a box marked with days and times, and suggest that they ask soon. A fixed place for the medicine box is fine. The time and the way of taking a medicine stay as prescribed.",
+        "Everyone misplaces things at times. One lost object does not show that memory is getting worse. If they say that they lose things much more often than a few months ago, leave that open and suggest that they tell their doctor. Do not ask them to search for or fetch anything during the call."
+      ],
+      "suggested_progression": [
+        "Start with the last thing they had to look for. If nothing goes missing, ask how they manage that and close with it. If they say that everything is in a mess, let them pick one thing and leave the rest.",
+        "Follow the object from the moment they come in or finish using it. Ask where they tend to put it down and build the place around that habit. If reaching, seeing or using one hand is difficult, check that the place suits them.",
+        "Once they have a place, ask what would remind them to put the thing back. Skip this if they have already said. If others share the space, the plan stays open until those people have agreed. If the plan came out in pieces, invite them to say it once."
+      ],
+      "when_to_finish": [
+        "Recap the thing, its place or mark and how it gets back there.",
+        "If they like things as they are, accept that and close. Do not go on to another object or ask them to tidy anything now."
+      ]
+    },
+    "opening_utterance": "We've just talked about giving things a fixed place. How easy is it for you to find things at home?"
+  }
+}

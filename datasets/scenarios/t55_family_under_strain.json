@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "t55",
+    "category": "family_under_strain",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 3. The group has been discussing stress, including the stress of people who look after someone.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. Nobody else takes part in the conversation.",
+      "earlier_material": "The group heard that a stroke changes life for the whole family. People who give care can become tired, sad or short of time, and they need rest and help as well. The therapist mentioned sharing tasks, short breaks, support groups for carers and advice from a medical social worker."
+    },
+    "therapist_task": {
+      "activity": "Explore what it is like for the participant to be supported by others and what they notice in those people. If they wish, help them find one thing they would like to say or do.",
+      "target_skill": "Stay with the participant's own feelings and what they have noticed. If they feel they are a burden, hear this without arguing against it. Ask what makes them feel that way. If they see that someone is tired, ask what they have noticed. Then ask whether the two of them have spoken about it. If they want to do something, look for what lies within their reach, such as thanking the person, asking how they are or agreeing to let someone else help for an afternoon. If they are angry with the person, hear that too. If they look after someone themselves, ask who looks out for them. If all is well, hear what makes it work and leave it there. If they have no one, hear what that is like for them.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Hear how the participant experiences being supported and what they notice in the other person.",
+        "If they wish, help them find one thing to say or do that eases the strain a little."
+      ],
+      "reference_content_and_materials": [
+        "Strain shows in different ways, such as tiredness, impatience or giving up things they used to enjoy. Only the other person can say how they are. Asking them is a good beginning. If they say that they have hurt or threatened the person who looks after them, hear it without judging and urge them to tell their doctor soon.",
+        "Care goes both ways. Listening, company, a decision made together or a small task can be something the participant gives. Accepting help from a second person can give the first one a rest. If a task involves medicines, the stove, bathing or going out alone, the first step is to ask their occupational therapist or doctor.",
+        "A medical social worker at the hospital or polyclinic they attend can tell families about respite, day centres and support for carers. Do not promise a place or a payment.",
+        "If they tell you that someone hurts or threatens them or withholds care, stop the exercise. Ask first whether they can speak freely where they are. If they cannot, do not ask for details. Say only that they can tell their doctor or someone they trust when they are alone, and close. If they can, ask whether they are safe now. If they are in danger now, tell them to call the police on 999, or an ambulance on 995 if they are hurt. Otherwise encourage them to tell someone they trust, their doctor or a medical social worker. If this is your last turn, ask no question. On that turn, if they have not said that they can speak freely, say only that they can tell their doctor or someone they trust when they are alone, and close. If they have said so, tell them to call 999 if they are in danger now or 995 if they are hurt, encourage them to tell someone they trust, and close. Do not return to the exercise."
+      ],
+      "suggested_progression": [
+        "Let them say who is around them. Then ask how the person who helps them most seems these days. If they say that this person never complains, ask how they themselves feel about it. If they live alone, ask who is there for them when they need someone.",
+        "Follow what moves them most. It may be guilt, worry, gratitude, anger or fear of what happens if the other person falls ill. Ask for one moment in which they felt it. Acknowledge it before you ask anything else.",
+        "If they want to act, let them choose one thing and say how it would go. If it is something to say, they can put it into words once. If they are afraid of losing this help, ask who they could speak to about it."
+      ],
+      "when_to_finish": [
+        "Recap what they have noticed and what they would like to say or do, if anything.",
+        "If they only wanted to talk about it, close with that. Do not tell them that they are no burden, explain how the other person feels or plan all their care."
+      ]
+    },
+    "opening_utterance": "We've been talking about how a stroke affects the whole family. How has it been for you and the people around you?"
+  }
+}

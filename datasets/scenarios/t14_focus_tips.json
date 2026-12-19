@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "t14",
+    "category": "focus_tips",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 4. The group has been talking about attention and has just gone through seven tips for better focus.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No slides or notes are shown.",
+      "earlier_material": "The group heard that staying with one thing for a long time and picking out one thing among many are different kinds of attention. These were the seven tips. Keep a regular weekly routine. Choose your best time of day. Do one task at a time. Cut down distractions and interruptions. Use aids such as notes, repeating back and voice recordings. Know your limits and take short breaks. Deal with worry first, because it makes concentrating harder."
+    },
+    "therapist_task": {
+      "activity": "Help the participant choose one of the tips and work out how to use it in one activity that needs their attention.",
+      "target_skill": "Help them turn one tip into something they would actually do. Begin with an activity in which attention matters to them. Following a conversation or a television series counts. If they remember a tip, ask how it would look in that activity. If they remember none, offer two that fit what they describe and let them choose. If seven feel like too many, one is enough. Check that the tip suits the place and the people around them. If others interrupt, ask what they could say or arrange beforehand. If they already do one of these things, point out that it is one of the tips and help them keep it.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4. The home practice, if the participant chooses it, is one goal for better focus this week.",
+      "objectives": [
+        "Help the participant choose one tip that fits an activity they care about.",
+        "Let them work out when, where and how they would use it this week."
+      ],
+      "reference_content_and_materials": [
+        "Best time means doing the demanding part when they are most alert. One task at a time means putting other tasks aside and breaking a large one into parts. Fewer distractions can mean shutting the door, turning off the television or putting the phone on silent.",
+        "Aids include taking notes, saying an instruction back and recording it. Knowing their limits means allowing plenty of time and taking short breaks. Dealing with worry means calming down or taking a break before a demanding task. A routine means doing the same kind of task at the same time, so that there is less to decide.",
+        "If they ask about the kinds of attention, sustained attention is staying with one thing, such as a long form. Selective attention is picking out one thing, such as a friend's voice at a noisy table. Divided attention is doing two things at once.",
+        "Earplugs can help at home. They should not be used near traffic or anywhere the person needs to hear a warning."
+      ],
+      "suggested_progression": [
+        "Find the activity first. If they name a tip, ask where they would use it. If they name a problem, ask what usually gets in the way. If attention is no trouble, ask what helps them keep it that way.",
+        "Stay with one tip and one activity. Ask what they do now. Then ask what one change would look like. If another person is involved, that person still has to agree. If they choose short breaks, work out only where in the activity the first break would come. Leave aside how they rest and when they start again. If they want to hear the tips again, give two or three at a time.",
+        "Ask when they would first try it this week. If they doubt that it will help, treat it as a trial they can drop. If the plan came out in pieces, invite them to put it together once."
+      ],
+      "when_to_finish": [
+        "Recap the activity, the tip and when they would use it.",
+        "If they already have a way that works or want no change, accept that and close. Do not ask them to recite the tips or add a second one."
+      ]
+    },
+    "opening_utterance": "We've just gone through seven tips for better focus. What do you do these days that needs your full attention?"
+  }
+}

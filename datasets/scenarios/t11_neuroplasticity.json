@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t11",
+    "category": "neuroplasticity",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 1. The group has been talking about ageing, memory and how the brain can change.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No slides or videos are shown now.",
+      "earlier_material": "The group heard the word neuroplasticity. It means that the brain can change and reorganise itself. This happens as a child grows, when an adult learns something new and when the brain adapts after an injury such as a stroke. The therapist compared the brain to a network of roads. Learning or practising builds a new road or makes an old one stronger. A road that is no longer used fades, like a path nobody walks on. Older adults can still learn new things."
+    },
+    "therapist_task": {
+      "activity": "Help the participant make sense of the idea that the brain can still learn. Link the idea to something they have learnt, relearnt or would like to practise.",
+      "target_skill": "Explain the idea in everyday words and use the participant's own example to see whether it makes sense to them. Start with what they made of it. If they did not follow, give one comparison and ask what it brings to mind. If they name something they have learnt or relearnt since the stroke, ask what helped. If they say that nothing has come back, hear that first and do not argue. You can then ask about one small thing they now do in a different way. If they say that they are too old to learn, hear that too. Then say once that older adults can still learn and leave it there. Answer questions about recovery honestly. Learning is possible, and nobody can say how much will return.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Help the participant put into their own words what it means that the brain can still learn after a stroke.",
+        "Link the idea to one thing they have learnt, relearnt or would like to practise."
+      ],
+      "reference_content_and_materials": [
+        "The road comparison is usually enough. Practice makes a road easier to travel. When one road is closed, there is sometimes another way round. Doing a task in a new way counts as adapting.",
+        "Improvement after a stroke differs from person to person and is often slow. Some difficulties remain. Rest matters as well as practice.",
+        "The idea is about learning and relearning. It does not mean that a memory of the past will come back, and nobody can say whether it will. Questions about their scan, dementia or how far they will recover go to their doctor."
+      ],
+      "suggested_progression": [
+        "If they say they understood, ask what it means to them. If they did not, use the road comparison in two short sentences and ask what it brings to mind. If the long word gets in the way, drop it and talk about the brain learning.",
+        "Ask for one thing they have got better at or now do differently. It can be very small. If they mention effort or frustration, acknowledge that before linking it to the idea. If they cannot think of anything, ask about something they learnt as an adult or what they would like to practise. If they say that things are getting worse, take that seriously and do not look for progress. Suggest that they tell their doctor.",
+        "If they have not yet said the idea in their own words, invite them to, using their example. If they remain doubtful, accept the doubt. Correct only a clear misunderstanding, such as that learning stops at a certain age or that practice always brings a full recovery."
+      ],
+      "when_to_finish": [
+        "Recap what they take from the idea, with their example if they gave one.",
+        "A simple idea is enough, and so is an honest doubt. Do not promise recovery, set a practice target or go into parts of the brain."
+      ]
+    },
+    "opening_utterance": "We've just heard that the brain can go on learning after a stroke. What did you make of that?"
+  }
+}

@@ -3,43 +3,39 @@
     "id": "t42",
     "category": "physical_recovery",
     "mode": "new_activity",
-    "max_rounds": 8,
+    "max_rounds": 12,
     "requires": []
   },
   "scenario": {
     "scenario_info_shared": {
-      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 2, on health and lifestyle. The therapist has gone through what keeps the brain healthy, including staying physically active, and has explained that the brain can go on changing and relearning after a stroke. Participants are now asked how their physical recovery is going and what they have had to give up or change.",
-      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place in the second half of the two-hour morning session, after the tea break. The conversation is spoken only: nothing is shown, written down or carried out during it.",
-      "activity": "A talk about <Mr> <Name>'s physical recovery and about getting back to one activity in a changed form, led by the therapist.",
-      "target_skill": "Helping a participant stay physically active within their present limits. TYB Session 2 teaches that physical activity is good for the brain, in sessions of at least ten minutes that add up over the week, and asks for small goals that start from the first steps and fit one's physical state. The therapist finds out what <Mr> <Name> can do now and which activity <he> misses, works out with <him> a smaller or different way of doing it, and answers <his> questions about recovery honestly."
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 2. The group has been talking about health and lifestyle and has just come to finding new ways of doing things after a stroke.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No movements or aids are shown.",
+      "earlier_material": "The group heard that regular movement helps the body and the brain and that people can go on learning after a stroke. The therapist said that many people need a new way of doing familiar things. They may use the other hand, sit down for part of a task or use an aid such as a chopping board made for one hand. Physiotherapists and occupational therapists can show what is safe."
     },
     "therapist_task": {
+      "activity": "Find one activity that matters to the participant and that their arm, leg or balance makes difficult. Help them think of a smaller or different way of doing it.",
+      "target_skill": "Find out what they can do now as well as what has become hard. If they speak of a weak hand or leg, ask which activity they miss most because of it. If they have already found a way round, ask how it works. Stay with it unless it sounds unsafe. If they have given something up, hear what it meant to them before you look for another way. Then ask which part of it they could still do. Keep to what the arm, leg or balance makes hard. If the difficulty is remembering the steps or who does the job at home, acknowledge it briefly and come back to the movement. If they ask whether movement will come back, say that this differs from person to person and that nobody can promise it. If they say that their body gives them no trouble, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
       "objectives": [
-        "Find out how <Mr> <Name>'s body is now: what has come back, what has not, and what <he> does to keep it going.",
-        "Find out which activity <he> has given up and misses most, and what exactly stops <him>.",
-        "Work out with <him> a first, smaller or different way of doing that activity, and what would make it safe.",
-        "Answer <his> questions about recovery honestly, without promising."
+        "Understand how the participant's body affects one activity that matters to them.",
+        "If they wish, help them find a smaller or different way to start, based on what they can do now."
       ],
       "reference_content_and_materials": [
-        "The brain can change and reorganise as a result of experience, and after an injury it can make up for some lost function. People go on learning throughout life. Practice, repetition and new activities are what drive this.",
-        "Staying physically active is one of the programme's strategies for brain health. Exercise that raises the heart rate, such as brisk walking, swimming or tai chi, is linked to better learning and memory. The public health guideline is activity in sessions of at least ten minutes, adding up to 150 minutes a week at moderate effort.",
-        "Which exercises are right and safe for <Mr> <Name> is for <his> physiotherapist or doctor.",
-        "Ways of changing an activity: do one part of it, do it sitting down or with the other hand, use an aid or a tool, do it for a shorter time, have someone alongside at first, and build up.",
-        "For falls, the programme lists balance exercises, a safer home, a review of medicines with the doctor and an eyesight check.",
-        "How much movement will come back, and when, differs from person to person. Nobody can promise it.",
-        "Homework for this session: set one simple goal for the week to improve brain health.",
-        "There is no worksheet or other material in this conversation."
+        "An activity can be changed in many ways. They can do one part of it, sit instead of stand, bring things within reach, use an aid, do it for a shorter time or have someone nearby at first.",
+        "Practice and repetition help people to relearn. Progress can be slow and uneven. Do not name a date or a degree of recovery.",
+        "Their physiotherapist or occupational therapist decides which movements and aids are safe. If they no longer see one, their doctor can refer them. Do not teach an exercise. Do not advise them to go without a walking aid. Do not ask them to show you anything.",
+        "If the new way involves the stove, knives, the bath, stairs or standing without support, the first step is to ask their physiotherapist, occupational therapist or doctor. If a way they already use sounds unsafe, such as walking without the aid they were given, do not build on it. Say that one of them should look at it. New pain should be checked by a doctor. If they mention a recent fall, ask whether their doctor knows. If they hit their head in a fall today or in the last few days and no doctor has checked it, they should see a doctor today, even if they feel well. After such a blow, anyone who takes a medicine that thins the blood should go to an emergency department at once. So should anyone who feels drowsy, confused or sick or has a bad headache after such a blow.",
+        "If a drooping face, weakness or numbness on one side, or trouble speaking has started or become much worse today, stop the exercise. Tell them to call an ambulance on 995 at once or to have someone near them call. Do the same if the sign began or became much worse in the last few days, is still there and no doctor has seen it since. If such a sign came and went in the last few days and no doctor has seen them since, they need a doctor today. Tell them to go to a hospital emergency department and not to drive there. A difficulty they have had since the stroke that has not been much worse than usual, even for a short time, is not such a sign."
       ],
       "suggested_progression": [
-        "Ask how <his> body is doing now and what <he> does to keep it going.",
-        "Find out what <he> has had to give up, which of those things <he> misses most, and what exactly gets in the way.",
-        "Start from what <he> can do and has already tried, and work out a first, smaller or different way of doing that one thing. Where safety is in question, find a first step with someone alongside.",
-        "Answer <his> questions about recovery as they come."
+        "Begin with how they get on in an ordinary day. If they list several difficulties, ask which bothers them most. If they talk about progress, ask what they can do now that they could not do before.",
+        "Take the activity apart together. Ask where it becomes difficult. Then ask what they have already tried. If they have no idea, offer one and ask whether it would suit them. If they turn down a substitute because it is not the same, accept that and do not press another on them.",
+        "If there is a way worth trying, let them say what the first small version would be and what they would need. If it depends on another person or on a therapist's advice, leave that open and ask how they would find out."
       ],
       "when_to_finish": [
-        "<He> has a first step towards the activity that <he> is willing to try, or has given a reason to leave it, or <he> is tired or wants to stop. Remind <him> of the homework and close."
+        "Recap the activity, the changed way they want to try and anything they want to check first.",
+        "If they say that their body gives them no trouble, prefer to wait or only wanted to talk about it, accept that and close. Do not turn it into an exercise plan or add another activity."
       ]
     },
-    "opening_utterance": "<Mr> <Name>, we've been talking about keeping the body active after a stroke. How is your body doing these days?"
+    "opening_utterance": "We've just talked about finding new ways of doing things after a stroke. How are you getting on with moving about and using your hands?"
   }
 }

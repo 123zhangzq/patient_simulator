@@ -15,6 +15,8 @@ class OpenRouter:
             raise RuntimeError("Install the API dependencies: python -m pip install -r requirements.txt") from exc
 
         self.model_id = config["model_id"]
+        # Request fields from the model's settings, such as {"reasoning": {"enabled": false}} (see core/config.py).
+        self.extra_body = dict(config.get("extra_body") or {})
         self.client = OpenAI(
             api_key=key,
             base_url=config.get("base_url", "https://openrouter.ai/api/v1"),
@@ -26,7 +28,7 @@ class OpenRouter:
         from openai import OpenAIError
 
         kwargs = {key: generation[key] for key in ("temperature", "top_p", "seed") if key in generation}
-        extra = {key: generation[key] for key in ("top_k", "repetition_penalty") if key in generation}
+        extra = {**self.extra_body, **{key: generation[key] for key in ("top_k", "repetition_penalty") if key in generation}}
         try:
             result = self.client.chat.completions.create(
                 model=self.model_id, messages=messages, max_tokens=generation["max_new_tokens"],

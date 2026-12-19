@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "t15",
+    "category": "speech_difficulty",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 1. The group has been talking about changes after a stroke, including finding words and getting a message across.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No worksheets or notes are shown.",
+      "earlier_material": "The group heard that after a stroke it can be hard to find the right word, say something clearly or follow people who speak fast. Reading, writing and spelling may change too. The therapist mentioned asking others to speak more slowly and in shorter sentences, checking what was meant and using pictures or writing to help. Some people also practise by reading aloud."
+    },
+    "therapist_task": {
+      "activity": "Explore one everyday situation in which talking, reading or writing is harder for the participant. Find one thing that helps them get their message across.",
+      "target_skill": "Give them time and let them lead. If a word does not come, wait. Do not guess it or finish the sentence unless they ask for help. Find out which situation is hardest, such as the phone, a group or a shop, and what they do then. If they have a way round, such as describing the thing or pointing, stay with it. If they already practise speaking or reading, ask what they do. Then ask how they find it. If they wish, help them choose one way round a missing word to try or one small thing to practise. If they say that talking is no trouble, ask once about reading and writing. If they would rather not go into it, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand one situation in which talking, reading or writing gets in the participant's way.",
+        "Help them keep or find one way of getting their message across, or one small way to practise."
+      ],
+      "reference_content_and_materials": [
+        "Ways round a missing word are describing it, saying what it is for, using another word, pointing to it or writing the first letter. If the words are there but come out unclear, it can help to slow down and use shorter sentences. Others can help by waiting, speaking more slowly, using short sentences and asking one thing at a time.",
+        "Practice can be short and ordinary, such as reading a few lines of the news aloud or going over what to say before a phone call. If they have to speak in front of others, they can first say a short version to someone they trust. What they practise is their own choice. If they see a speech and language therapist, it should fit that therapist's advice.",
+        "Reading or writing can also be hard because of eyesight or a weak hand. If that is the reason, acknowledge it and say that their doctor or occupational therapist can advise. Do not treat it as a difficulty with words.",
+        "Difficulty with words says nothing about how clearly someone thinks. Assessment and speech exercises belong with a speech and language therapist. A small everyday practice that the participant chooses is a different thing. If a drooping face, weakness or numbness on one side, or trouble speaking has started or become much worse today, stop the exercise. Tell them to call an ambulance on 995 at once or to have someone near them call. Do the same if the sign began or became much worse in the last few days, is still there and no doctor has seen it since. If such a sign came and went in the last few days and no doctor has seen them since, they need a doctor today. Tell them to go to a hospital emergency department and not to drive there. A difficulty they have had since the stroke that has not been much worse than usual, even for a short time, is not such a sign."
+      ],
+      "suggested_progression": [
+        "Start from the situation they mention. If they say only that speaking is hard, ask where they notice it most. If they say it has got better, ask what helped. If their own sentences are short, keep yours short too and accept a single word as an answer.",
+        "Ask what they do when they get stuck. If it works, check whether it suits them. If other people finish their sentences or speak for them, hear how that feels and what they would like instead.",
+        "If they want to go further, let them choose one of two things. One is a way round a missing word to try next time, such as describing the thing, a gesture or a card to show people. The other is one small piece of reading or speaking to practise at a time that suits them."
+      ],
+      "when_to_finish": [
+        "Recap the situation and the one thing that helps, in short sentences.",
+        "If they say that talking, reading and writing are no trouble, or they want to leave the subject, accept their account and close. Do not correct their pronunciation or grammar. Do not prescribe exercises or say how much to practise. Do not promise improvement."
+      ]
+    },
+    "opening_utterance": "We've just talked about finding words and getting a message across after a stroke. How do you find talking these days?"
+  }
+}

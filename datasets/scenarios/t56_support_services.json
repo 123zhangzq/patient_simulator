@@ -3,40 +3,37 @@
     "id": "t56",
     "category": "support_services",
     "mode": "new_activity",
-    "max_rounds": 10,
+    "max_rounds": 12,
     "requires": []
   },
   "scenario": {
     "scenario_info_shared": {
-      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with thinking and memory difficulties after a stroke. This conversation belongs to Session 2, on health and lifestyle. The therapist has gone through what keeps the brain healthy, including staying socially active, and has mentioned that there are activities and support in the community for people who have had a stroke. Participants are now asked what support they have and what they would like.",
-      "setting_and_format": "A one-to-one video call between the therapist and <Mr> <Name>, who is at home. It takes place in the second half of the two-hour morning session, after the tea break. The conversation is spoken only: nothing is shown, written down or carried out during it.",
-      "activity": "A talk about the support and activities <Mr> <Name> would like outside the programme, led by the therapist.",
-      "target_skill": "Helping a participant find activities and support outside the programme. TYB Session 2 teaches that staying socially active is good for the brain, through meaningful activities, volunteering and the social programmes found at community centres and seniors' clubs. The therapist finds out how <Mr> <Name> spends <his> week, what <he> is missing and what holds <him> back, describes the kinds of activity and support that could fit, and agrees a first step."
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 7. The group has been talking about keeping going after the programme and about support in the community.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No lists or websites are shown.",
+      "earlier_material": "The group heard that there are several kinds of support after a stroke. There are day centres with activities and meals, rehabilitation centres with therapists, support groups for stroke survivors and others for carers, and programmes at community centres. The Singapore National Stroke Association and the Stroke Support Station were mentioned as places to ask. A doctor or medical social worker can explain referrals, costs and help with transport."
     },
     "therapist_task": {
+      "activity": "Find out what kind of support or activity the participant would like, if any, and what has held them back. If they wish, help them decide who they would ask first.",
+      "target_skill": "Find out what is missing before you name a service. If they are lonely or bored, ask what kind of company or activity they would enjoy. If they want more rehabilitation, ask what they hope to regain. If they have tried a place and left, ask what did not suit them. If distance, cost, language or a waiting list is in the way, acknowledge it and say that a medical social worker can advise them. If others want them to go and they do not, ask what they would want themselves. When you know what is missing, name one kind of support that fits and ask how it sounds. If they say that they need nothing, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
       "objectives": [
-        "Find out how <Mr> <Name> spends <his> week: who <he> sees, what <he> does, and what support <he> has.",
-        "Find out what <he> would like more of, and what holds <him> back.",
-        "Describe the kinds of support that fit what <he> wants, and agree a first step."
+        "Understand what the participant would like more of and what has stood in the way.",
+        "If they wish, help them choose one kind of support and the first person or place to ask."
       ],
       "reference_content_and_materials": [
-        "Being socially active is one of the programme's strategies for brain health: meaningful activities, volunteering, and social programmes in the community.",
-        "Kinds of support that exist: social and exercise programmes at community centres and seniors' clubs; day rehabilitation with therapists; day centres that offer activities, meals and company and that bring people home in the evening; support groups where people who have had a stroke meet; help with transport for those who cannot travel alone; support for family members who give care.",
-        "Rehabilitation usually needs a referral, which the doctor or the medical social worker can arrange. They can also advise on costs and on help with them.",
-        "Do not name a centre, an address, a telephone number or a fee. The programme team can look up what is available near <Mr> <Name>'s home and send <him> the details.",
-        "Homework for this session: set one simple goal for the week to improve brain health.",
-        "There is no worksheet or other material in this conversation."
+        "A day centre offers activities, company and meals during the day. Many day centres are meant for older people, so a younger participant can ask what else there is. A rehabilitation centre offers physiotherapy, occupational therapy or speech therapy and usually needs a referral. A support group brings together people who have been through something similar. The Singapore National Stroke Association has groups for survivors, for carers and for survivors aged 50 and below. A community centre is open to everyone.",
+        "Give only the kind of support and who can tell them more. A medical social worker can be reached through the hospital or polyclinic they attend, and their doctor can refer them. The workbook lists how to reach the Singapore National Stroke Association and the Stroke Support Station. Do not give addresses, fees or opening hours and do not say that a place is free. These things change and differ from one area to another.",
+        "If a telephone call or a form is hard for them, ask who could do it with them. Do not say that the programme team will arrange it."
       ],
       "suggested_progression": [
-        "Ask what <his> week looks like outside the sessions and who <he> sees.",
-        "Find out what <he> misses or would like, and what has held <him> back from looking for it.",
-        "Describe the one or two kinds of support that fit, in a sentence or two each, and find out how they sit with <him>.",
-        "Agree a first step that <he> is comfortable with. Offer to have the team look up what is near <him>."
+        "Begin with what they say they would like. If they mention something they already attend, ask what they like about it. Then ask whether it is enough. If they say there is nothing for them, ask what they would hope to find.",
+        "Follow the one need they care about. If they have a worry about going, such as the journey or not knowing anyone, ask what would make a first visit easier. If they want to see a place before they decide, that can be the step.",
+        "If they want to follow it up, ask who they would speak to first. Then let them put the question into one sentence. If someone else would do it, leave that open until this person has agreed."
       ],
       "when_to_finish": [
-        "<He> has a first step that <he> is willing to take, or has said that <he> does not want anything more at present, or <he> is tired or wants to stop. Remind <him> of the homework and close."
+        "Recap what they are looking for and who they would ask first.",
+        "If they want nothing more at present, or no kind of support fits what they want, acknowledge that and close. Do not list other services or urge them to join."
       ]
     },
-    "opening_utterance": "<Mr> <Name>, we've been talking about staying active and in touch with people. What does your week look like outside these sessions?"
+    "opening_utterance": "We've been talking about support after the programme ends. What kind of help or company would you like to have, if any?"
   }
 }

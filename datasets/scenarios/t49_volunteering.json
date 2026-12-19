@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t49",
+    "category": "volunteering",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 2. The group has been talking about health and lifestyle and has just come to staying involved with other people.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No leaflets are shown.",
+      "earlier_material": "The group heard that company and activities that mean something to us are good for our mood and for the brain. Volunteering was given as one example. Others were interest groups, seniors' clubs and programmes at a community centre. The therapist said that helping can also be quite informal. It should leave enough time and energy for rest."
+    },
+    "therapist_task": {
+      "activity": "Explore whether helping others has a place in the participant's life. If they wish, help them find a role and an amount of time that suit them.",
+      "target_skill": "Find out what they enjoy giving to others, now or in the past. If they already volunteer, ask what it gives them. Then ask what it takes out of them. If they have taken on too much, help them decide which part to keep. If they would like to begin, help them think of one small role and a trial period after which they can stop. If they feel they have nothing to offer, do not argue. Ask what other people have turned to them for. If others expect it of them, ask what they want themselves. If they would rather not take on a duty, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand what helping others means to the participant.",
+        "If they wish, help them choose one role and a realistic amount of time, or cut back one they have."
+      ],
+      "reference_content_and_materials": [
+        "Helping can be an hour at a community centre, a call to someone who is alone or a favour for a neighbour. Teaching somebody a skill or keeping another stroke survivor company counts as well. Much of this can be done sitting at home.",
+        "The effort includes getting ready, the journey, standing and talking. Once a month is as good as once a week. They can agree on a trial and stop after it.",
+        "You cannot promise that an organisation has a place for them. The organisation or the community centre can say what is needed. If strength or balance is a concern, they can ask their doctor or physiotherapist first."
+      ],
+      "suggested_progression": [
+        "Start from what they do or did for others. If they speak of something they had to give up, hear what it meant to them. If they mention a role they enjoy now, stay with that.",
+        "Ask what fits their days now. If they want to do more, let them choose one role and think through how much effort it would take. If they come home exhausted, ask which part tires them most. Then ask what could be shorter or left out.",
+        "Let them name the first small step or the change they want to make. Then ask who they would speak to about it. You cannot know what that person will say. If they are not sure, they can leave it as an idea."
+      ],
+      "when_to_finish": [
+        "Recap what they would like to give or keep, how often and the first step, if there is one.",
+        "If they already do enough, or do not want to volunteer, accept that and close. Do not call it a duty or praise it as a treatment for the brain."
+      ]
+    },
+    "opening_utterance": "We've just talked about staying involved with other people. What have you liked doing for other people, now or in the past?"
+  }
+}

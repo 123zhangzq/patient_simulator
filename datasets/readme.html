@@ -71,38 +71,39 @@
 <pre><code>code/
 ├── datasets/
 │   ├── readme.html               本说明
-│   ├── generate_instances.py     把场景 × 患者组合成实例，写进 code/instances/
-│   ├── scenarios/                12 个场景，&lt;场景 ID&gt;_&lt;类别&gt;.json，例如 t17_smart_goal.json
+│   ├── generate_instances.py     把场景与患者组合成可运行的实例
+│   ├── scenarios/                60 个场景，&lt;场景 ID&gt;_&lt;类别&gt;.json，例如 t17_smart_goal.json
 │   ├── patients/                 120 份合成患者档案，syn_0001.json … syn_0120.json
-│   └── prompts/                  两侧的固定文本（每段一个 txt）和两份 spec 模板
-└── instances/                    生成的实例（run_dialogue.py 默认读这里）
-    ├── manifest.json             本次生成的实例清单和文本哈希
-    ├── t17_smart_goal_syn_0007/
+│   └── prompts/                  两侧的固定文本（每段一个 txt）、两份 spec 模板、治疗师端档案的措辞表
+└── instances/                    生成的实例：本脚本默认写到这里，run_dialogue.py 默认读这里
+    ├── manifest.json             这一次生成的实例清单和文本哈希
+    ├── t17_smart_goal_syn_0007/  每个实例一个文件夹，各有下面两份文本
     │   ├── therapist.txt
     │   └── patient.txt
-    ├── …
-    ├── old_v2/                   数据集之前的 24 个实例（12 个场景 × s01 较轻、s02 较重），自带 manifest.json
-    ├── old/                      更早的五个 v1.0 实例
-    └── test/</code></pre>
+    └── …</code></pre>
 
 <h2 id="quick">2 快速开始</h2>
 <p>以下命令在 <code>code/</code> 下执行，只需要 Python 3（不需要模型依赖和密钥）。</p>
 <pre><code># 先看会生成什么，不写文件
 python datasets/generate_instances.py --n-scenarios 2 --n-patients 3 --dry-run
 
-# 全部场景 × 全部患者（12 × 120 = 1440 对，T48 只配在工作的患者，实际 1323 个实例）
+# 全部场景 × 全部患者（60 × 120 = 7200 对，T48 只配在工作的患者，实际 7083 个实例），写进 instances/
 python datasets/generate_instances.py
 
-# 指定场景和患者
-python datasets/generate_instances.py --scenarios t01 t17 --patients SYN-0007
+# 指定场景和患者，两两组合，写进 instances/some/
+python datasets/generate_instances.py --out instances/some --scenarios t01 t17 --patients SYN-0007
+
+# 只生成写明的这几对
+python datasets/generate_instances.py --out instances/some --pairs t01=SYN-0007 t17=SYN-0042
 
 # 随机抽 5 位患者（种子 7），配全部场景
-python datasets/generate_instances.py --n-patients 5 --seed 7
+python datasets/generate_instances.py --out instances/some --n-patients 5 --seed 7
 
 # 生成后检查和运行
 python run_dialogue.py --list-instances
-python run_dialogue.py --instance t17_smart_goal_syn_0007 --dry-run</code></pre>
-<p>每次运行都会重写 <code>instances/manifest.json</code>，清单里只有这一次生成的实例；<code>old_v2/</code>、<code>old/</code>、<code>test/</code> 不受影响。</p>
+python run_dialogue.py --instance t17_smart_goal_syn_0007 --dry-run
+python run_dialogue.py --instances-dir instances/some --list-instances</code></pre>
+<p>每次运行都会重写输出文件夹的 <code>manifest.json</code>，清单里只有这一次生成的实例。不给 <code>--out</code> 时写进 <code>instances/</code>，也就是 <code>run_dialogue.py</code> 默认读的文件夹；只要一部分实例时，用 <code>--out</code> 另给一个文件夹，运行时加 <code>--instances-dir</code> 指向它。</p>
 
 <h2 id="compose">3 一份实例怎样组合出来</h2>
 <p>两份文本都是五个模块，骨架由 <code>prompts/therapist_spec_template.txt</code> 和 <code>prompts/patient_spec_template.txt</code> 规定，每个位置的内容来自下表。</p>
@@ -110,153 +111,235 @@ python run_dialogue.py --instance t17_smart_goal_syn_0007 --dry-run</code></pre>
   <tr><th>模块</th><th>therapist.txt</th><th>patient.txt</th></tr>
   <tr><td># 1 System prompt</td><td><code>prompts/therapist_system_prompt.txt</code></td><td><code>prompts/patient_system_prompt.txt</code></td></tr>
   <tr><td># 2 Scenario</td><td>2.1 Scenario info <span class="tag shared">两侧逐字相同</span><br>2.2 Therapist task <span class="tag own">只给治疗师</span><br>均来自场景 JSON</td><td>只有 2.1 Scenario info</td></tr>
-  <tr><td># 3 Patient profile</td><td>引言 <code>therapist_profile_intro.txt</code> + 档案 3.1–3.3</td><td>引言 <code>patient_profile_intro.txt</code> + 档案 3.1–3.7，标题带括注：3.1–3.3 为 (also given to the therapist)，3.4–3.7 为 (given only to you)</td></tr>
-  <tr><td># 4 Rules</td><td><code>therapist_rules.txt</code>（治疗师规则 3.3）</td><td><code>patient_rules.txt</code>（患者规则 1.0，只有「说标准英语」一句，即 direct prompt）</td></tr>
+  <tr><td># 3 Patient profile</td><td>引言 <code>therapist_profile_intro.txt</code> + <strong>3.1–3.3 的简短记录</strong></td><td>引言 <code>patient_profile_intro.txt</code> + <strong>完整档案 3.1–3.8</strong>，标题带括注：3.1–3.3 为 (background for the role)，3.4–3.8 为 (patient only)</td></tr>
+  <tr><td># 4 Rules</td><td><code>therapist_rules.txt</code>（定稿的治疗师通则 v005）</td><td><code>patient_rules.txt</code>（患者规则 1.0，只有「说标准英语」一句，即 direct prompt；定稿的患者通则是方法 <code>sp_guidance</code>，运行时换掉这一句），后面是 <code>[Patient Agenda]</code>：这位患者关心的几件事 <span class="tag own">只给患者</span></td></tr>
   <tr><td># 5 Session</td><td><code>therapist_output_and_ending.txt</code> + 场景的开场白</td><td><code>patient_output.txt</code></td></tr>
 </table>
+<p>第二、三模块是数据，其余都是 <code>prompts/</code> 里的固定文本，所有实例逐字相同。固定文本所在的三个模块里，随实例变的只有三处数据：治疗师 <code>[Output &amp; ending]</code> 里的轮数上限（场景的 <code>config.max_rounds</code>，写两处）、治疗师第五模块末尾的 <code>[Opening utterance]</code>（场景的开场白）和患者第四模块 <code>[General rules]</code> 后面的 <code>[Patient Agenda]</code>（患者档案）。</p>
 
 <h3>两种槽位</h3>
 <p><strong>模板槽位</strong> <code>{{…}}</code> 只出现在两份模板里，表示「把某段文本放在这里」：</p>
 <table>
   <tr><th>写法</th><th>填入</th></tr>
   <tr><td><code>{{therapist_rules}}</code> 等</td><td><code>prompts/</code> 里同名的 txt（去掉首尾换行）</td></tr>
-  <tr><td><code>{{scenario.scenario_info_shared.activity}}</code> 等</td><td>场景 JSON 里 <code>scenario</code> 下对应路径的值；列表写成每行一个 <code>- </code> 开头的条目</td></tr>
-  <tr><td><code>{{profile.shared}}</code> / <code>{{profile.own}}</code></td><td>患者档案的第 1–3 部分 / 第 4–7 部分；槽位里括号中的文字（如 <code>{{profile.own (given only to you)}}</code>）会加在每个小节标题后面</td></tr>
+  <tr><td><code>{{scenario.scenario_info_shared}}</code>、<code>{{scenario.therapist_task}}</code></td><td>场景的 2.1 或 2.2 整段：按 JSON 的顺序，每个字段一个方括号标签加内容；列表写成每行一个 <code>- </code> 开头的条目</td></tr>
+  <tr><td><code>{{scenario.opening_utterance}}</code></td><td>场景的开场白</td></tr>
+  <tr><td><code>{{profile.&lt;字段&gt;}}</code></td><td><strong>只能用在患者模板。</strong>患者 JSON 里这个字段的文字，原样照写，如 <code>{{profile.7_self_perception.biggest_worry}}</code>。列表单独占一行时写成条目，写在一行里时用分号连起来。值是 <code>none</code> 时整行不写（目前只有没有关键病灶的 <code>strategic_location</code>）</td></tr>
+  <tr><td><code>{{record.&lt;字段&gt;}}</code></td><td>治疗师模板用的。档案第 1–3 部分某个字段的记录，按 <code>prompts/therapist_profile_wording.json</code> 的措辞写出，见第 6 节</td></tr>
 </table>
-<p><strong>值槽位</strong> <code>&lt;…&gt;</code> 写在 prompts 的文本和场景文本里，生成时按患者和场景填值。患者档案本身的文字原样放入，不查找槽位。</p>
+<p><strong>值槽位</strong> <code>&lt;…&gt;</code> 在生成时按患者和场景填值。第一组里，姓名和代词写在两份模板的第三模块和治疗师端的措辞表里（场景文本和 prompts 的固定文本都不称呼患者），<code>&lt;max_rounds&gt;</code> 写在治疗师的固定文本里；第二组只用在两份模板的第三模块，由脚本把第 1–3 部分的数字和是非值写成话。患者 JSON 本身的文字不查找槽位。</p>
 <table>
   <tr><th>槽位</th><th>值</th><th>例（SYN-0007，女，已婚）</th></tr>
   <tr><td><code>&lt;Mr&gt;</code></td><td>患者 <code>name.title</code></td><td>Mrs</td></tr>
   <tr><td><code>&lt;Name&gt;</code></td><td>患者 <code>name.short</code>，称谓后面的名字</td><td>Yeo</td></tr>
   <tr><td><code>&lt;Full&gt;</code></td><td>患者 <code>name.full</code></td><td>Yeo Siew Kim</td></tr>
   <tr><td><code>&lt;he&gt; &lt;He&gt; &lt;him&gt; &lt;his&gt; &lt;His&gt; &lt;himself&gt;</code></td><td>按 <code>1_basic_info.sex</code> 取男性或女性代词</td><td>she She her her Her herself</td></tr>
-  <tr><td><code>&lt;max_rounds&gt;</code></td><td>场景 <code>config.max_rounds</code></td><td>9（T17）</td></tr>
+  <tr><td><code>&lt;max_rounds&gt;</code></td><td>场景 <code>config.max_rounds</code>，在治疗师的 <code>[Output &amp; ending]</code> 里出现两次</td><td>12（T17）</td></tr>
+  <tr><th colspan="3">第三模块的行</th></tr>
+  <tr><td><code>&lt;age&gt; &lt;sex&gt; &lt;Ethnicity&gt; &lt;education&gt; &lt;language&gt;</code></td><td>第 1 部分的基本情况</td><td>65 · female · Chinese · 10 years · English</td></tr>
+  <tr><td><code>&lt;household&gt;</code></td><td>是否已婚、是否与家人同住、有没有住家帮佣</td><td>Married; lives with family, no live-in domestic helper</td></tr>
+  <tr><td><code>&lt;time_since_stroke&gt;</code> / <code>&lt;months_since_stroke&gt;</code></td><td>患者说得出的时间 / 记录的月数</td><td>2 months ago / 2 months</td></tr>
+  <tr><td><code>&lt;nihss&gt; &lt;admission&gt; &lt;moca&gt;</code></td><td>NIHSS 分数、哪一次入院（多次卒中为最近一次）、MoCA 分数</td><td>2 · the most recent acute stroke admission · 23</td></tr>
+  <tr><td><code>&lt;other_health&gt;</code> / <code>&lt;other_health_short&gt;</code></td><td>高血压、高血脂、糖尿病；患者端 / 治疗师端的写法</td><td>High blood pressure (hypertension) / High blood pressure</td></tr>
 </table>
 
 <h3>谁知道什么</h3>
 <ul>
-  <li>档案第 1–3 部分（基本情况、卒中与病程、认知概况）是项目组掌握的记录，两侧逐字相同；第 4–7 部分属于患者本人，只在 <code>patient.txt</code> 里，治疗师要在对话里问出来。</li>
+  <li><strong>治疗师只有 3.1–3.3，</strong>而且是一份简短的临床记录：姓名、年龄、性别、族裔、教育、语言；卒中类型、次数、时间、部位、发病时的严重度、现在的功能（mRS）、遗留体征、其他疾病；认知的总体程度、五个领域、变化趋势和 MoCA。没有住家情况、照顾者和病前工作，也没有患者 JSON 里的任何一句叙述。</li>
+  <li><strong>患者拿到完整的八部分。</strong>3.4–3.8 和 <code>[Patient Agenda]</code> 只在 <code>patient.txt</code> 里，治疗师要在对话里问出来。</li>
   <li>2.1 Scenario info 两侧逐字相同；2.2 Therapist task 只给治疗师。</li>
-  <li>场景一侧（模块 1、2、4、5）只通过槽位用姓名和代词称呼患者；患者个人的情况只在第三模块。</li>
+  <li>模块 1、4 的规则和 5 的固定文本以及场景文本（模块 2）都不称呼患者，只说 the participant、the person described in Section 3。患者个人的情况只来自患者 JSON。</li>
 </ul>
-<p>脚本在读模板时检查这几条：两份模板的 2.1 槽位必须相同，治疗师模板不能有 <code>profile.own</code>，患者模板不能有 <code>scenario.therapist_task</code>。</p>
+<p>脚本在读模板时检查这几条：两份模板的 2.1 槽位必须相同；患者模板不能有 <code>scenario.therapist_task</code>；治疗师模板不能有任何 <code>{{profile.…}}</code>，<code>{{record.…}}</code> 只能取第 1–3 部分。<code>{{record.…}}</code> 写出来的只可能是措辞表里的话，所以患者 JSON 的文字进不了 <code>therapist.txt</code>。</p>
 
 <h2 id="scenarios">4 scenarios/：场景</h2>
-<p>每个文件是一个场景，文件名为 <code>&lt;config.id&gt;_&lt;config.category&gt;.json</code>。12 个场景的字段完全一致。结构（文本有删节）：</p>
+<p>60 个场景对应话题清单 <code>TYB_data/final_TYB_Dialogue_Topics.xlsx</code> 的 T01–T60（在 Reviewer 2 的 <code>TYB_Dialogue_Topics_20261120_reviewer2.xlsx</code> 上换掉了 T39、T60 两个话题），每个话题一个文件，文件名为 <code>&lt;config.id&gt;_&lt;config.category&gt;.json</code>。结构（文本有删节）：</p>
 <pre><code>{
   "config": {
-    "id": "t17",                       // 场景 ID，写进实例 ID 和 manifest 的 scenario_id
-    "category": "smart_goal",          // 类别，写进实例 ID 和 manifest 的 category
+    "id": "t18",                       // 场景 ID，写进实例 ID 和 manifest 的 scenario_id
+    "category": "daily_routine",       // 类别，写进实例 ID 和 manifest 的 category
     "mode": "new_activity",            // new_activity：没有给定前史；continuation：接着给定的前史
-    "max_rounds": 9,                   // 轮数上限，填进治疗师 [Output &amp; ending] 那句 "cut off after round N"
+    "max_rounds": 12,                  // 轮数上限，填进治疗师 [Output &amp; ending] 那句 "cut off after round N"
     "requires": []                     // 对患者的前提，见下文；T48 为 ["works_now"]
   },
   "scenario": {
     "scenario_info_shared": {          // 2.1，两侧都有；每项一段文字
-      "programme_and_session": "Train Your Brain (TYB) is an eight-session …",
-      "setting_and_format": "A one-to-one video call between the therapist and &lt;Mr&gt; &lt;Name&gt; …",
-      "activity": "SMART goal-setting, led by the therapist. …",
-      "target_skill": "Guiding a participant through setting a SMART goal. TYB Session 5 teaches …"
+      "programme_and_session": "Train Your Brain (TYB) is … Session 5 has just started. …",
+      "setting_and_format": "At the start of the two-hour morning session, the participant is at home …",
+      "earlier_material": "…"          // 课上讲过的内容
     },
-    "therapist_task": {                // 2.2，只给治疗师；每项是条目列表
-      "objectives": ["Find out, in &lt;Mr&gt; &lt;Name&gt;'s own words, …", "…"],
-      "reference_content_and_materials": ["SMART, as taught in the programme. …", "…"],
-      "suggested_progression": ["Start from what &lt;he&gt; wants to work towards …", "…"],
-      "when_to_finish": ["&lt;He&gt; has a goal and first steps …"]
+    "therapist_task": {                // 2.2，只给治疗师
+      "activity": "…",                 // 一两句话：这段对话做什么
+      "target_skill": "…\n\n…",        // 治疗师要练的，遇到不同的回答分别怎么做；只有这一项可以分段
+      "objectives": ["…", "…"],        // 以下各项是条目列表
+      "reference_content_and_materials": ["…", "…"],
+      "suggested_progression": ["…", "…"],
+      "when_to_finish": ["…", "…"]
     },
-    "opening_utterance": "&lt;Mr&gt; &lt;Name&gt;, we've just gone through what makes a goal SMART. …"
+    "opening_utterance": "…"           // 治疗师的第一句话，由程序原样播出
   }
 }</code></pre>
-<p>键名对应文本里的方括号标签：<code>programme_and_session</code> → <code>[Programme &amp; session]</code>，<code>setting_and_format</code> → <code>[Setting &amp; format]</code>，<code>activity</code> → <code>[Activity]</code>，<code>target_skill</code> → <code>[Target skill]</code>，<code>objectives</code> → <code>[Objectives]</code>，<code>reference_content_and_materials</code> → <code>[Reference content &amp; materials]</code>，<code>suggested_progression</code> → <code>[Suggested progression]</code>，<code>when_to_finish</code> → <code>[When to finish]</code>，<code>opening_utterance</code> → <code>[Opening utterance]</code>。标签写在模板里，JSON 只放内容。</p>
+<p>60 个场景的字段完全相同，都是由治疗师带一段活动；<code>config</code> 只有上面五项。</p>
+<p>2.1 和 2.2 按 JSON 里的字段顺序写进文本，每个字段前面是它的方括号标签，例如 <code>programme_and_session</code> 写成 <code>[Programme &amp; session]</code>。标签的对照表是 <code>generate_instances.py</code> 里的 <code>SCENARIO_HEADINGS</code>，不在表里的字段名会报错。</p>
 
-<table>
-  <tr><th>文件</th><th>领域</th><th>场景</th><th>requires</th><th>轮数上限</th></tr>
-  <tr><td><code>t01_name_recall.json</code></td><td>记忆与课程练习</td><td>记人名练习</td><td></td><td>5</td></tr>
-  <tr><td><code>t02_hobby_recall.json</code></td><td>记忆与课程练习</td><td>组员爱好回忆</td><td></td><td>6</td></tr>
-  <tr><td><code>t12_forgetfulness.json</code></td><td>认知困难与计划组织</td><td>日常健忘与回忆变慢</td><td></td><td>6</td></tr>
-  <tr><td><code>t17_smart_goal.json</code></td><td>认知困难与计划组织</td><td>SMART 目标设定</td><td></td><td>9</td></tr>
-  <tr><td><code>t24_mindfulness.json</code></td><td>情绪与心理调适</td><td>正念呼吸的家庭练习回顾</td><td></td><td>4</td></tr>
-  <tr><td><code>t28_pleasant_activities.json</code></td><td>情绪与心理调适</td><td>安排一项愉悦活动</td><td></td><td>9</td></tr>
-  <tr><td><code>t31_sleep.json</code></td><td>健康与体能管理</td><td>睡眠习惯</td><td></td><td>9</td></tr>
-  <tr><td><code>t34_pacing.json</code></td><td>健康与体能管理</td><td>分配体力</td><td></td><td>12</td></tr>
-  <tr><td><code>t42_physical_recovery.json</code></td><td>日常生活与社会参与</td><td>肢体康复与活动调整</td><td></td><td>8</td></tr>
-  <tr><td><code>t48_work_strategies.json</code></td><td>日常生活与社会参与</td><td>工作中的策略</td><td><code>works_now</code></td><td>7</td></tr>
-  <tr><td><code>t56_support_services.json</code></td><td>照护、服务与小组互动</td><td>社区支持与资源</td><td></td><td>10</td></tr>
-  <tr><td><code>t60_course_feedback.json</code></td><td>照护、服务与小组互动</td><td>课程反馈</td><td></td><td>6</td></tr>
-</table>
-<p>全部是 <code>new_activity</code>。内容来源：<code>instance_materials/authoring_v2/scenario_tXX.txt</code>，转成 JSON。其中两项的依据：</p>
+<h3>写场景的规则</h3>
 <ul>
-  <li><code>target_skill</code> 写的是 TYB 课程本身给这段活动定的目标，依据是录制时所用的 <code>TYB_data/TYB_manu/TYB-OSR Manual_30 April 2021.docx</code> 里该活动所在课次的 AIMS 和活动说明；手册没写到的，按真实对话里这段活动的做法概括。不用 <code>05_codebook</code> 里的策略标签：那套 codebook 是给历史对话做标注用的，不是课程的训练目标。</li>
-  <li>轮数按真实录音定，场景里只有 <code>config.max_rounds</code> 一个数：它填进治疗师 <code>[Output &amp; ending]</code> 那句「The conversation is cut off after round N」，程序也按它截断；每次轮到治疗师时，程序在它的输入里加上 <code>current_round</code>，治疗师规则「Know where you are」要求它据此分配各步骤、先做最要紧的，做完就收尾，不必为收尾留轮数，到了上限没收尾也可以。上限的算法见 <code>instance_materials/authoring_v2/round_stats.py</code>：在话题索引的片段里，数每位患者本人和治疗师来回的轮数（治疗师三个词以内、不带问号的附和不单算一轮），取第 90 百分位并向上取整，即这个话题的真实对话十段里有九段在这个轮数以内结束。</li>
+  <li><strong>2.1 患者也看得到，</strong>所以只写课程背景和课上讲过的内容，不写治疗师要做什么、提示或想听到的回答。</li>
+  <li><strong>场景里没有患者的个人情况。</strong>文本一律称 the participant、they，不写姓名，也不用姓名和代词的槽位；患者记住了什么、试过什么、有什么困难，都不在场景里预设。话题对某位患者不适用，或他不想改变时怎么办，写在 2.2。</li>
+  <li><strong>课程内容取自 TYB 手册</strong>（<code>TYB_data/TYB_manu/</code>）。真实对话只用来了解一个话题实际怎样展开，不抄原话和个人信息。<code>05_codebook</code> 的策略标签是标注历史对话用的，不是课程内容，场景里不用。</li>
+  <li><strong>标了「专家定稿」的 7 个场景</strong>的第二模块和开场白由专家写成，其余 53 个按同样的写法写成。</li>
+  <li><strong>2.2 不重复第四模块的通则，</strong>只写这个话题特有的做法。</li>
+  <li><strong>轮数上限</strong>只有 <code>config.max_rounds</code> 一个数：它填进治疗师的 <code>[Output &amp; ending]</code>，程序也按它截断对话。取值一般是 12 轮，T01–T04、T26 这几个短练习 8 轮。每次轮到治疗师时，程序在它的输入里加上 <code>current_round</code>；定稿的治疗师通则要求最迟在最后一轮收尾，没做完的照实说（Close by the final turn even if unfinished）。</li>
 </ul>
 
+<h3>场景一览</h3>
+<table>
+  <tr><th>文件</th><th>话题</th><th>课次</th><th>轮数上限</th></tr>
+  <tr><th colspan="4">记忆与课程练习（11 个）</th></tr>
+  <tr><td><code>t01_name_recall.json</code></td><td>Tan Mei Li 姓名与面孔练习</td><td>2</td><td>8</td></tr>
+  <tr><td><code>t02_hobby_recall.json</code></td><td>自我介绍与组员爱好回忆 <span class="tag shared">专家定稿</span></td><td>1</td><td>8</td></tr>
+  <tr><td><code>t03_favourite_foods.json</code></td><td>最爱食物分享与回忆练习</td><td>4</td><td>8</td></tr>
+  <tr><td><code>t04_memory_strategies.json</code></td><td>AS GOOD AS 与 RRR 记忆策略</td><td>7</td><td>8</td></tr>
+  <tr><td><code>t05_daily_memory_task.json</code></td><td>每日记忆任务与结伴练习</td><td>3</td><td>12</td></tr>
+  <tr><td><code>t06_memory_steps.json</code></td><td>记忆阶段与长期记忆</td><td>4</td><td>12</td></tr>
+  <tr><td><code>t07_real_life_names.json</code></td><td>现实生活中的姓名与面孔记忆</td><td>6</td><td>12</td></tr>
+  <tr><td><code>t08_learning_something_new.json</code></td><td>学习新技能或培养新爱好</td><td>2</td><td>12</td></tr>
+  <tr><td><code>t09_brain_games.json</code></td><td>认知游戏与日常脑力活动</td><td>6</td><td>12</td></tr>
+  <tr><td><code>t10_memory_for_actions.json</code></td><td>程序性记忆与动作想象</td><td>7</td><td>12</td></tr>
+  <tr><td><code>t11_neuroplasticity.json</code></td><td>神经可塑性与再学习</td><td>1</td><td>12</td></tr>
+  <tr><th colspan="4">认知困难与计划组织（10 个）</th></tr>
+  <tr><td><code>t12_forgetfulness.json</code></td><td>日常健忘与回忆变慢 <span class="tag shared">专家定稿</span></td><td>1</td><td>12</td></tr>
+  <tr><td><code>t13_attention_changes.json</code></td><td>卒中后注意与处理速度的变化</td><td>4</td><td>12</td></tr>
+  <tr><td><code>t14_focus_tips.json</code></td><td>注意类型与专注技巧</td><td>4</td><td>12</td></tr>
+  <tr><td><code>t15_speech_difficulty.json</code></td><td>卒中后语言困难与交流练习</td><td>1</td><td>12</td></tr>
+  <tr><td><code>t16_one_sided_neglect.json</code></td><td>单侧忽略与患侧觉察</td><td>7</td><td>12</td></tr>
+  <tr><td><code>t17_smart_goal.json</code></td><td>SMART 目标与分步计划 <span class="tag shared">专家定稿</span></td><td>5</td><td>12</td></tr>
+  <tr><td><code>t18_daily_routine.json</code></td><td>建立和调整日常规律</td><td>5</td><td>12</td></tr>
+  <tr><td><code>t19_notes_and_reminders.json</code></td><td>笔记、清单、日历与提醒</td><td>5</td><td>12</td></tr>
+  <tr><td><code>t20_things_in_place.json</code></td><td>物品归位与分类标记</td><td>5</td><td>12</td></tr>
+  <tr><td><code>t21_phone_and_diary_backup.json</code></td><td>手机资料与日程备份</td><td>7</td><td>12</td></tr>
+  <tr><th colspan="4">情绪与心理调适（8 个）</th></tr>
+  <tr><td><code>t22_stress_and_worry.json</code></td><td>压力、焦虑及认知影响</td><td>3</td><td>12</td></tr>
+  <tr><td><code>t23_low_mood_and_irritability.json</code></td><td>低落、易怒与淡漠</td><td>3</td><td>12</td></tr>
+  <tr><td><code>t24_mindfulness.json</code></td><td>正念呼吸与冥想</td><td>4</td><td>12</td></tr>
+  <tr><td><code>t25_body_scan.json</code></td><td>身体扫描练习</td><td>7</td><td>12</td></tr>
+  <tr><td><code>t26_listening_to_sounds.json</code></td><td>感官觉察与落地练习</td><td>3</td><td>8</td></tr>
+  <tr><td><code>t27_three_cs.json</code></td><td>想法、情绪与行为的关系 <span class="tag shared">专家定稿</span></td><td>3</td><td>12</td></tr>
+  <tr><td><code>t28_pleasant_activities.json</code></td><td>用愉悦活动调节情绪 <span class="tag shared">专家定稿</span></td><td>3</td><td>12</td></tr>
+  <tr><td><code>t29_acceptance_and_confidence.json</code></td><td>接受卒中后的变化与重建信心</td><td>3</td><td>12</td></tr>
+  <tr><th colspan="4">健康与体能管理（12 个）</th></tr>
+  <tr><td><code>t30_daily_exercise.json</code></td><td>户外运动与日常锻炼（Outside exercise）</td><td>2</td><td>12</td></tr>
+  <tr><td><code>t31_sleep.json</code></td><td>睡眠作息、午睡与 SLEEPS <span class="tag shared">专家定稿</span></td><td>3</td><td>12</td></tr>
+  <tr><td><code>t32_sleep_and_memory.json</code></td><td>睡前复习与记忆巩固</td><td>2</td><td>12</td></tr>
+  <tr><td><code>t33_fatigue_signs.json</code></td><td>卒中后疲劳与识别信号</td><td>3</td><td>12</td></tr>
+  <tr><td><code>t34_pacing.json</code></td><td>分配体力、休息与逐步加量 <span class="tag shared">专家定稿</span></td><td>4</td><td>12</td></tr>
+  <tr><td><code>t35_healthy_eating.json</code></td><td>饮食、营养与补充品</td><td>2</td><td>12</td></tr>
+  <tr><td><code>t36_medicines_at_home.json</code></td><td>用药管理与副作用疑问</td><td>2</td><td>12</td></tr>
+  <tr><td><code>t37_risk_factors.json</code></td><td>卒中与脑健康风险管理</td><td>2</td><td>12</td></tr>
+  <tr><td><code>t38_stroke_warning_signs.json</code></td><td>卒中发作、复发与识别（FAST）</td><td>2</td><td>12</td></tr>
+  <tr><td><code>t39_bodily_discomfort.json</code></td><td>身体不适的应对与向医生说明</td><td>6</td><td>12</td></tr>
+  <tr><td><code>t40_eating_difficulties.json</code></td><td>食欲、吞咽及自主进食</td><td>3</td><td>12</td></tr>
+  <tr><td><code>t41_dementia_questions.json</code></td><td>失智与卒中后认知的区别及共存</td><td>1</td><td>12</td></tr>
+  <tr><th colspan="4">日常生活与社会参与（10 个）</th></tr>
+  <tr><td><code>t42_physical_recovery.json</code></td><td>肢体康复与活动适应</td><td>2</td><td>12</td></tr>
+  <tr><td><code>t43_falls_and_going_out.json</code></td><td>跌倒与外出行动安全</td><td>2</td><td>12</td></tr>
+  <tr><td><code>t44_finding_the_way.json</code></td><td>外出走失与陪同</td><td>1</td><td>12</td></tr>
+  <tr><td><code>t45_driving_and_travel.json</code></td><td>卒中后驾驶与旅行</td><td>6</td><td>12</td></tr>
+  <tr><td><code>t46_housework_and_cooking.json</code></td><td>恢复做家务与备餐</td><td>5</td><td>12</td></tr>
+  <tr><td><code>t47_return_to_work.json</code></td><td>复工、兼职与找工作</td><td>6</td><td>12</td></tr>
+  <tr><td><code>t48_work_strategies.json</code></td><td>工作中的任务调整与支持</td><td>7</td><td>12</td></tr>
+  <tr><td><code>t49_volunteering.json</code></td><td>志愿服务与社区参与</td><td>2</td><td>12</td></tr>
+  <tr><td><code>t50_friends_and_company.json</code></td><td>社交参与与维持联系</td><td>7</td><td>12</td></tr>
+  <tr><td><code>t51_telling_others.json</code></td><td>向他人说明卒中经历或支持需求</td><td>5</td><td>12</td></tr>
+  <tr><th colspan="4">照护、服务与小组互动（9 个）</th></tr>
+  <tr><td><code>t52_help_at_home.json</code></td><td>家庭照护分工与患者自主性</td><td>1</td><td>12</td></tr>
+  <tr><td><code>t53_talking_with_family.json</code></td><td>家庭沟通、语言与提示时机</td><td>5</td><td>12</td></tr>
+  <tr><td><code>t54_taking_part.json</code></td><td>鼓励参与及处理抗拒</td><td>4</td><td>12</td></tr>
+  <tr><td><code>t55_family_under_strain.json</code></td><td>照护负担与照护者自我照顾</td><td>3</td><td>12</td></tr>
+  <tr><td><code>t56_support_services.json</code></td><td>社区康复、日间中心与支持资源</td><td>7</td><td>12</td></tr>
+  <tr><td><code>t57_several_clinics.json</code></td><td>跨机构就医与照护协调</td><td>7</td><td>12</td></tr>
+  <tr><td><code>t58_planning_ahead.json</code></td><td>预立照护计划与家庭未来安排</td><td>8</td><td>12</td></tr>
+  <tr><td><code>t59_learning_from_others.json</code></td><td>同伴经验交流与相互鼓励</td><td>8</td><td>12</td></tr>
+  <tr><td><code>t60_programme_review.json</code></td><td>课程收获回顾与课后坚持</td><td>8</td><td>12</td></tr>
+</table>
+<p>全部是 <code>new_activity</code>。</p>
+
 <h3>requires：场景对患者的前提</h3>
-<p>T48 的开场白说患者目前在工作，所以只能配在工作的患者。<code>works_now</code> 的判断写在 <code>generate_instances.py</code> 的 <code>REQUIREMENTS</code> 里：<code>4_daily_life_func.rtw_readiness</code> 以 "Back at work" 开头。目前 120 人中有 3 人满足（SYN-0002、SYN-0015、SYN-0019）。不满足前提的组合会被跳过，脚本打印跳过了多少对。</p>
+<p>T48 谈的是工作中的困难和做法，所以只能配已经回到工作或可以回去工作的患者。<code>works_now</code> 的判断写在 <code>generate_instances.py</code> 的 <code>REQUIREMENTS</code> 里：<code>4_daily_life_func.rtw_readiness</code> 以 "Back at work" 开头。目前 120 人中有 3 人满足（SYN-0002、SYN-0015、SYN-0019）。不满足前提的组合会被跳过，脚本打印跳过了多少对。</p>
 
 <h2 id="patients">5 patients/：患者档案</h2>
-<p>120 份合成档案，复制自 <code>patient_synthetic/translated_profiles/syn_XXXX.translated.json</code>，文件改名为 <code>syn_XXXX.json</code>，内容只多了一个 <code>name</code> 块，其余逐字不变。档案按 12 个分层（<code>stratum.cell</code>，卒中严重度 × 认知障碍程度 × 病程阶段）各 10 份。</p>
+<p>120 份合成档案，取自 <code>patient_synthetic/outputs/full120_seed20261209/translated/syn_XXXX.translated.json</code>，文件改名为 <code>syn_XXXX.json</code>，内容只多了一个 <code>name</code> 块，其余逐字不变。档案按 12 个分层（<code>stratum.cell</code>，卒中严重度 × 认知障碍程度 × 病程阶段）各 10 份。</p>
 
 <h3>顶层字段</h3>
 <table>
   <tr><th>键</th><th>进入文本？</th><th>说明</th></tr>
   <tr><td><code>id</code></td><td>否</td><td>如 <code>SYN-0007</code>；写进 manifest 的 <code>patient_id</code>，小写并把 <code>-</code> 换成 <code>_</code> 后用于实例 ID（<code>syn_0007</code>）</td></tr>
-  <tr><td><code>name</code></td><td>只填槽位</td><td><code>title</code>（Mr / Mrs / Ms）、<code>short</code>（称谓后面的名字）、<code>full</code>（全名）；不作为档案字段出现</td></tr>
-  <tr><td><code>1_basic_info</code> … <code>7_self_perception</code></td><td>是</td><td>七部分档案，见下表</td></tr>
-  <tr><td><code>stratum</code>、<code>provenance</code>、<code>validation</code>、<code>generation</code></td><td>否</td><td>合成时的分层、每个字段的依据、校验和生成信息</td></tr>
+  <tr><td><code>name</code></td><td>只填槽位</td><td><code>title</code>（Mr / Mrs / Ms）、<code>short</code>（称谓后面的名字）、<code>full</code>（全名）</td></tr>
+  <tr><td><code>stratum</code></td><td>否</td><td>合成时的分层</td></tr>
+  <tr><td><code>1_basic_info</code> … <code>8_personal_routines_and_style</code></td><td>是</td><td>八部分档案，见下表</td></tr>
+  <tr><td><code>patient_agenda</code></td><td>只给患者</td><td><code>guidance</code>（一段固定说明）和 <code>items</code>（2–5 条这位患者关心的事），写在第四模块末尾的 <code>[Patient Agenda]</code></td></tr>
 </table>
 
 <h3>name 块</h3>
-<p>合成档案本身没有姓名，而场景要用称呼和姓名（如开场白 "Mrs Yeo, we've just gone through…"）。姓名按 <code>1_basic_info.ethnicity</code> 和 <code>sex</code> 从新加坡常见姓名中挑选，每个 ID 固定对应一个名字，120 个全名互不相同：华人「姓 + 名」、称姓（Yeo Siew Kim → Mrs Yeo）；马来人「名 bin/binte 父名」、称名（Rohani binte Karim → Mrs Rohani）；印度人和其他「名 + 姓」、称姓。男性 Mr，已婚女性（<code>married</code> 为 true）Mrs，其余女性 Ms。场景里出现的名字（Tan、Lim、Lee、Lau、Yusof、Gopal、Fernandez、Chong）和 <code>old_v2</code> 那 24 位患者的姓名没有使用。名字可以直接在文件里改。</p>
+<p>合成档案本身没有姓名，而两侧的第三模块要写患者的称呼和姓名（3.1 的第一行）。姓名按 <code>1_basic_info.ethnicity</code> 和 <code>sex</code> 从新加坡常见姓名中挑选，每个 ID 固定对应一个名字，120 个全名互不相同：华人「姓 + 名」、称姓（Yeo Siew Kim → Mrs Yeo）；马来人「名 bin/binte 父名」、称名（Rohani binte Karim → Mrs Rohani）；印度人和其他「名 + 姓」、称姓。男性 Mr，已婚女性（<code>married</code> 为 true）Mrs，其余女性 Ms。场景里虚构人物的名字（T01 的 Tan Mei Li、Lim Chong Wee，T02 的 Lau、Yusof、Gopal、Fernandez，T03 的 Salmah、Pillai、Chia）没有使用，场景文本里也不出现任何一位患者的称呼和全名。名字可以直接在文件里改。</p>
 
-<h3>七部分 → 第三模块的 3.1–3.7</h3>
+<h3>八部分 → 第三模块的 3.1–3.8</h3>
 <table>
-  <tr><th>数据中的键</th><th>文本中的小节</th><th>给谁</th></tr>
-  <tr><td><code>1_basic_info</code></td><td>## 3.1 Basic information</td><td><span class="tag shared">两侧</span></td></tr>
-  <tr><td><code>2_stroke_severity_course</code></td><td>## 3.2 Stroke and course</td><td><span class="tag shared">两侧</span></td></tr>
-  <tr><td><code>3_cognition</code></td><td>## 3.3 Cognitive profile</td><td><span class="tag shared">两侧</span></td></tr>
-  <tr><td><code>4_daily_life_func</code></td><td>## 3.4 Impact on daily life</td><td><span class="tag own">只给患者</span></td></tr>
-  <tr><td><code>5_emotion_associated</code></td><td>## 3.5 Associated problems</td><td><span class="tag own">只给患者</span></td></tr>
-  <tr><td><code>6_communication</code></td><td>## 3.6 Communication</td><td><span class="tag own">只给患者</span></td></tr>
-  <tr><td><code>7_self_perception</code></td><td>## 3.7 The patient's own view</td><td><span class="tag own">只给患者</span></td></tr>
+  <tr><th>数据中的键</th><th>patient.txt</th><th>therapist.txt</th></tr>
+  <tr><td><code>1_basic_info</code></td><td>## 3.1 Basic information</td><td>## 3.1 Basic information（4 行）</td></tr>
+  <tr><td><code>2_stroke_severity_course</code></td><td>## 3.2 Stroke and course</td><td>## 3.2 Stroke and clinical information（9 行）</td></tr>
+  <tr><td><code>3_cognition</code></td><td>## 3.3 Cognitive profile</td><td>## 3.3 Cognitive profile（8 行）</td></tr>
+  <tr><td><code>4_daily_life_func</code></td><td>## 3.4 Impact on daily life</td><td>—</td></tr>
+  <tr><td><code>5_emotion_associated</code></td><td>## 3.5 Associated problems</td><td>—</td></tr>
+  <tr><td><code>7_self_perception</code></td><td>## 3.6 The patient's own view</td><td>—</td></tr>
+  <tr><td><code>6_communication</code></td><td>## 3.7 Communication</td><td>—</td></tr>
+  <tr><td><code>8_personal_routines_and_style</code></td><td>## 3.8 Personal routines, experiences and interaction style</td><td>—</td></tr>
 </table>
-<p class="note">顺序跟随数据：交流表现是第 6 部分。<code>old_v2</code> 的实例是 3.6 The patient's own view、3.7 Communication。小节的标题和顺序由 <code>generate_instances.py</code> 的 <code>PROFILE_PARTS</code> 决定，编号按它的顺序排；前三项必须是共享的三部分。</p>
+<p class="note">数据的第 7 部分写在第 6 部分前面（3.6、3.7）。标题、顺序和每一行的标签都写在两份模板的第三模块里，一行对应一个字段。</p>
 
 <h3>字段怎样写成文本</h3>
 <ul>
-  <li>每个字段一行 <code>- 标签: 值</code>。标签是键名：下划线换成空格、首字母大写，缩写写成 NIHSS、mRS、VCI、MoCA、IADLs、RTW（如 <code>time_since_stroke_months</code> → <code>Time since stroke months</code>，<code>mrs_current</code> → <code>mRS current</code>）。</li>
-  <li>布尔值写成 <code>yes</code> / <code>no</code>，数字照写，文字原样照写（包括 <code>not_applicable</code>、<code>none</code> 这类代码值）。</li>
-  <li>嵌套的对象（如 <code>domains</code>、<code>cognitive_iadls</code>）和列表（如 <code>residual_physical_signs</code>、<code>salient_bottleneck_hints</code>）写成缩进两格的下一级条目。</li>
-  <li>空字符串、空列表不写。目前 120 份档案的九个自由文本字段都是空的（<code>pre_stroke_work_and_roles</code>、<code>residual_physical_problems</code>、<code>mobility_and_social_change</code>、<code>who_helps_and_how</code>、<code>personality_or_behaviour_change</code>、<code>own_words_main_complaint</code>、<code>biggest_worry</code>、<code>rehab_goal</code>、<code>strategies_in_use</code>），所以文本里没有它们；填上内容后重新生成即会出现。</li>
+  <li><strong>患者端</strong>：每个字段一行 <code>- 标签: 文字</code>，文字照 JSON 原样写。数字和是非值由上面的值槽位写成话。</li>
+  <li><strong>治疗师端</strong>：同样的记录，用措辞表里较短的说法。</li>
+  <li>两个字段只在抽样时有用，不进任何一侧的文本：<code>2_stroke_severity_course.chronic_subphase</code>、<code>3_cognition.major_vci_pathway</code>。</li>
+  <li>不会漏字段：患者 JSON 里多出一个模板没用到的字段、少一个字段或有空值，脚本都会报错。</li>
 </ul>
-<p>例（SYN-0007 的 3.3，有删节）：</p>
-<pre><code>## 3.3 Cognitive profile
-- Overall VCI: Mild vascular cognitive impairment (mild post-stroke thinking difficulties): …
-- Major VCI pathway:
-  - not_applicable
-- Domains:
-  - Executive: Executive function intact: planning, organising and switching between tasks are not recorded as impaired.
-  - Attention: Moderately reduced attention and processing speed: …
-  …
-- MoCA total: MoCA 23/30 (Montreal Cognitive Assessment) from the clinical screening before the programme. …
-- Trajectory: Cognition declining: thinking skills have been getting gradually worse in recent months.</code></pre>
+<p>例：SYN-0007 的同一项记录在两侧的写法。</p>
+<pre><code># patient.txt
+- Attention and processing speed: Moderately reduced attention and processing speed: clearly slower to take in and respond to information, easily distracted, and often misses part of longer or faster explanations.
+- Cognitive screening test: MoCA 23/30 (Montreal Cognitive Assessment) from the clinical screening before the programme. …
+
+# therapist.txt
+- Attention and processing speed: Moderately reduced. She is clearly slower to take in and respond to information, easily distracted, and often misses part of longer or faster explanations.
+- Cognitive screening test: MoCA 23/30 at the pre-programme home visit.</code></pre>
 
 <h2 id="prompts">6 prompts/：固定文本与模板</h2>
-<p>每段固定文本一个 txt，所有实例共用。文件首尾的空行不影响结果。</p>
+<p>每段固定文本一个 txt，所有实例共用，另有一份治疗师端档案的措辞表。文件首尾的空行不影响结果。</p>
 <table>
   <tr><th>文件</th><th>放在</th><th>用到的值槽位</th></tr>
-  <tr><td><code>therapist_spec_template.txt</code></td><td>therapist.txt 的骨架：模块标题、小节标题、方括号标签和模板槽位</td><td>—</td></tr>
-  <tr><td><code>therapist_system_prompt.txt</code></td><td># 1 System prompt</td><td><code>&lt;Mr&gt; &lt;Name&gt; &lt;him&gt;</code></td></tr>
-  <tr><td><code>therapist_profile_intro.txt</code></td><td># 3 Patient profile 开头的说明</td><td><code>&lt;Mr&gt; &lt;Name&gt; &lt;him&gt; &lt;He&gt;</code></td></tr>
-  <tr><td><code>therapist_rules.txt</code></td><td># 4 Therapist rules 的 [General rules]（版本 3.3）</td><td>—</td></tr>
+  <tr><td><code>therapist_spec_template.txt</code></td><td>therapist.txt 的骨架：模块标题、小节标题、方括号标签和模板槽位，以及 3.1–3.3 的每一行</td><td>第三模块的那一组</td></tr>
+  <tr><td><code>therapist_system_prompt.txt</code></td><td># 1 System prompt，四行</td><td>—</td></tr>
+  <tr><td><code>therapist_profile_intro.txt</code></td><td># 3 Patient profile 开头的说明</td><td>—</td></tr>
+  <tr><td><code>therapist_profile_wording.json</code></td><td>3.1–3.3 里 <code>{{record.…}}</code> 的文字</td><td><code>&lt;He&gt; &lt;he&gt; &lt;his&gt;</code></td></tr>
+  <tr><td><code>therapist_rules.txt</code></td><td># 4 Therapist rules 的 [General rules]（定稿通则 v005）</td><td>—</td></tr>
   <tr><td><code>therapist_output_and_ending.txt</code></td><td># 5 Session 的 [Output &amp; ending]</td><td><code>&lt;max_rounds&gt;</code></td></tr>
-  <tr><td><code>patient_spec_template.txt</code></td><td>patient.txt 的骨架</td><td>—</td></tr>
-  <tr><td><code>patient_system_prompt.txt</code></td><td># 1 System prompt</td><td><code>&lt;Mr&gt; &lt;Full&gt;</code></td></tr>
-  <tr><td><code>patient_profile_intro.txt</code></td><td># 3 Patient profile 开头的说明</td><td><code>&lt;Mr&gt; &lt;Name&gt; &lt;him&gt; &lt;He&gt;</code></td></tr>
-  <tr><td><code>patient_rules.txt</code></td><td># 4 Patient rules 的 [General rules]（版本 1.0）</td><td>—</td></tr>
-  <tr><td><code>patient_output.txt</code></td><td># 5 Session 的 [Output]</td><td><code>&lt;Mr&gt; &lt;Name&gt;</code></td></tr>
+  <tr><td><code>patient_spec_template.txt</code></td><td>patient.txt 的骨架，以及 3.1–3.8 的每一行和 <code>[Patient Agenda]</code></td><td>第三模块的那一组</td></tr>
+  <tr><td><code>patient_system_prompt.txt</code></td><td># 1 System prompt，五行</td><td>—</td></tr>
+  <tr><td><code>patient_profile_intro.txt</code></td><td># 3 Patient profile 开头的说明</td><td>—</td></tr>
+  <tr><td><code>patient_rules.txt</code></td><td># 4 Patient rules 的 [General rules]（版本 1.0，direct prompt 的一句）</td><td>—</td></tr>
+  <tr><td><code>patient_output.txt</code></td><td># 5 Session 的 [Output]</td><td>—</td></tr>
 </table>
-<p>来源：系统提示、档案引言和两段输出要求取自 <code>instance_materials/authoring_v2/compose.py</code>，两段规则取自同目录的 <code>general_rules_tyb.txt</code> 和 <code>patient_general_rules_tyb.txt</code>，都是原文。规则的版本号写在 <code>generate_instances.py</code> 的 <code>THERAPIST_RULES_VERSION</code>、<code>PATIENT_RULES_VERSION</code>，改了规则文本就要升版本。</p>
-<p>therapist 模板的样子（patient 模板相同写法，没有 2.2，档案槽位带括注）：</p>
+<p><code>therapist_rules.txt</code> 是合作者交付的定稿通则 <code>materials/from_Pengxiang/Finalized spec/General Rules for Therapist.txt</code> 的逐字节副本（v005）。患者规则是 direct prompt 的一句；定稿的患者通则在 <code>methods/sp_guidance/</code>，用 <code>run_dialogue.py --method sp_guidance</code> 套用。规则的版本号写在 <code>generate_instances.py</code> 的 <code>THERAPIST_RULES_VERSION</code>、<code>PATIENT_RULES_VERSION</code>，改了规则文本就要升版本。</p>
+<h3>therapist_profile_wording.json：治疗师端档案的措辞</h3>
+<p>格式是 <code>{字段: {记录的内容: 给治疗师的文字}}</code>。「记录的内容」是 JSON 里那段文字冒号或括号之前的几个词（mRS 取 <code>mRS 2</code> 这样的等级）。要改治疗师看到的说法，直接改右边的文字再重新生成；遇到表里没有的记录，脚本会报错。</p>
+<pre><code>"3_cognition.domains.memory": {
+  "Memory intact": "Intact. No problem remembering recent events, conversations or plans is recorded.",
+  "Mildly reduced memory": "Mildly reduced. &lt;He&gt; sometimes forgets recent details, such as what was said earlier or an upcoming appointment, and a brief reminder or cue usually brings it back.",
+  …
+}</code></pre>
+
+<h3>模板的样子</h3>
+<p>therapist 模板（patient 模板写法相同，没有 2.2，第三模块用 <code>{{profile.…}}</code>，第四模块末尾多 <code>[Patient Agenda]</code>）：</p>
 <pre><code># 1 System prompt
 
 {{therapist_system_prompt}}
@@ -265,28 +348,35 @@ python run_dialogue.py --instance t17_smart_goal_syn_0007 --dry-run</code></pre>
 
 ## 2.1 Scenario info (also given to the patient)
 
-[Programme &amp; session]
-{{scenario.scenario_info_shared.programme_and_session}}
-…
+{{scenario.scenario_info_shared}}
+
 ## 2.2 Therapist task (given only to you)
 
-[Objectives]
-{{scenario.therapist_task.objectives}}
-…
+{{scenario.therapist_task}}
+
 # 3 Patient profile
 
 {{therapist_profile_intro}}
 
-{{profile.shared}}
+## 3.1 Basic information
 
+- Name, age and sex: &lt;Mr&gt; &lt;Full&gt;, &lt;age&gt;, &lt;sex&gt;.
+…
+## 3.3 Cognitive profile
+
+- Overall level: {{record.3_cognition.overall_vci}}
+- Memory: {{record.3_cognition.domains.memory}}
+…
 # 4 Therapist rules
 
 [General rules]
+
 {{therapist_rules}}
 
 # 5 Session
 
 [Output &amp; ending]
+
 {{therapist_output_and_ending}}
 
 [Opening utterance]
@@ -299,57 +389,72 @@ python run_dialogue.py --instance t17_smart_goal_syn_0007 --dry-run</code></pre>
   <tr><td><code>--n-patients M</code></td><td>用 M 位患者：按 ID 排序取前 M 位；加 <code>--seed</code> 时随机抽 M 位</td></tr>
   <tr><td><code>--scenarios ID …</code></td><td>指定场景，写 <code>t01</code> 或 <code>t01_name_recall</code> 均可；可与 <code>--n-scenarios</code> 同用（先指定，再取 N 个）</td></tr>
   <tr><td><code>--patients ID …</code></td><td>指定患者，写 <code>SYN-0007</code> 或 <code>syn_0007</code> 均可</td></tr>
+  <tr><td><code>--pairs 场景=患者 …</code></td><td>只生成写明的这几对，如 <code>t28=SYN-0009</code>；与 <code>--from-instances</code> 同用时，给写明的实例换患者，其余实例沿用自己原来的患者。不能与 <code>--patients</code>、<code>--n-patients</code> 同用</td></tr>
+  <tr><td><code>--from-instances DIR</code></td><td>用这个文件夹里的成品实例代替场景，只重写患者档案，见下</td></tr>
   <tr><td><code>--seed S</code></td><td>随机抽取的种子；同一个种子总是抽到同样的场景和患者</td></tr>
-  <tr><td><code>--out DIR</code></td><td>输出目录，默认 <code>code/instances</code></td></tr>
+  <tr><td><code>--out DIR</code></td><td>输出目录，默认 <code>code/instances</code>，即 <code>run_dialogue.py</code> 默认读的文件夹</td></tr>
   <tr><td><code>--dataset DIR</code></td><td>数据集目录，默认脚本所在的 <code>datasets/</code></td></tr>
   <tr><td><code>--dry-run</code></td><td>只列出将生成的实例，不写文件</td></tr>
   <tr><td><code>--prune</code></td><td>删除上一次清单里有、这一次没有的实例文件夹（只删本脚本生成、只含两份 txt 的文件夹）；不加时只提示</td></tr>
-  <tr><td><code>--force</code></td><td>输出目录里的 manifest.json 不是本脚本写的（如 <code>old_v2/</code> 的）时，默认拒绝覆盖；加上才覆盖</td></tr>
+  <tr><td><code>--force</code></td><td>输出目录里已有的 manifest.json 不是本脚本写的时，默认拒绝覆盖；加上才覆盖</td></tr>
 </table>
 <ul>
   <li><strong>组合</strong>：选中的场景 × 选中的患者，逐对生成；不满足场景 <code>requires</code> 的对跳过。</li>
   <li><strong>实例 ID</strong>：<code>&lt;场景 ID&gt;_&lt;类别&gt;_&lt;患者键&gt;</code>，如 <code>t17_smart_goal_syn_0007</code>。</li>
-  <li><strong>检查</strong>：读入时校验每个场景和档案的字段、类型和文件名，以及两份模板的设计（见第 3 节）；场景里有字段没被模板用到、或文本里留有未知槽位时报错，不会静默丢内容。写完后用 <code>run_dialogue.py</code> 同一个加载器把结果读回一遍（哈希、开场白、轮数上限）。</li>
+  <li><strong>检查</strong>：读入时校验每个场景和档案的字段、类型和文件名，以及两份模板的设计（见第 3 节）；场景或档案里有字段没被模板用到、措辞表里没有某项记录、或文本里留有未知槽位时报错，不会静默丢内容。写完后用 <code>run_dialogue.py</code> 同一个加载器把结果读回一遍（哈希、开场白、轮数上限）。</li>
   <li>同样的数据集和参数，生成的文本逐字节相同。</li>
 </ul>
 
+<h3>--from-instances：沿用成品实例的文本，只换患者</h3>
+<p>用一个文件夹里的成品实例代替场景：两侧的第三模块和患者的 <code>[Patient Agenda]</code> 按 <code>patients/</code> 重写，其余文本逐字节沿用。这个文件夹要有 <code>manifest.json</code>，每项写明 <code>scenario_id</code> 和 <code>patient_id</code>，文本与其中的哈希一致。源文件夹不会被改动，<code>--out</code> 必须是另一个文件夹。</p>
+<ul>
+  <li>不指定患者时，每个实例用自己原来的患者（清单里的 <code>patient_id</code>）。这位患者不在 <code>patients/</code> 里的，跳过并说明；<code>--pairs</code> 可以给它换一位。</li>
+  <li>加 <code>--patients</code> 或 <code>--n-patients</code> 时，每份成品文本与选中的患者两两组合。</li>
+  <li>成品文本在档案以外的地方提到了原患者的名字时，不能换给别人，脚本会报错。</li>
+</ul>
+
 <h2 id="output">8 输出：instances/ 与 manifest.json</h2>
-<p><code>instances/&lt;实例 ID&gt;/</code> 下是 <code>therapist.txt</code> 和 <code>patient.txt</code>，即发给两个模型的完整文本。<code>manifest.json</code> 仍然需要：<code>run_dialogue.py</code> 靠它列出实例、读每个实例的类别、起点模式和轮数上限，并用其中的哈希确认文本没有被改过（改过的文本要加 <code>--allow-edited-prompts</code> 才能运行，结果会标明）。它由脚本生成，不要手改。</p>
+<p><code>&lt;输出文件夹&gt;/&lt;实例 ID&gt;/</code> 下是 <code>therapist.txt</code> 和 <code>patient.txt</code>，即发给两个模型的完整文本。<code>manifest.json</code> 仍然需要：<code>run_dialogue.py</code> 靠它列出实例、读每个实例的类别、起点模式和轮数上限，并用其中的哈希确认文本没有被改过（改过的文本要加 <code>--allow-edited-prompts</code> 才能运行，结果会标明）。它由脚本生成，不要手改。</p>
 <pre><code>{
-  "version": "3.0",                                  // 数据集版本，随每次运行记录
+  "version": "6.0",                                  // 数据集版本，随每次运行记录
   "generated_by": "datasets/generate_instances.py",
   "instances": [
     {
       "id": "t17_smart_goal_syn_0007",
       "category": "smart_goal",
       "mode": "new_activity",
-      "max_rounds": 9,
+      "max_rounds": 12,
       "scenario_id": "t17",                          // 按场景汇总结果时用
       "patient_id": "SYN-0007",                      // 按患者汇总结果时用
       "therapist_sha256": "…",
       "patient_sha256": "…"
     }
   ],
-  "therapist_rules": {"version": "3.3", "sha256": "…"},
+  "therapist_rules": {"version": "v005", "sha256": "…"},
   "patient_rules": {"version": "1.0", "sha256": "…"},
   "prompts": {"patient_output.txt": "…", …}          // 本次所用每个 prompts 文件的哈希
 }</code></pre>
-<p>规则的哈希按去掉首尾换行的文本计算，与 <code>old_v2/manifest.json</code> 的算法相同，所以同一份规则两边的哈希一致。</p>
+<p>规则的哈希按去掉首尾换行的文本计算。用 <code>--from-instances</code> 生成时有三处不同：版本写成 <code>6.0+&lt;源清单的版本&gt;</code>；每个实例多一项 <code>from_instance</code>，记录沿用了哪个成品实例；没有 <code>therapist_rules</code> 和 <code>patient_rules</code>，因为规则来自成品实例。</p>
 
 <h2 id="run">9 运行对话与评价</h2>
-<pre><code>python run_dialogue.py --list-instances
+<pre><code># 生成的实例是 direct prompt；加 --method sp_guidance 换上定稿的患者通则
 python run_dialogue.py --instance t17_smart_goal_syn_0007
-python run_dialogue.py --instance t17_smart_goal_syn_0007 --method sp_guidance   # 提示方法照常可用
-python run_dialogue.py --instances-dir instances/old_v2 --instance t17_smart_goal_s01   # 数据集之前的 24 个实例</code></pre>
-<p>评价（<code>evaluation/evaluate.py</code>）不读数据集：它从每次运行保存的文本里取治疗师文本的第二模块和患者文本的第三模块，生成的实例格式与之前相同。模型选择、重复次数和评价方法见 <code>code/README.md</code>。</p>
+python run_dialogue.py --instance t17_smart_goal_syn_0007 --method sp_guidance
+
+# 实例不在 instances/ 时用 --instances-dir 指定文件夹
+python datasets/generate_instances.py --out instances/t17 --scenarios t17 --patients SYN-0007
+python run_dialogue.py --instances-dir instances/t17 --instance t17_smart_goal_syn_0007</code></pre>
+<p>评价（<code>evaluation/evaluate.py</code>）不读数据集：它从每次运行保存的文本里取治疗师文本的第二模块和患者文本的第三模块。模型选择、重复次数和评价方法见 <code>code/README.md</code>。</p>
 
 <h2 id="extend">10 修改与扩展</h2>
 <ul>
   <li><strong>改固定文本</strong>：编辑 <code>prompts/</code> 下的 txt，重新生成。改了规则就升 <code>generate_instances.py</code> 里对应的版本号。</li>
-  <li><strong>加场景</strong>：在 <code>scenarios/</code> 加一个 JSON，字段与现有场景相同，文件名为 <code>&lt;id&gt;_&lt;category&gt;.json</code>。称呼患者只用值槽位；患者的个人情况不写进场景。场景要加新的标签时，在两份模板里加对应的槽位（2.1 的槽位两份都要加）。</li>
-  <li><strong>加患者</strong>：在 <code>patients/</code> 加一个 JSON，要有 <code>id</code>、<code>name</code> 块和七部分。档案不写某一节课或会谈当天的事，这样它能配任何场景。</li>
+  <li><strong>加场景</strong>：在 <code>scenarios/</code> 加一个 JSON，字段与现有场景相同，文件名为 <code>&lt;id&gt;_&lt;category&gt;.json</code>，写法见第 4 节。场景要加新的字段时，先在 <code>SCENARIO_HEADINGS</code> 里写好它的标签。</li>
+  <li><strong>加患者</strong>：在 <code>patients/</code> 加一个 JSON，要有 <code>id</code>、<code>name</code> 块、八部分和 <code>patient_agenda</code>，字段与现有患者相同。档案不写某一节课或会谈当天的事，这样它能配任何场景。</li>
   <li><strong>加场景前提</strong>：在 <code>REQUIREMENTS</code> 里加一项（名字、说明、按档案判断的函数），再在场景的 <code>requires</code> 里写这个名字。</li>
-  <li><strong>改档案小节的标题或顺序、字段标签的缩写</strong>：<code>generate_instances.py</code> 顶部的 <code>PROFILE_PARTS</code>、<code>SHARED_PARTS</code>、<code>ABBREVIATIONS</code>。</li>
+  <li><strong>改档案小节的标题、顺序或某一行的标签</strong>：改两份模板的第三模块。</li>
+  <li><strong>改治疗师端档案的措辞</strong>：改 <code>prompts/therapist_profile_wording.json</code>。</li>
+  <li><strong>档案加一个字段</strong>：在患者模板的第三模块加一行 <code>- 标签: {{profile.&lt;部分&gt;.&lt;字段&gt;}}</code>。要让治疗师也看到（只限第 1–3 部分），再在治疗师模板加一行 <code>{{record.…}}</code>，并在措辞表里写好每种取值的说法。</li>
   <li><strong>临时试验某个实例的文本</strong>：复制 <code>instances/</code>，改 txt，运行时加 <code>--instances-dir 副本 --allow-edited-prompts</code>。</li>
 </ul>
 

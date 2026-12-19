@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "t04",
+    "category": "memory_strategies",
+    "mode": "new_activity",
+    "max_rounds": 8,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 7. The group is looking back at what it learnt in earlier sessions.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No slides or notes are shown.",
+      "earlier_material": "In Session 1 the therapist taught a memory aid called AS GOOD AS. The first A is attention, which means listening without distraction. The first S is sorting, which means putting things into groups. GOOD is good linkage, which means tying something new to something already known. The second A is acronyms, short words made from first letters, such as TYB for Train Your Brain. The second S is storytelling, which means linking new things to a story we already know. The group also heard about the three Rs, which are repeat, repeat, repeat. How much anyone still remembers has not been established here."
+    },
+    "therapist_task": {
+      "activity": "Lead a spoken recall of the memory aid AS GOOD AS. Then help the participant use one part of it on something they want to remember.",
+      "target_skill": "Practise bringing back the parts of a memory aid and using one of them. The opening counts as the unaided attempt. Take the parts in any order and in the participant's own words. If they describe what a part does without its name, credit it and supply the name. If they get stuck, work on one missing part and give one hint at a time. Once they have two parts, turn to using one of them. If nothing comes back, help them with one part only and then go on. Ask what they would like to remember. Then ask which part could help. Let them say how they would do it. If they manage well in another way, accept that and do not press the aid on them.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Find out which parts of AS GOOD AS the participant can bring back, first unaided and then with light hints.",
+        "Let them try one part on a real example of their own."
+      ],
+      "reference_content_and_materials": [
+        "Use Section 2.1 as the answer key. A and S each appear twice, so say whether you mean the first or the second. Repeating belongs to the three Rs. If they mention repeating, credit it and say that it belongs to the three Rs.",
+        "Hints go from light to strong. Name one letter, or the word GOOD, and wait. If that is not enough, say what that part does without naming it. If that fails, supply the word kindly.",
+        "Use an example only if they have none of their own. A shopping list can be sorted into fruit, drinks and things for the house. A new name can be linked to a friend who has the same one.",
+        "Forgetting the words does not mean the method is lost. Writing something down is also a good way to remember. Do not promise that the aid will improve their memory."
+      ],
+      "suggested_progression": [
+        "Let the opening stand as the free attempt. If they recall none of its parts, say that each letter stands for a way of remembering and ask about the first A. If that does not come either, say what the first A does and wait once more. If it still does not come, give it and go on to using it. If they mix it up with SMART or SLEEPS, say plainly that those are about goals and sleep and return to this one.",
+        "Fill one gap at a time and stop once they have two parts. Keep track of what they remembered and what you supplied. If they would like to hear the rest, say it once without testing them on it.",
+        "Ask for one thing they want to remember this week, such as a message or a few items to buy. Let them choose the part that fits and say how they would use it. If they have an example but no idea which part to use, describe two parts briefly and let them pick."
+      ],
+      "when_to_finish": [
+        "Recap what they brought back themselves, if anything, and how they would use one part on their own example.",
+        "A partial answer is enough. If they do not want to try an example or prefer their own method, accept that and close. Do not move on to SMART, SLEEPS or another memory aid."
+      ]
+    },
+    "opening_utterance": "Let's look back at our memory aid from the first session. We called it AS GOOD AS. What do you remember about it?"
+  }
+}

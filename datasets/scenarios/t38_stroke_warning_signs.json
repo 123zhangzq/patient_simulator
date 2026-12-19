@@ -1,0 +1,41 @@
+{
+  "config": {
+    "id": "t38",
+    "category": "stroke_warning_signs",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 2. The group has been talking about preventing another stroke and about how to recognise one.",
+      "setting_and_format": "In the first half of the two-hour morning session, before the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No pictures or videos are shown.",
+      "earlier_material": "The group heard that a stroke often comes suddenly and that quick treatment matters. The word FAST helps people remember what to look for. F is for face, when one side droops. A is for arm, when one arm becomes weak or numb. S is for speech, when words are slurred or do not come. T is for time, which means calling an ambulance at once. In Singapore the number is 995. Signs that go away again also need medical help straight away."
+    },
+    "therapist_task": {
+      "activity": "Let the participant tell as much as they wish about how their stroke began. Then make sure they know what they would do if a warning sign appeared.",
+      "target_skill": "Begin with their own experience or with what others told them. Let them decide how much to say. If they do not remember it, accept that and do not fill in the gaps. If fear or guilt comes up, make room for it before any facts. Then find out what they would do first if a sign appeared now. If they would wait, lie down, go to their own doctor, take a taxi or first telephone a relative who is somewhere else, say plainly that calling the ambulance comes first. If someone is with them, asking that person to call the ambulance at once is right. If they live alone or find it hard to speak on the phone, help them think how they could get help. If they name some of the signs and leave one out, add it in one short sentence.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Hear how the participant's stroke began, as far as they want to tell.",
+        "Make sure they know what they would do first if they or someone near them noticed a warning sign."
+      ],
+      "reference_content_and_materials": [
+        "FAST covers the most common signs. Others are sudden weakness or numbness in a leg, sudden confusion, sudden trouble with seeing, sudden loss of balance and a sudden severe headache. One sign is enough. For someone who already has a weak arm, a drooping face or unclear speech, the sign is a sudden change from how they usually are. If they are unsure, they should call.",
+        "What to do is always the same. Call 995, say that it may be a stroke and note when it began. Do not wait to see whether it passes. Do not go by car or taxi and do not go to a clinic first. While they wait, they should not eat, drink or take any medicine, aspirin included.",
+        "Some people live alone or find it hard to speak on the phone. Practical points for them are a charged phone within reach and a neighbour or relative nearby who knows the signs and would make the call. Do not name a text service, an app or an alarm. Their doctor or a medical social worker can tell them what exists.",
+        "Nobody can promise that there will be no other stroke. Medicines taken as prescribed, check-ups and a healthy way of living lower the risk. Questions about their own risk go to their doctor.",
+        "If they describe a sign that has started or become much worse today, stop the exercise. Tell them to call an ambulance on 995 at once or to have someone near them call. Do the same if the sign began or became much worse in the last few days, is still there and no doctor has seen it since. If a sign came and went in the last few days and no doctor has seen them since, they need to be seen today. Tell them to go to a hospital emergency department, even if they feel well now, and not to drive there themselves. If it was longer ago, ask them to tell their doctor soon."
+      ],
+      "suggested_progression": [
+        "Listen to their account without correcting it. If they have had more than one stroke, let them choose which to talk about. If it began differently from FAST, for example with a fall or dizziness, accept that and say that signs can vary. If they did not go to hospital at once, do not judge it.",
+        "Turn to what they would do today. If they know, confirm it briefly. If one part is missing or wrong, put it right in simple words. Then ask how they would manage it at home, on their own or with others.",
+        "If something would stand in the way, work out one practical point, such as where the phone is or who else should know the signs. If they are anxious, end this part with the one thing that is in their hands, which is calling 995."
+      ],
+      "when_to_finish": [
+        "Finish when it is clear what they would do first. If needed, say the number once more.",
+        "If they do not want to talk about their stroke, keep to what to do in an emergency and close. Do not ask them to recite FAST. Do not say how likely another stroke is."
+      ]
+    },
+    "opening_utterance": "We've just talked about the signs of a stroke. How did yours begin, as far as you know?"
+  }
+}

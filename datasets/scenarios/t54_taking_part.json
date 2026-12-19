@@ -1,0 +1,39 @@
+{
+  "config": {
+    "id": "t54",
+    "category": "taking_part",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 4 has just started. The group is looking back at what members tried during the week.",
+      "setting_and_format": "At the start of the two-hour morning session, the participant is at home speaking one to one with the therapist by video. Speech only. No exercises are done.",
+      "earlier_material": "In the first sessions the group heard that regular activity helps recovery and that everyone sets their own goals. The therapist said that interest, tiredness, mood and pain all affect how much a person feels able to do. What anyone did this week has not been established here."
+    },
+    "therapist_task": {
+      "activity": "Find one activity that the participant puts off, refuses or does only for others. Help them decide whether to do it, change it or leave it.",
+      "target_skill": "If they do not want to do something, take that seriously and find out what is behind it. If they put something off, ask what they dislike about it. It may be dull, tiring, painful, frightening, childish or chosen by someone else. If the aim matters to them and the activity does not, look for another way to reach the same aim. If it is too long, ask what length they would accept. If they do better with a certain person or in a certain place, ask what makes the difference. If they would like to do more and others hold them back, ask what they would like to do. Whether it is safe is a question for their doctor, physiotherapist or occupational therapist. If they decide against it, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand what keeps the participant from one activity or draws them to it.",
+        "Help them decide whether to do it, change it or leave it, for reasons of their own."
+      ],
+      "reference_content_and_materials": [
+        "People keep up an activity more easily if they have chosen it, if they see a point in it and if it ends before they are worn out. Five or ten minutes is a fair start.",
+        "Doing little can come from low mood, pain, poor sleep, tiredness or the stroke itself. It is not laziness. If they have lost interest in most things, ask once how long it has been like this. If it has been more than two weeks, or if pain stops them, they should speak to their doctor. If they stopped because of chest pain, breathlessness or dizziness and no doctor knows of it, urge them to see a doctor. That means today if it happened this week, and otherwise in the next few days. They should not do it again before then.",
+        "They are free to say no. They may want to stop a medicine, a treatment, a clinic or therapy visit, an exercise or an aid that a doctor or therapist has prescribed. Hear the reason, but do not recap it as their decision. Encourage them to talk to that person before they stop. If they have already stopped a medicine or missed several doses, ask them to call their doctor, clinic or pharmacist today. Do not bargain, scold or compare them with others."
+      ],
+      "suggested_progression": [
+        "Start from what they name. If they cannot recall the week, ask about a usual day. Ask what was going on at the time they had meant to start. If someone else wanted them to do it, ask how they feel about being asked. If others are disappointed in them, hear how that feels.",
+        "Stay with one activity. Ask what they would want from it for themselves. If they see no point in it, ask what they would rather do with that time. If they see one, let them change the length, the place, the company or the kind of activity.",
+        "Let them put their decision into words. If they want to try, ask when they would begin. Then ask after how long they would stop. If they want to say no to someone, let them say it once in a friendly way."
+      ],
+      "when_to_finish": [
+        "Recap what they decided about this activity and their own reason for it.",
+        "A clear no is a complete answer. The exception is something a doctor or therapist has prescribed. If there is no activity they put off, ask what draws them to something they like doing and close with that. Do not add another suggestion, praise them for giving in or ask them to report back."
+      ]
+    },
+    "opening_utterance": "We're looking back at the week. What, if anything, did you put off or not feel like doing?"
+  }
+}

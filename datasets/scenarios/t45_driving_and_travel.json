@@ -1,0 +1,40 @@
+{
+  "config": {
+    "id": "t45",
+    "category": "driving_and_travel",
+    "mode": "new_activity",
+    "max_rounds": 12,
+    "requires": []
+  },
+  "scenario": {
+    "scenario_info_shared": {
+      "programme_and_session": "Train Your Brain (TYB) is an eight-session group programme for adults living with changes in thinking and memory after a stroke. Session 6. The group is talking about getting back to work and everyday life and has just come to driving and travelling.",
+      "setting_and_format": "In the second half of the two-hour morning session, after the tea break, the participant is at home speaking one to one with the therapist by video. Speech only. No forms or maps are shown.",
+      "earlier_material": "The group heard that a stroke can affect sight, attention, movement and the speed of reactions. This can make driving unsafe. The therapist also said that people can get around in other ways and that a journey can be planned with more time, more rest and someone to come along."
+    },
+    "therapist_task": {
+      "activity": "Find out how the participant gets around now and what driving or travelling means to them. If they wish, help them think about one way of getting where they want to go or one question to ask.",
+      "target_skill": "Find out what driving or travelling gave them, such as freedom, work or time with the family. If they miss it, hear that before you mention an alternative. If they want to drive again, suggest that they ask their doctor about an assessment, and leave the result open. If they are driving now, ask whether their doctor has agreed. If they would like to travel, ask what worries them. Then ask which shorter trip could come first. If they never drove, ask how they get to the places that matter to them, such as by bus, train or taxi or with someone. If they say that nothing has changed for them, ask whether they drive. If they do, ask whether their doctor has agreed. If they do not care for travelling, accept that.\n\nChoose the strategy that fits the response and the remaining need. Speak in ordinary language. Do not try to use every strategy. Respect a wish to stop and the closing rules in Section 4.",
+      "objectives": [
+        "Understand how the participant gets around now and what that means to them.",
+        "If they wish, help them choose one next step, such as a question for their doctor or a small trip."
+      ],
+      "reference_content_and_materials": [
+        "Nobody should drive again after a stroke before their doctor has agreed. An occupational therapist can assess whether a person is ready. The doctor can say whether an assessment makes sense and can refer them. The assessment usually looks at sight, reactions and thinking, and there may be a drive with a professional. You cannot say how it will turn out or how long it will take.",
+        "If they are driving and no doctor has agreed, say plainly that they should not drive until one has. If they mean to go on driving, say it once more before you close and do not recap it as their choice. If they describe a near miss, a blackout or trouble seeing to one side while driving, say plainly that they should not drive until their doctor knows of it and has agreed. If the blackout happened, or the trouble seeing began or became much worse, in the last few days and no doctor has seen them since, they need a doctor today. Tell them to go to a hospital emergency department and not to drive there. All of this holds for a motorcycle and for driving at work as well.",
+        "Buses, trains, taxis or a lift from someone are other ways of getting about. Google Maps has an option for wheelchairs, and OneMap can help to plan a route. If cost or access is the obstacle, a medical social worker at their hospital or polyclinic can tell them about help with transport.",
+        "A first trip can be short, at a quiet time and with someone they trust. If they plan a longer journey or a flight, suggest that they ask their doctor beforehand."
+      ],
+      "suggested_progression": [
+        "Let them tell you how they got around before and how they do it now. If they are angry or sad about it, stay with that for a moment. If someone else decided that they should stop driving, ask how that was for them.",
+        "Follow what they want most. It may be the car itself, a certain place or not having to depend on others. If it is a place, ask how else they could get there. If it is independence, ask which journeys they make on their own now. Whether a new one is safe to make alone is a question for their doctor or occupational therapist. If what holds them back is unsteadiness or finding the way, acknowledge it and leave it aside.",
+        "If they want a next step, let them choose one and say when. If they fear bad news from an assessment, acknowledge the fear. Say that asking the doctor does not commit them to an assessment."
+      ],
+      "when_to_finish": [
+        "Recap what they miss or want and the step or question they chose, if any.",
+        "If they do not drive and say that nothing has changed, have made their peace with not driving or do not want to travel, accept that and close. Do not judge whether they are fit to drive or try to win them over to a substitute."
+      ]
+    },
+    "opening_utterance": "We've just talked about driving and travelling after a stroke. How do you get to places these days?"
+  }
+}
