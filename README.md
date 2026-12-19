@@ -220,9 +220,10 @@ python run_dialogue.py --instance t17_smart_goal_syn_0007 --dry-run
 ```bash
 python run_dialogue.py --instance t17_smart_goal_syn_0007 --method sp_guidance --dry-run
 python run_dialogue.py --instance t17_smart_goal_syn_0007 --method sp_guidance
+python run_dialogue.py --method direct --method sp_guidance
 ```
 
-- `--method` 后面是 `methods/` 下的文件夹名，一次运行用一种方法；不带就是 direct prompt。`--dry-run` 打印套用方法之后实际要发给患者模型的文本。
+- `--method` 后面是 `methods/` 下的文件夹名，或者 `direct`（实例原样，即 direct prompt）；不带就是 `direct`。可以重复写，在同一次运行里跑几种提示，例如第三行在全部实例上跑 direct prompt 和 `sp_guidance`，两种提示的会话各在各的文件夹里（见「实例与会话记录」）。同一次运行里的会话一场接一场地跑；要快，也可以分成几次运行同时跑。`--dry-run` 打印套用方法之后实际要发给患者模型的文本，每个实例注明它的 `prompt`。
 - 方法在读入实例之后套用，只存在于这一次运行里。`instances/` 的文件不变，治疗师一侧、固定开场、轮数上限、种子和实例 ID 都与 direct prompt 相同。
 - 现有的 `sp_guidance` 属于 `patient_rules` 类型：把患者文本第四模块 `[General rules]` 下面的内容换成 `methods/sp_guidance/patient_rules.txt`，后面的 `[Patient Agenda]` 和其他模块逐字不变。它的文本是定稿的患者通则（v005）。
 - 评价时 judge 拿到的材料与用不用方法无关：治疗师文本里的情境、实例自己的患者档案和对话。方法的文本不给 judge，所以不同方法的分数可以相比。
@@ -275,8 +276,8 @@ python run_dialogue.py --instances-dir instances/some --list-instances
 ```text
 outputs/<run>/
   batch_metadata.json
-  inputs/<instance>/{therapist,patient}.txt
-  sessions/<patient-model>/<instance>/repeat_001/
+  inputs/<prompt>/<instance>/{therapist,patient}.txt
+  sessions/<patient-model>/<prompt>/<instance>/repeat_001/
     dialogue.md
     dialogue.jsonl
     metadata.json
@@ -284,7 +285,9 @@ outputs/<run>/
 
 `dialogue.md` 适合阅读。`dialogue.jsonl` 逐条保存发言，区分固定开场与模型生成，并记录服务端可用的用量信息。`metadata.json` 保存实际轮数、结束原因、采样设置、数据集版本和双方 prompt 的 SHA-256；`inputs/` 保存本次所用的原文。达到轮数上限是运行结果，教育适用性需要另行评定。
 
-`batch_metadata.json` 和每场的 `metadata.json` 都有 `method` 一项：direct prompt 时是 `null`，用了 `--method` 时记录方法的名称、版本、类型和规则文本的 SHA-256。用了方法的运行里，`inputs/<instance>/patient.txt` 和 `patient_sha256` 是实际发给患者模型的文本，另有 `inputs/<instance>/patient_before_method.txt` 和 `patient_before_method_sha256` 保存实例自己的患者文本。
+`<run>` 是开始运行的 UTC 时间。`<patient-model>` 是患者模型在 `config.json` 里的别名；`<prompt>` 是患者提示，`direct` 或方法名。例如 `sessions/patient_qwen3_5_9b/sp_guidance/t02_hobby_recall_syn_0007/repeat_001/` 是 Qwen3.5-9B 在 `sp_guidance` 下跑 `t02_hobby_recall_syn_0007` 的第一场。一次运行可以有几个患者模型（`--patient` 重复）和几种提示（`--method` 重复），每个模型的每种提示各占一个文件夹。
+
+`batch_metadata.json` 的 `prompts` 按运行顺序列出这次的患者提示，`methods` 是其中各个方法的记录：名称、版本、类型和规则文本的 SHA-256（只有 `direct` 时为空）。每场的 `metadata.json` 记 `prompt`、所用文本的文件夹 `inputs` 和 `method`（`direct` 时是 `null`）。用了方法的提示，`inputs/<prompt>/<instance>/patient.txt` 和 `patient_sha256` 是实际发给患者模型的文本，同一文件夹里另有 `patient_before_method.txt` 和 `patient_before_method_sha256` 保存实例自己的患者文本。
 
 ### Token 用量与费用
 
@@ -312,10 +315,10 @@ python evaluation/evaluate.py --input outputs/RUN_ID
 只评一场时，传该场的 `repeat_001/` 目录或其中的 `dialogue.jsonl`，例如：
 
 ```bash
-python evaluation/evaluate.py --input outputs/RUN_ID/sessions/openrouter_default/t17_smart_goal_syn_0007/repeat_001/dialogue.jsonl
+python evaluation/evaluate.py --input outputs/RUN_ID/sessions/openrouter_default/direct/t17_smart_goal_syn_0007/repeat_001/dialogue.jsonl
 ```
 
-整批评价只处理已完成的会话。Judge 只评生成的患者发言；固定开场和治疗师发言帮助判断上下文。除了对话，judge 拿到该次运行保存的角色文本里的两个模块：
+整批评价只处理已完成的会话；一次运行有几个患者模型或几种提示时全部都评，`results.jsonl` 每条的 `session` 路径写明是哪个模型、哪种提示。Judge 只评生成的患者发言；固定开场和治疗师发言帮助判断上下文。除了对话，judge 拿到该次运行保存的角色文本里的两个模块：
 
 - 治疗师文本的第二模块 `# 2 Scenario for therapist`：双方都拿到的情境（2.1）和只给治疗师的治疗师任务（2.2，含 `[Target skill]`）。
 - 实例自己的患者文本的第三模块 `# 3 Patient profile`：完整的患者档案（3.1–3.8）。

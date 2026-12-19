@@ -9,6 +9,8 @@ from pathlib import Path
 from core.utils import DEFAULT_CLOSE_FOLLOWUPS, check_close_followups, close_decision
 from core.providers import load_provider
 from core.usage import print_usage, usage_report
+from core.config import safe_id
+from core.methods import prompt_name
 
 # The tag a therapist text asks for on the line after the spoken words, such as [STATE: stage=2 | open=detail].
 STATE_TAG_RE = re.compile(r"\s*\[STATE\b:?([^\]\n]*)\]?", re.IGNORECASE)
@@ -151,55 +153,73 @@ def _session(folder, instance, therapist, patient, generation, repeat, info, run
 
 
 def run(config, instances, *, show_state=False, close_followups=DEFAULT_CLOSE_FOLLOWUPS):
-    """Benchmark every selected patient against one fixed therapist. show_state prints the therapist's STATE lines as well.
+    """Benchmark every selected patient model under every patient prompt against one fixed therapist.
+
+    instances holds each selected instance once per patient prompt: as the dataset has it (the direct prompt) or as a method from
+    methods/ runs it (core/methods.py). Every prompt covers the same instances. The run saves the texts of a prompt in
+    inputs/<prompt>/<instance>/ and the sessions of a patient model under it in sessions/<patient model>/<prompt>/<instance>/, so that
+    the folders say which patient model and which prompt a dialogue comes from. show_state prints the therapist's STATE lines as well.
     close_followups is how many rounds a session may go on after the therapist's [END_SESSION] (close_decision in core/utils.py)."""
     close_followups = check_close_followups(close_followups)
     models, roles, options = config["models"], config["roles"], config["run"]
+    prompts = {}  # the instances by patient prompt, in the order given
+    for instance in instances:
+        prompts.setdefault(prompt_name(instance), []).append(instance)
+    ids = [instance["id"] for instance in next(iter(prompts.values()), [])]
+    if len(set(ids)) != len(ids):
+        raise ValueError("Select each instance only once.")
+    for name, group in prompts.items():
+        if not safe_id(name):
+            raise ValueError(f"The patient prompt {name!r} cannot name a folder.")
+        if [instance["id"] for instance in group] != ids:
+            raise ValueError(f"Every patient prompt of a run must cover the same instances in the same order; {name} does not.")
+        if any(instance.get("method") != group[0].get("method") for instance in group):
+            raise ValueError(f"The instances of the patient prompt {name} record different methods.")
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S_%fZ")
     output = Path(options["output_dir"]) / stamp
     output.mkdir(parents=True, exist_ok=False)
     print(f"Experiment output directory: {output}", flush=True)
-    # One run uses one prompting method, or none: the instances carry its record (see core/methods.py).
-    methods = [instance.get("method") for instance in instances]
-    if any(method != methods[0] for method in methods):
-        raise ValueError("The instances of one run must all use the same method.")
     # Only record public model settings, never credentials or request headers.
     public_fields = ("provider", "model_id", "revision", "dtype", "max_context_tokens", "extra_body")
     meta = {"status": "running", "roles": roles, "models": {
         alias: {k: models[alias][k] for k in public_fields if k in models[alias]}
         for alias in (roles["therapist"], *roles["patients"])},
-        "instances": [item["id"] for item in instances], "repeats": options["repeats"],
-        "generation": options["generation"], "close_followups": close_followups, "method": methods[0] if methods else None,
+        "instances": ids, "repeats": options["repeats"], "generation": options["generation"], "close_followups": close_followups,
+        # The prompts name the folders. methods holds the record of each method among them (core/methods.py); direct has none.
+        "prompts": list(prompts), "methods": [group[0]["method"] for group in prompts.values() if group[0].get("method")],
         "completed_sessions": 0}
     batch_path = output / "batch_metadata.json"
     run_usage = []
     _write_json(batch_path, meta)
     try:
-        for instance in instances:
-            directory = output / "inputs" / instance["id"]
-            directory.mkdir(parents=True)
-            for role in ("therapist", "patient"):
-                (directory / f"{role}.txt").write_bytes(instance[role].encode("utf-8"))
-            if "patient_before_method" in instance:
-                # patient.txt holds what the patient model was sent. This file holds the instance's own text,
-                # which is what the judge reads whatever the method.
-                (directory / "patient_before_method.txt").write_bytes(instance["patient_before_method"].encode("utf-8"))
+        for name, group in prompts.items():
+            for instance in group:
+                directory = output / "inputs" / name / instance["id"]
+                directory.mkdir(parents=True)
+                for role in ("therapist", "patient"):
+                    (directory / f"{role}.txt").write_bytes(instance[role].encode("utf-8"))
+                if "patient_before_method" in instance:
+                    # patient.txt holds what the patient model was sent. This file holds the instance's own text,
+                    # which is what the judge reads whatever the method.
+                    (directory / "patient_before_method.txt").write_bytes(instance["patient_before_method"].encode("utf-8"))
         therapist_spec = models[roles["therapist"]]
         therapist = load_provider(therapist_spec)
         for alias in roles["patients"]:
             patient = therapist if models[alias] == therapist_spec else load_provider(models[alias])
-            for instance in instances:
-                for repeat in range(1, options["repeats"] + 1):
-                    generation = dict(options["generation"])
-                    if generation.get("seed") is not None:
-                        generation["seed"] = (generation["seed"] + repeat - 1) % 2**32
-                    folder = output / "sessions" / alias / instance["id"] / f"repeat_{repeat:03d}"
-                    print(f"\n{alias} / {instance['id']} / repeat {repeat}", flush=True)
-                    _session(folder, instance, therapist, patient, generation, repeat,
-                             {"instance": instance["id"], "therapist": roles["therapist"], "patient": alias},
-                             run_usage, show_state=show_state, close_followups=close_followups)
-                    meta["completed_sessions"] += 1
-                    _write_json(batch_path, meta)
+            for name, group in prompts.items():
+                for instance in group:
+                    for repeat in range(1, options["repeats"] + 1):
+                        generation = dict(options["generation"])
+                        if generation.get("seed") is not None:
+                            generation["seed"] = (generation["seed"] + repeat - 1) % 2**32
+                        folder = output / "sessions" / alias / name / instance["id"] / f"repeat_{repeat:03d}"
+                        print(f"\n{alias} / {name} / {instance['id']} / repeat {repeat}", flush=True)
+                        _session(folder, instance, therapist, patient, generation, repeat,
+                                 {"instance": instance["id"], "therapist": roles["therapist"], "patient": alias, "prompt": name,
+                                  "inputs": f"inputs/{name}/{instance['id']}"},
+                                 run_usage, show_state=show_state, close_followups=close_followups)
+                        meta["completed_sessions"] += 1
+                        _write_json(batch_path, meta)
             del patient
         meta["status"] = "completed"
     except (Exception, KeyboardInterrupt) as exc:

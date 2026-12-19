@@ -38,15 +38,24 @@ def module(text, heading):
     return found[0].rstrip() + "\n"
 
 
+def run_directory(session):
+    """The run directory of a repeat directory, or None. A run saves its sessions in
+    sessions/<patient model>/<prompt>/<instance>/repeat_NNN, runs before 2026-12-19 in sessions/<patient model>/<instance>/repeat_NNN."""
+    for sessions in session.parents[2:4]:
+        if sessions.name == "sessions" and (sessions.parent / "batch_metadata.json").is_file():
+            return sessions.parent
+    return None
+
+
 def select_sessions(path):
     path = path.expanduser().resolve()
     if path.is_file() and path.name == "dialogue.jsonl":
         path = path.parent
     if (path / "batch_metadata.json").is_file():
         batch = path
-        candidates = sorted(p.parent for p in (batch / "sessions").glob("*/*/*/metadata.json"))
-    elif (path / "metadata.json").is_file() and path.parent.parent.parent.name == "sessions":
-        batch = path.parent.parent.parent.parent
+        candidates = sorted(p.parent for p in (batch / "sessions").rglob("metadata.json") if p.parent.name.startswith("repeat_"))
+    elif (path / "metadata.json").is_file() and run_directory(path) is not None:
+        batch = run_directory(path)
         candidates = [path]
     else:
         raise ValueError("Use a run directory containing batch_metadata.json, a repeat directory, or its dialogue.jsonl.")
@@ -67,9 +76,15 @@ def session_input(batch, folder, meta):
     instance = folder.parent.name
     if meta["instance"] != instance:
         raise ValueError(f"Instance in metadata disagrees with folder {folder}.")
+    # A run keeps the texts of each patient prompt in inputs/<prompt>/<instance>, runs before 2026-12-19 in inputs/<instance>.
+    inputs = batch / "inputs" / instance
+    if "inputs" in meta:
+        if meta.get("prompt") != folder.parent.parent.name or meta["inputs"] != f"inputs/{meta['prompt']}/{instance}":
+            raise ValueError(f"The prompt or the inputs recorded in {folder / 'metadata.json'} disagree with its folder.")
+        inputs = batch / meta["inputs"]
     payload = {}
     for key, (role, heading) in JUDGE_MATERIAL.items():
-        file, digest = batch / "inputs" / instance / f"{role}.txt", meta[f"{role}_sha256"]
+        file, digest = inputs / f"{role}.txt", meta[f"{role}_sha256"]
         if role == "patient" and meta.get("method"):
             # A prompting method changes what the patient model is told, not who the patient is. The profile is read
             # from the instance's own patient text, which a run with a method keeps beside the text it sent, so that

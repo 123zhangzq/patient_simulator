@@ -11,11 +11,12 @@
 ```bash
 python run_dialogue.py --instance t17_smart_goal_syn_0007 --method sp_guidance --dry-run
 python run_dialogue.py --instance t17_smart_goal_syn_0007 --method sp_guidance
+python run_dialogue.py --method direct --method sp_guidance
 ```
 
 实例由 `python datasets/generate_instances.py` 生成，默认在 `instances/`（见 [README](../README.md)）。
 
-`--method` 后面是本目录下的文件夹名，一次运行用一种方法；不带 `--method` 就是 direct prompt。`--dry-run` 会打印套用方法之后实际要发给患者模型的文本。`--patient`、`--instance`、`--rounds`、`--seed` 等参数照常使用。
+`--method` 后面是本目录下的文件夹名，或者 `direct`（实例原样）；不带 `--method` 就是 `direct`。可以重复写，在同一次运行里跑几种提示，例如第三行在全部实例上跑 direct prompt 和 `sp_guidance`。方法的文件夹不能叫 `direct`。`--dry-run` 会打印套用方法之后实际要发给患者模型的文本。`--patient`、`--instance`、`--rounds`、`--seed` 等参数照常使用。
 
 ## 比较方法时保持不变的东西
 
@@ -78,11 +79,11 @@ methods/<方法名>/
 
 ## 运行记录
 
-带方法的运行，输出目录的结构与平时相同，多出下面几项：
+每种提示在输出目录里有自己的文件夹：文本在 `inputs/<提示>/<实例>/`，会话在 `sessions/<患者模型>/<提示>/<实例>/`，`<提示>` 是 `direct` 或方法名。用了方法的提示多出下面几项：
 
-- `batch_metadata.json` 和每场的 `metadata.json` 里有 `method`：名称、版本、类型和规则文本的 SHA-256（`rules_sha256`）。不带方法时这一项是 `null`。
-- `inputs/<实例>/patient.txt` 是实际发给患者模型的文本（已套用方法），`metadata.json` 的 `patient_sha256` 是它的哈希。
-- `inputs/<实例>/patient_before_method.txt` 是实例自己的患者文本，`metadata.json` 的 `patient_before_method_sha256` 是它的哈希。`evaluation/evaluate.py` 从这一份里取患者档案给 judge。
+- `batch_metadata.json` 的 `methods` 和每场 `metadata.json` 的 `method`：名称、版本、类型和规则文本的 SHA-256（`rules_sha256`）。`direct` 的会话里 `method` 是 `null`。
+- `inputs/<方法名>/<实例>/patient.txt` 是实际发给患者模型的文本（已套用方法），`metadata.json` 的 `patient_sha256` 是它的哈希。
+- `inputs/<方法名>/<实例>/patient_before_method.txt` 是实例自己的患者文本，`metadata.json` 的 `patient_before_method_sha256` 是它的哈希。`evaluation/evaluate.py` 从这一份里取患者档案给 judge。
 
 ## 添加一个方法
 

@@ -9,6 +9,7 @@ from pathlib import Path
 from core.utils import DEFAULT_CLOSE_FOLLOWUPS, MAX_CLOSE_FOLLOWUPS
 from core.config import DEFAULT_CONFIG, PROJECT_DIR, load_config, validate_roles
 from core.instances import load_instances
+from core.methods import DIRECT, apply_method, load_method, prompt_name
 
 
 def main(argv=None):
@@ -18,8 +19,10 @@ def main(argv=None):
     parser.add_argument("--instance", action="append", metavar="ID", help="Run this instance; repeat to select multiple.")
     parser.add_argument("--therapist", metavar="MODEL", help="Therapist model alias from config.json.")
     parser.add_argument("--patient", action="append", metavar="MODEL", help="Patient model alias; repeat to compare multiple.")
-    parser.add_argument("--method", metavar="NAME", help="Prompting method from methods/ for the patient side. "
-                        "Without it the instances run as they are (direct prompt).")
+    parser.add_argument("--method", action="append", metavar="NAME",
+                        help=f"Patient prompt: {DIRECT} (the instances as they are) or a prompting method from methods/. Repeat to "
+                             "run several prompts in one run; each has its own folder in the run's inputs/ and, under each patient "
+                             f"model, in sessions/. Default: {DIRECT} only.")
     parser.add_argument("--rounds", type=int, help="Override the maximum new rounds for this run.")
     parser.add_argument("--close-followups", type=int, default=DEFAULT_CLOSE_FOLLOWUPS, metavar="N",
                         help="After the therapist's [END_SESSION], go on for up to N more rounds while the patient's reply still "
@@ -35,6 +38,9 @@ def main(argv=None):
     args = parser.parse_args(argv)
     if not 0 <= args.close_followups <= MAX_CLOSE_FOLLOWUPS:
         parser.error(f"--close-followups must be from 0 to {MAX_CLOSE_FOLLOWUPS}.")
+    prompts = args.method or [DIRECT]
+    if len(set(prompts)) != len(prompts):
+        parser.error("Select each patient prompt only once.")
     try:
         config = load_config(args.config)
         roles = config["roles"]
@@ -59,22 +65,25 @@ def main(argv=None):
                 parser.error("--rounds must be positive.")
             for i in instances:
                 i["max_rounds"] = args.rounds
-        method = None
-        if args.method is not None:
-            # Applied after loading, so the dataset is still checked against its manifest and is not changed.
-            from core.methods import apply_method, load_method
-            loaded = load_method(args.method)
-            method = loaded["record"]
-            instances = apply_method(loaded, instances)
+        # Each selected instance once per prompt. A method is applied after loading, so the dataset is still checked against its
+        # manifest and is not changed.
+        variants, methods = [], []
+        for name in prompts:
+            if name == DIRECT:
+                variants += instances
+            else:
+                loaded = load_method(name)
+                methods.append(loaded["record"])
+                variants += apply_method(loaded, instances)
         if args.list_instances:
             for i in instances:
                 print(f"{i['id']}\t{i['category']}\t{i['mode']}\tup to {i['max_rounds']} rounds")
             return
         if args.dry_run:
-            # The patient text shown is the one that would be sent. The text it was made from is in the dataset.
-            shown = [{k: v for k, v in i.items() if k != "patient_before_method"} for i in instances]
-            print(json.dumps({"roles": roles, "run": dict(config["run"], close_followups=args.close_followups), "method": method,
-                              "instances": shown},
+            # The patient text shown is the one that would be sent. The text a method started from is in the dataset.
+            shown = [dict({k: v for k, v in i.items() if k != "patient_before_method"}, prompt=prompt_name(i)) for i in variants]
+            print(json.dumps({"roles": roles, "run": dict(config["run"], close_followups=args.close_followups), "prompts": prompts,
+                              "methods": methods, "instances": shown},
                              indent=2, ensure_ascii=False))
             return
         # Every provider but the local model reads its key from the environment, which .env fills in.
@@ -85,7 +94,7 @@ def main(argv=None):
                 parser.error("Install API dependencies with: python -m pip install -r requirements.txt")
             load_dotenv(PROJECT_DIR / ".env", override=False, interpolate=False)
         from core.runner import run
-        run(config, instances, show_state=args.show_state, close_followups=args.close_followups)
+        run(config, variants, show_state=args.show_state, close_followups=args.close_followups)
     except (OSError, ValueError, RuntimeError) as error:
         parser.exit(1, f"Error: {error}\n")
 

@@ -21,6 +21,9 @@ METHODS_DIR = PROJECT_DIR / "methods"
 # it stays too.
 PATIENT_RULES = re.compile(r"(?ms)^(# 4 Patient rules\n\n\[General rules\]\n\n?).*?(?=^\[Patient Agenda\]$|^# 5 Session$)")
 TYPES = ("patient_rules",)
+# The patient prompt without a method: the instances as they are. A run names the folders of each prompt's texts and sessions
+# after the prompt (inputs/<prompt>/..., sessions/<patient model>/<prompt>/...), so no method may take this name.
+DIRECT = "direct"
 
 
 def _sha256(data: bytes) -> str:
@@ -35,6 +38,8 @@ def available_methods(directory: str | Path = METHODS_DIR) -> list[str]:
 def load_method(name: str, directory: str | Path = METHODS_DIR) -> dict:
     """Read methods/<name>/method.json and the text it names."""
     directory = Path(directory).expanduser().resolve()
+    if name == DIRECT:
+        raise ValueError(f"{DIRECT} is the patient prompt without a method, so no method in {directory} can have that name.")
     if not safe_id(name) or not (directory / name / "method.json").is_file():
         raise ValueError(f"Unknown method: {name}. Methods in {directory}: {', '.join(available_methods(directory)) or 'none'}.")
     folder = directory / name
@@ -61,6 +66,12 @@ def load_method(name: str, directory: str | Path = METHODS_DIR) -> dict:
         raise ValueError(f"methods/{name}/{file} must not contain a line that starts with '#': it would read as a heading of the patient text.")
     record["rules_sha256"] = _sha256(data)
     return {"record": record, "rules": rules}
+
+
+def prompt_name(instance: dict) -> str:
+    """The patient prompt an instance runs under: the name of the method applied to it, or DIRECT."""
+    method = instance.get("method")
+    return method["name"] if method else DIRECT
 
 
 def apply_method(method: dict, instances: list[dict]) -> list[dict]:
