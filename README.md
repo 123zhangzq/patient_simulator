@@ -225,7 +225,7 @@ python run_dialogue.py --method direct --method sp_guidance
 
 - `--method` 后面是 `methods/` 下的文件夹名，或者 `direct`（实例原样，即 direct prompt）；不带就是 `direct`。可以重复写，在同一次运行里跑几种提示，例如第三行在全部实例上跑 direct prompt 和 `sp_guidance`，两种提示的会话各在各的文件夹里（见「实例与会话记录」）。同一次运行里的会话一场接一场地跑；要快，也可以分成几次运行同时跑。`--dry-run` 打印套用方法之后实际要发给患者模型的文本，每个实例注明它的 `prompt`。
 - 方法在读入实例之后套用，只存在于这一次运行里。`instances/` 的文件不变，治疗师一侧、固定开场、轮数上限、种子和实例 ID 都与 direct prompt 相同。
-- 现有的 `sp_guidance` 属于 `patient_rules` 类型：把患者文本第四模块 `[General rules]` 下面的内容换成 `methods/sp_guidance/patient_rules.txt`，后面的 `[Patient Agenda]` 和其他模块逐字不变。它的文本是定稿的患者通则（v005）。
+- 现有的 `sp_guidance` 属于 `patient_rules` 类型：把患者文本第四模块 `[General rules]` 下面的内容换成 `methods/sp_guidance/patient_rules.txt`，后面的 `[Patient Agenda]` 和其他模块逐字不变。它的文本是合作者的患者通则（v007）。
 - 评价时 judge 拿到的材料与用不用方法无关：治疗师文本里的情境、实例自己的患者档案和对话。方法的文本不给 judge，所以不同方法的分数可以相比。
 
 方法的约定、每个方法的内容和来源、运行记录里多出的字段，以及怎样添加其他论文的方法，见 [methods/README.md](methods/README.md)。

@@ -31,6 +31,34 @@
       "api_key_env": "OPENROUTER_API_KEY",
       "extra_body": {"reasoning": {"enabled": false}}
     },
+    "patient_qwen4_35b_a3b": {
+      "provider": "openrouter",
+      "model_id": "qwen/qwen4-35b-a3b",
+      "base_url": "https://openrouter.ai/api/v1",
+      "api_key_env": "OPENROUTER_API_KEY"
+    },
+    "patient_fable_5_2": {
+      "provider": "anthropic",
+      "model_id": "claude-fable-5-2",
+      "api_key_env": "ANTHROPIC_API_KEY"
+    },
+    "patient_haiku_5_5": {
+      "provider": "anthropic",
+      "model_id": "claude-haiku-5-5",
+      "api_key_env": "ANTHROPIC_API_KEY"
+    },
+    "patient_gpt_6_luna": {
+      "provider": "openai",
+      "model_id": "gpt-6-luna",
+      "base_url": "https://api.openai.com/v1",
+      "api_key_env": "OPENAI_API_KEY"
+    },
+    "patient_gemini_3_8_flash": {
+      "provider": "gemini",
+      "model_id": "gemini-3.8-flash",
+      "api_key_env": "GEMINI_API_KEY",
+      "max_retries": 8
+    },
     "openai_gpt_6_sol": {
       "provider": "openai",
       "model_id": "gpt-6-sol",

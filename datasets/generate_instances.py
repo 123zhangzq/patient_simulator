@@ -65,9 +65,9 @@ GENERATOR = "datasets/generate_instances.py"
 # Version of the generated dataset, recorded in the manifest and with every run.
 DATASET_VERSION = "6.0"
 # Versions of the fixed rules. Change one whenever prompts/therapist_rules.txt or prompts/patient_rules.txt changes; the manifest
-# records each with the hash of its text. The therapist's rules are the general rules of the finalized texts (v005, 15 December 2026);
+# records each with the hash of its text. The therapist's rules are the collaborator's general rules v007 (21 December 2026);
 # the patient's are the one sentence of the direct prompt.
-THERAPIST_RULES_VERSION = "v005"
+THERAPIST_RULES_VERSION = "v007"
 PATIENT_RULES_VERSION = "1.0"
 
 TEMPLATES = {"therapist": "therapist_spec_template", "patient": "patient_spec_template"}

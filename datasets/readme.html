@@ -112,7 +112,7 @@ python run_dialogue.py --instances-dir instances/some --list-instances</code></p
   <tr><td># 1 System prompt</td><td><code>prompts/therapist_system_prompt.txt</code></td><td><code>prompts/patient_system_prompt.txt</code></td></tr>
   <tr><td># 2 Scenario</td><td>2.1 Scenario info <span class="tag shared">两侧逐字相同</span><br>2.2 Therapist task <span class="tag own">只给治疗师</span><br>均来自场景 JSON</td><td>只有 2.1 Scenario info</td></tr>
   <tr><td># 3 Patient profile</td><td>引言 <code>therapist_profile_intro.txt</code> + <strong>3.1–3.3 的简短记录</strong></td><td>引言 <code>patient_profile_intro.txt</code> + <strong>完整档案 3.1–3.8</strong>，标题带括注：3.1–3.3 为 (background for the role)，3.4–3.8 为 (patient only)</td></tr>
-  <tr><td># 4 Rules</td><td><code>therapist_rules.txt</code>（定稿的治疗师通则 v005）</td><td><code>patient_rules.txt</code>（患者规则 1.0，只有「说标准英语」一句，即 direct prompt；定稿的患者通则是方法 <code>sp_guidance</code>，运行时换掉这一句），后面是 <code>[Patient Agenda]</code>：这位患者关心的几件事 <span class="tag own">只给患者</span></td></tr>
+  <tr><td># 4 Rules</td><td><code>therapist_rules.txt</code>（治疗师通则 v007）</td><td><code>patient_rules.txt</code>（患者规则 1.0，只有「说标准英语」一句，即 direct prompt；定稿的患者通则是方法 <code>sp_guidance</code>，运行时换掉这一句），后面是 <code>[Patient Agenda]</code>：这位患者关心的几件事 <span class="tag own">只给患者</span></td></tr>
   <tr><td># 5 Session</td><td><code>therapist_output_and_ending.txt</code> + 场景的开场白</td><td><code>patient_output.txt</code></td></tr>
 </table>
 <p>第二、三模块是数据，其余都是 <code>prompts/</code> 里的固定文本，所有实例逐字相同。固定文本所在的三个模块里，随实例变的只有三处数据：治疗师 <code>[Output &amp; ending]</code> 里的轮数上限（场景的 <code>config.max_rounds</code>，写两处）、治疗师第五模块末尾的 <code>[Opening utterance]</code>（场景的开场白）和患者第四模块 <code>[General rules]</code> 后面的 <code>[Patient Agenda]</code>（患者档案）。</p>
@@ -321,7 +321,7 @@ python run_dialogue.py --instances-dir instances/some --list-instances</code></p
   <tr><td><code>therapist_system_prompt.txt</code></td><td># 1 System prompt，四行</td><td>—</td></tr>
   <tr><td><code>therapist_profile_intro.txt</code></td><td># 3 Patient profile 开头的说明</td><td>—</td></tr>
   <tr><td><code>therapist_profile_wording.json</code></td><td>3.1–3.3 里 <code>{{record.…}}</code> 的文字</td><td><code>&lt;He&gt; &lt;he&gt; &lt;his&gt;</code></td></tr>
-  <tr><td><code>therapist_rules.txt</code></td><td># 4 Therapist rules 的 [General rules]（定稿通则 v005）</td><td>—</td></tr>
+  <tr><td><code>therapist_rules.txt</code></td><td># 4 Therapist rules 的 [General rules]（通则 v007）</td><td>—</td></tr>
   <tr><td><code>therapist_output_and_ending.txt</code></td><td># 5 Session 的 [Output &amp; ending]</td><td><code>&lt;max_rounds&gt;</code></td></tr>
   <tr><td><code>patient_spec_template.txt</code></td><td>patient.txt 的骨架，以及 3.1–3.8 的每一行和 <code>[Patient Agenda]</code></td><td>第三模块的那一组</td></tr>
   <tr><td><code>patient_system_prompt.txt</code></td><td># 1 System prompt，五行</td><td>—</td></tr>
@@ -329,7 +329,7 @@ python run_dialogue.py --instances-dir instances/some --list-instances</code></p
   <tr><td><code>patient_rules.txt</code></td><td># 4 Patient rules 的 [General rules]（版本 1.0，direct prompt 的一句）</td><td>—</td></tr>
   <tr><td><code>patient_output.txt</code></td><td># 5 Session 的 [Output]</td><td>—</td></tr>
 </table>
-<p><code>therapist_rules.txt</code> 是合作者交付的定稿通则 <code>materials/from_Pengxiang/Finalized spec/General Rules for Therapist.txt</code> 的逐字节副本（v005）。患者规则是 direct prompt 的一句；定稿的患者通则在 <code>methods/sp_guidance/</code>，用 <code>run_dialogue.py --method sp_guidance</code> 套用。规则的版本号写在 <code>generate_instances.py</code> 的 <code>THERAPIST_RULES_VERSION</code>、<code>PATIENT_RULES_VERSION</code>，改了规则文本就要升版本。</p>
+<p><code>therapist_rules.txt</code> 是合作者交付的通则 <code>materials/from_Pengxiang/llm_judge_v2(agent)/01_Roles/Therapist_General_Rules.txt</code> 的逐字节副本（v007）。患者规则是 direct prompt 的一句；合作者的患者通则在 <code>methods/sp_guidance/</code>，用 <code>run_dialogue.py --method sp_guidance</code> 套用。规则的版本号写在 <code>generate_instances.py</code> 的 <code>THERAPIST_RULES_VERSION</code>、<code>PATIENT_RULES_VERSION</code>，改了规则文本就要升版本。</p>
 <h3>therapist_profile_wording.json：治疗师端档案的措辞</h3>
 <p>格式是 <code>{字段: {记录的内容: 给治疗师的文字}}</code>。「记录的内容」是 JSON 里那段文字冒号或括号之前的几个词（mRS 取 <code>mRS 2</code> 这样的等级）。要改治疗师看到的说法，直接改右边的文字再重新生成；遇到表里没有的记录，脚本会报错。</p>
 <pre><code>"3_cognition.domains.memory": {
@@ -430,7 +430,7 @@ python run_dialogue.py --instances-dir instances/some --list-instances</code></p
       "patient_sha256": "…"
     }
   ],
-  "therapist_rules": {"version": "v005", "sha256": "…"},
+  "therapist_rules": {"version": "v007", "sha256": "…"},
   "patient_rules": {"version": "1.0", "sha256": "…"},
   "prompts": {"patient_output.txt": "…", …}          // 本次所用每个 prompts 文件的哈希
 }</code></pre>

@@ -1,8 +1,8 @@
 {
   "name": "sp_guidance",
   "label": "SP guidance",
-  "version": "v005",
+  "version": "v007",
   "type": "patient_rules",
   "rules_file": "patient_rules.txt",
-  "description": "The general rules for the patient of the finalized texts (v005, 15 December 2026): speaking as the person in the profile, how much to say, keeping apart what the person knows, suspects and cannot tell, using only what the person could take in and recall, wanting an outcome without accepting every suggestion, the person's own spoken English, and finishing. The text replaces the rules under [General rules] in '# 4 Patient rules' of the patient text; the [Patient Agenda] after them stays."
+  "description": "The collaborator's general rules for the patient (v007, 21 December 2026): speaking as the person in the profile, how much to say, keeping apart what the person knows, suspects and cannot tell, using only what the person could take in and recall, letting thinking, language and stamina fit the task, wanting an outcome without accepting every suggestion, the person's own spoken English, and finishing. The text replaces the rules under [General rules] in '# 4 Patient rules' of the patient text; the [Patient Agenda] after them stays."
 }

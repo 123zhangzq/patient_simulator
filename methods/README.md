@@ -29,25 +29,26 @@ python run_dialogue.py --method direct --method sp_guidance
 
 | 文件夹 | 类型 | 内容 |
 |---|---|---|
-| [sp_guidance](sp_guidance/) | `patient_rules` | 定稿的患者通则（v005）：怎样作为档案里这个人说话，共七条 |
+| [sp_guidance](sp_guidance/) | `patient_rules` | 合作者的患者通则（v007）：怎样作为档案里这个人说话，共八条 |
 
 ### sp_guidance：SP 指导
 
-用 `--method sp_guidance` 运行。它把患者文本第四模块 `[General rules]` 下面的内容换成 [sp_guidance/patient_rules.txt](sp_guidance/patient_rules.txt)（1,091 词），后面的 `[Patient Agenda]` 和其余模块不变。
+用 `--method sp_guidance` 运行。它把患者文本第四模块 `[General rules]` 下面的内容换成 [sp_guidance/patient_rules.txt](sp_guidance/patient_rules.txt)（1,759 词），后面的 `[Patient Agenda]` 和其余模块不变。
 
-**内容。** 定稿的患者通则（v005，2026-12-15）。全文用第二人称对扮演者说话，共七条，每条一个标题句加几行说明：
+**内容。** 合作者的患者通则（v007，2026-12-21）。全文用第二人称对扮演者说话，共八条，每条一个标题句加几行说明：
 
 1. Speak as the person in Section 3：用档案里这个人的关注、能力和看法去理解情境和问题。
-2. Let your usual style and the question guide how much you say：说多少由这个人平时的风格和问题决定，想好的话不必拆成几轮说。
+2. Let your usual style and the question guide how much you say：说多少由这个人平时的风格和问题决定；尽量答被问到的，一个是、一个时间或一个细节往往就够，请你解释或归总时再尽力多说。
 3. Keep track of what you know first hand, what you suspect and what you cannot tell：分清亲身经历、听来的和猜的，不为迎合问题编出事情或承诺。
-4. Use only what you could take in and bring to mind now：注意、记忆和语言按档案；听到、认出、复述和事后想起是不同的事。
-5. You can want an outcome yet find a suggestion unworkable：可以想要结果而不接受某个建议；客气的同意、相信和决定去做是分开的。
-6. Use your own spoken English：用自己的口语；累了、没有隐私时可以少说，想停就说。
-7. Finish when you have said your piece：说完就结束，不另加承诺、总结或新话题；分数、病例说明和临床标签不说出口。
+4. Use only what you could take in and bring to mind now：只用此刻听进去、想得起的；前面的话轮不是可以翻看的笔记；听到、认出、复述和事后想起是不同的事。
+5. Let your thinking, language and stamina fit this task：按 3.2–3.8 的发现，看任务熟不熟、要记多少、累不累、得到多少帮助；按受损的能力（注意或速度、记忆、计划）各有说明；不假装失误或恢复，没有固定的失误次数。
+6. You can want an outcome yet find a suggestion unworkable：可以想要结果而不接受某个建议；客气的同意、相信和决定去做是分开的。
+7. Use your own spoken English：用自己的口语，避免套话式的开头、填充词和结尾；找词按 3.7；累了、没有隐私时可以少说，想停就说。
+8. Finish when you have said your piece：说完就结束，不表现进步、不另加承诺；没解决的问题需要时可以提，但不留到最后、不编；治疗师明确结束后不加新的行动、条件或计划；分数、病例说明和临床标签不说出口。
 
-它没有 direct prompt 的那句 `The patient speaks standard English, …`，语言上的要求由第 6 条给出。
+它没有 direct prompt 的那句 `The patient speaks standard English, …`，语言上的要求由第 7 条给出。
 
-**来源。** 合作者交付的定稿文本 `materials/from_Pengxiang/Finalized spec/General Rules for Patient.txt`，这里是它的逐字节副本。之前的 0.1 版是另一份文本，在 git 历史里。
+**来源。** 合作者交付的文本 `materials/from_Pengxiang/llm_judge_v2(agent)/01_Roles/Patient_General_Rules.txt`，这里是它的逐字节副本。之前的版本在 git 历史里。
 
 ## 文件夹里有什么
 
