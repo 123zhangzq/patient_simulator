@@ -6,13 +6,14 @@
     "full": "Yeoh Sok Hoon"
   },
   "stratum": {
-    "cell": "moderate_stroke_major_vci_subacute",
+    "cell": "modsev_stroke_moca22_25_subacute",
     "stroke_severity": "moderate",
-    "cognitive_status": "major_vci",
+    "cognitive_status": "mild_vci",
     "phase": "subacute",
     "locks": [
       "2_stroke_severity_course.nihss_severity=moderate",
-      "3_cognition.overall_vci=major_vci",
+      "3_cognition.overall_vci=mild_vci",
+      "3_cognition.moca_total>=22",
       "2_stroke_severity_course.phase=subacute"
     ]
   },
@@ -20,97 +21,95 @@
     "age": 63,
     "sex": "female",
     "ethnicity": "chinese",
-    "education_years": 14,
+    "education_years": 16,
     "language": "English",
     "married": true,
-    "living_with_helper": true,
+    "living_with_helper": false,
     "living_with_family": true,
-    "caregiver_role": "A live-in domestic helper is the main day-to-day caregiver.",
+    "caregiver_role": "Spouse is the main family caregiver at home.",
     "hypertension": true,
-    "hyperlipidaemia": true,
-    "diabetes": false,
-    "pre_stroke_work_and_roles": "She worked as an office administrator and enjoyed tending her balcony plants."
+    "hyperlipidaemia": false,
+    "diabetes": true,
+    "pre_stroke_work_and_roles": "She taught geography at a secondary school and took pupils on field trips to the mangroves. On weekends she kept a notebook of birds she spotted."
   },
   "2_stroke_severity_course": {
     "phase": "Subacute phase: about 1 to 6 months after the stroke, while recovery and adjustment to daily life are still actively under way.",
     "chronic_subphase": "not_applicable",
     "time_since_stroke_months": 2,
     "time_since_stroke_years": 0.17,
-    "subtype": "Ischaemic stroke: a blocked blood vessel cut off the blood supply to part of the brain and caused a brain infarct (an area of damaged brain tissue).",
+    "subtype": "Haemorrhagic stroke: a blood vessel in the brain burst and bled into or around the brain tissue (a brain bleed), rather than being blocked.",
     "recurrence": "First-ever stroke: no stroke before this one.",
     "nihss_severity": "Moderate stroke at onset (National Institutes of Health Stroke Scale, NIHSS, 5 to 15 on hospital admission): a clear initial neurological deficit such as weakness, speech or vision problems.",
     "nihss_score": "NIHSS 8 at acute stroke onset (hospital admission), a moderate initial neurological deficit on the National Institutes of Health Stroke Scale (0-42, higher is worse). This score shows how severe the stroke was at onset, not the present level of everyday disability; present function is given by the mRS below.",
-    "hemisphere_archetype": "Left-hemisphere stroke (left side of the brain): the left side usually controls the right side of the body and, in most people, language, so right-sided weakness and word-finding or language difficulty are typical.",
+    "hemisphere_archetype": "Left-hemisphere stroke: the damage is on the left side of the brain. Only the recorded physical signs and thinking-skill ratings describe the effects this person actually has.",
     "strategic_location": "none",
-    "mrs_current": "mRS 2 on the modified Rankin Scale of current everyday independence (0-6): slight disability; unable to carry out all previous activities, but able to look after own affairs without assistance.",
+    "mrs_current": "mRS 3 on the modified Rankin Scale of current everyday independence (0-6): moderate disability; requires some help, but able to walk without assistance.",
     "residual_physical_signs": [
       "Right-sided weakness (right hemiparesis): the right arm and/or leg are weaker than before the stroke."
     ],
-    "residual_physical_problems": "Her right arm and leg are weaker, making some movements slower. She gets a little tired later in the day."
+    "residual_physical_problems": "Weakness in her right arm makes it hard to hold binoculars at eye level. She struggles to push herself up steps with her weaker right leg."
   },
   "3_cognition": {
-    "overall_vci": "Major vascular cognitive impairment (post-stroke dementia level): thinking problems are clinically significant and clearly disrupt everyday activities such as handling money, medicines or appointments, apart from any physical weakness.",
+    "overall_vci": "Mild vascular cognitive impairment (mild post-stroke thinking difficulties): noticeable problems in one or more thinking areas, but everyday independence is largely kept with extra effort, reminders or simple strategies.",
     "major_vci_pathway": [
-      "index_stroke_moderate_or_severe"
+      "not_applicable"
     ],
     "domains": {
       "executive": "Executive function intact: planning, organising and switching between tasks are not recorded as impaired.",
-      "attention": "Mildly reduced attention and processing speed: takes in information a little more slowly and sometimes loses track when several things are said at once or with background distraction.",
+      "attention": "Attention and processing speed intact: no recorded problem keeping focus or taking in information at a normal pace.",
       "memory": "Memory intact: no recorded problem remembering recent events, conversations or plans.",
-      "verbal_language": "Moderately reduced verbal language: noticeable word-finding pauses, simpler sentences, and some difficulty understanding long or complex speech.",
-      "visuospatial": "Moderately reduced visuospatial skills: often misjudges distance and space and has trouble finding the way or arranging objects, even in partly familiar places."
+      "verbal_language": "Mildly reduced verbal language: converses clearly overall, with occasional hesitation finding a specific word or explaining a complex idea.",
+      "visuospatial": "Mildly reduced visuospatial skills: occasional trouble judging distances, reading maps or finding the way in unfamiliar places."
     },
-    "moca_total": "MoCA 17/30 (Montreal Cognitive Assessment) from the clinical screening before the programme. This is a team record only: the score is not known to or recited by the patient, actual strengths and weaknesses follow the domain descriptions above, and item subscores are not inferred from the total.",
-    "trajectory": "Cognition stable: little change in thinking skills in recent months."
+    "moca_total": "MoCA 24/30 (Montreal Cognitive Assessment) from the clinical screening before the programme. This is a team record only: the score is not known to or recited by the patient, actual strengths and weaknesses follow the domain descriptions above, and item subscores are not inferred from the total.",
+    "trajectory": "Cognition stable: little change in thinking skills in the weeks since the stroke."
   },
   "4_daily_life_func": {
-    "need_assistance_level": "Physically independent in basic self-care: washes, dresses, eats, uses the toilet and moves around at home without help from another person.",
+    "need_assistance_level": "Needs a little physical help or supervision with some basic self-care or walking, such as someone standing by during bathing or on stairs.",
     "cognitive_iadls": {
-      "money": "Money, bills and banking are now handled by someone else.",
-      "medication": "Takes own medicines but needs reminders, an alarm or a pill-box check to avoid missed or double doses.",
-      "appointments": "Keeps appointments with reminders, a calendar or prompting from others; dates or times are sometimes forgotten without them.",
+      "money": "Handles everyday money matters but needs reminders or someone to check bills, payments or change.",
+      "medication": "Takes own medicines correctly and on time without help.",
+      "appointments": "Keeps track of clinic and personal appointments without help.",
       "shopping": "Does routine shopping with a written list or reminders; items are sometimes forgotten without one."
     },
     "rtw_readiness": "Not ready to return to work at present because of the effects of the stroke.",
-    "mobility_and_social_change": "She gets around on her own but goes out less often. She keeps conversations shorter when she feels tired.",
-    "who_helps_and_how": "She lives with her family and a domestic helper. Her family handles money matters, and the helper reminds her about medicines, appointments and shopping."
+    "mobility_and_social_change": "She walks indoors without help and goes down steps with her husband close by. She sees less of the friends who used to join her on bird walks.",
+    "who_helps_and_how": "Her husband checks the amounts she pays and helps mark the aisles on her shopping list. She shops and pays the bills with that support, while managing her own medicines and appointments independently."
   },
   "5_emotion_associated": {
-    "depression": "No low mood or depressive symptoms recorded; mood is generally steady.",
+    "depression": "Mild low mood: sometimes feels down, discouraged or less interested in things, mostly when a task goes badly or plans fall through.",
     "anxiety": "No notable anxiety recorded.",
-    "fatigue": "Mild post-stroke fatigue: tires more easily than before and needs rests, especially after concentrating for a long time or later in the day.",
+    "fatigue": "No notable post-stroke fatigue recorded.",
     "sleep_disturbance": "No sleep problem recorded.",
-    "personality_or_behaviour_change": "She is much as she was before, though she sometimes brushes off difficulties that others notice."
+    "personality_or_behaviour_change": "She sometimes feels a bit low when she hears about a walk she missed. She has grown less inclined to start a conversation in the group chat."
   },
   "6_communication": {
-    "aphasia": "Mild aphasia (a language disorder caused by the stroke): sometimes pauses to find a word or uses a more general word, and occasionally needs a complex sentence said again; the overall meaning comes across.",
-    "word_finding_or_repair": "Occasionally pauses for a word or rephrases a point, mostly in longer explanations.",
+    "aphasia": "No aphasia: understanding and sentence structure are intact.",
+    "word_finding_or_repair": "Word-finding pauses or self-corrections are rare.",
     "follow_up": "Follows the conversation at a normal pace without needing it slowed down or repeated.",
     "topic_maintenance": "Stays on topic well.",
-    "conversational_stamina": "Engaged at first, but tends to tire in the second half of a session: answers get shorter, slower or less detailed.",
-    "turn_length": "Mostly gives brief, plain replies of a phrase or one or two short sentences, saying more only when asked about something specific or meaningful."
+    "conversational_stamina": "Stays engaged through a full conversation session.",
+    "turn_length": "Reply length varies: short answers to simple questions and a few sentences on familiar or meaningful topics."
   },
   "7_self_perception": {
     "awareness": "Reduced awareness of difficulties: tends to underestimate or play down problems that others notice, and may say things are fine or the same as before the stroke.",
-    "own_words_main_complaint": "She says her right hand feels slow and words sometimes get stuck, but she feels she is managing well enough.",
-    "biggest_worry": "She worries about losing the freedom to do things for herself.",
-    "rehab_goal": "She would like to go to the neighbourhood shops and keep track of what she needs without reminders.",
-    "strategies_in_use": "She keeps things in familiar places and looks around carefully when she cannot spot something. She pauses and tries another word when one will not come."
+    "own_words_main_complaint": "She says her mind is just as sharp as before. It bothers her that her right arm will not hold the binoculars up long enough to identify a bird.",
+    "biggest_worry": "She would most regret losing the chance to be out among the trees with friends. Looking at their pictures afterwards hardly gives her the same pleasure.",
+    "rehab_goal": "She hopes to hold her binoculars steady through a long sighting again. She would love to join her friends on the boardwalk for the next migration season.",
+    "strategies_in_use": "She sometimes misjudges the spacing of columns and lays a ruler along the page to line up entries. Her husband checks that each price matches the right item before she pays."
   },
   "8_personal_routines_and_style": {
-    "everyday_rhythm": "She starts the day at home with breakfast and tends to her plants when she feels up to it. She takes a quiet break later in the day.",
-    "familiar_moment": "At breakfast, she looked along both sides of the table before spotting her phone beside a cup. She picked it up herself.",
-    "habitual_outlook": "She likes to do what she can for herself and prefers not to make a fuss. Ordinary time with her family matters to her.",
-    "interpersonal_style": "She speaks in short turns and stays with the conversation, occasionally pausing to find a word. Longer chats tire her out."
+    "everyday_rhythm": "She wakes refreshed and spends mornings watching birds from a window while she is still off work. Sorting photographs by habitat takes much the same effort as it did just after the stroke.",
+    "familiar_moment": "Two days ago at her bedroom window she lifted the binoculars to follow a sunbird. Her right arm sank and she rested the binoculars on the sill.",
+    "habitual_outlook": "She is happiest when she can show someone where to look for a bird. She likes recording even the common ones in a notebook of her own.",
+    "interpersonal_style": "She follows questions at ordinary speed and stays on track from start to finish. Her answers range from a quick yes to a detailed account, though she sometimes uses simpler phrases for a complicated idea."
   },
   "patient_agenda": {
     "guidance": "These are things you care about. When it feels natural, they may show in what you say, choose or turn down. It’s fine if none come up. There’s no need to keep track or make anything happen. Don’t change the subject, force a disagreement or bring something up at the end just to cover it.",
     "items": [
-      "You value doing things for yourself and worry about losing that freedom; you would like to shop nearby without reminders.",
-      "You enjoy tending your balcony plants when you feel up to it.",
-      "Ordinary time with your family matters to you.",
-      "You want to stay in conversations, though words sometimes get stuck and longer chats tire you out.",
-      "You feel you are managing well enough and prefer not to make a fuss."
+      "Getting back onto the boardwalk with your friends",
+      "Following a bird through your binoculars for longer",
+      "Keeping your own record of the birds around home"
     ]
   }
 }

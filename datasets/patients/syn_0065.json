@@ -2,34 +2,35 @@
   "id": "SYN-0065",
   "name": {
     "title": "Mr",
-    "short": "Aziz",
-    "full": "Aziz bin Hussein"
+    "short": "Gomes",
+    "full": "Vincent Gomes"
   },
   "stratum": {
-    "cell": "moderate_stroke_major_vci_subacute",
+    "cell": "modsev_stroke_moca22_25_subacute",
     "stroke_severity": "moderate",
-    "cognitive_status": "major_vci",
+    "cognitive_status": "mild_vci",
     "phase": "subacute",
     "locks": [
       "2_stroke_severity_course.nihss_severity=moderate",
-      "3_cognition.overall_vci=major_vci",
+      "3_cognition.overall_vci=mild_vci",
+      "3_cognition.moca_total>=22",
       "2_stroke_severity_course.phase=subacute"
     ]
   },
   "1_basic_info": {
-    "age": 68,
+    "age": 69,
     "sex": "male",
-    "ethnicity": "malay",
-    "education_years": 8,
+    "ethnicity": "other_or_unspecified",
+    "education_years": 9,
     "language": "English",
     "married": true,
-    "living_with_helper": true,
+    "living_with_helper": false,
     "living_with_family": true,
     "caregiver_role": "Spouse is the main family caregiver at home.",
-    "hypertension": true,
+    "hypertension": false,
     "hyperlipidaemia": false,
-    "diabetes": true,
-    "pre_stroke_work_and_roles": "Before retiring, he worked in a warehouse and enjoyed meeting friends for coffee. At home, he liked tending to his potted plants."
+    "diabetes": false,
+    "pre_stroke_work_and_roles": "He worked as a locksmith in a row of shops below a block of flats. He cut spare keys and fitted new locks to metal gates."
   },
   "2_stroke_severity_course": {
     "phase": "Subacute phase: about 1 to 6 months after the stroke, while recovery and adjustment to daily life are still actively under way.",
@@ -39,76 +40,76 @@
     "subtype": "Haemorrhagic stroke: a blood vessel in the brain burst and bled into or around the brain tissue (a brain bleed), rather than being blocked.",
     "recurrence": "First-ever stroke: no stroke before this one.",
     "nihss_severity": "Moderate stroke at onset (National Institutes of Health Stroke Scale, NIHSS, 5 to 15 on hospital admission): a clear initial neurological deficit such as weakness, speech or vision problems.",
-    "nihss_score": "NIHSS 10 at acute stroke onset (hospital admission), a moderate initial neurological deficit on the National Institutes of Health Stroke Scale (0-42, higher is worse). This score shows how severe the stroke was at onset, not the present level of everyday disability; present function is given by the mRS below.",
-    "hemisphere_archetype": "Left-hemisphere stroke (left side of the brain): the left side usually controls the right side of the body and, in most people, language, so right-sided weakness and word-finding or language difficulty are typical.",
+    "nihss_score": "NIHSS 12 at acute stroke onset (hospital admission), a moderate initial neurological deficit on the National Institutes of Health Stroke Scale (0-42, higher is worse). This score shows how severe the stroke was at onset, not the present level of everyday disability; present function is given by the mRS below.",
+    "hemisphere_archetype": "Left-hemisphere stroke: the damage is on the left side of the brain. Only the recorded physical signs and thinking-skill ratings describe the effects this person actually has.",
     "strategic_location": "none",
     "mrs_current": "mRS 3 on the modified Rankin Scale of current everyday independence (0-6): moderate disability; requires some help, but able to walk without assistance.",
     "residual_physical_signs": [
       "Right-sided weakness (right hemiparesis): the right arm and/or leg are weaker than before the stroke."
     ],
-    "residual_physical_problems": "His right arm and leg are weaker, making dressing and bathing harder. He also finds it difficult to sort through things on a crowded table."
+    "residual_physical_problems": "Weakness in his right hand makes it hard to turn a stiff key. His right leg also lacks the strength he used to rely on for climbing steps."
   },
   "3_cognition": {
-    "overall_vci": "Major vascular cognitive impairment (post-stroke dementia level): thinking problems are clinically significant and clearly disrupt everyday activities such as handling money, medicines or appointments, apart from any physical weakness.",
+    "overall_vci": "Mild vascular cognitive impairment (mild post-stroke thinking difficulties): noticeable problems in one or more thinking areas, but everyday independence is largely kept with extra effort, reminders or simple strategies.",
     "major_vci_pathway": [
-      "index_stroke_moderate_or_severe"
+      "not_applicable"
     ],
     "domains": {
-      "executive": "Severely reduced executive function: unable to plan or organise even simple multi-step tasks without step-by-step guidance; judgement and flexibility are clearly affected.",
+      "executive": "Executive function intact: planning, organising and switching between tasks are not recorded as impaired.",
       "attention": "Attention and processing speed intact: no recorded problem keeping focus or taking in information at a normal pace.",
       "memory": "Memory intact: no recorded problem remembering recent events, conversations or plans.",
       "verbal_language": "Mildly reduced verbal language: converses clearly overall, with occasional hesitation finding a specific word or explaining a complex idea.",
-      "visuospatial": "Severely reduced visuospatial skills: marked difficulty perceiving space and objects, finding the way even at home, or orienting clothing and objects."
+      "visuospatial": "Visuospatial skills intact: judging distance, space and shapes and finding the way are not recorded as impaired."
     },
-    "moca_total": "MoCA 14/30 (Montreal Cognitive Assessment) from the clinical screening before the programme. This is a team record only: the score is not known to or recited by the patient, actual strengths and weaknesses follow the domain descriptions above, and item subscores are not inferred from the total.",
-    "trajectory": "Cognition improving: thinking skills have been getting gradually better in recent months."
+    "moca_total": "MoCA 25/30 (Montreal Cognitive Assessment) from the clinical screening before the programme. This is a team record only: the score is not known to or recited by the patient, actual strengths and weaknesses follow the domain descriptions above, and item subscores are not inferred from the total.",
+    "trajectory": "Cognition stable: little change in thinking skills in recent months."
   },
   "4_daily_life_func": {
     "need_assistance_level": "Needs regular hands-on help from another person for several basic self-care tasks, such as bathing, dressing or walking outside the home.",
     "cognitive_iadls": {
-      "money": "Money, bills and banking are now handled by someone else.",
-      "medication": "Medicines are prepared and given by someone else.",
-      "appointments": "Appointments are arranged and tracked by someone else.",
+      "money": "Manages money, bills and banking without help.",
+      "medication": "Takes own medicines correctly and on time without help.",
+      "appointments": "Keeps track of clinic and personal appointments without help.",
       "shopping": "Does routine shopping with a written list or reminders; items are sometimes forgotten without one."
     },
     "rtw_readiness": "Retired from paid work; returning to work is not a current issue.",
-    "mobility_and_social_change": "He walks around at home without another person helping him, but needs help to go outside. He meets his friends for coffee less often than before.",
-    "who_helps_and_how": "He lives with his spouse, family and a helper. His spouse handles money, medicines and appointments; the helper assists with bathing and dressing, and someone goes with him when he goes outside."
+    "mobility_and_social_change": "He walks around the flat on his own and goes downstairs with his wife. He still joins the chess players below the block but travels less to see friends further away.",
+    "who_helps_and_how": "His wife helps him bathe and climb stairs and supplies a list for his shopping. He manages his savings, takes his medicines and keeps track of appointments on his own."
   },
   "5_emotion_associated": {
     "depression": "No low mood or depressive symptoms recorded; mood is generally steady.",
     "anxiety": "No notable anxiety recorded.",
-    "fatigue": "Mild post-stroke fatigue: tires more easily than before and needs rests, especially after concentrating for a long time or later in the day.",
-    "sleep_disturbance": "Sleep disturbance: trouble falling asleep, staying asleep or waking too early, and sometimes unrefreshed the next day.",
-    "personality_or_behaviour_change": "He is still keen to do things himself and sometimes says he needs less help than he does. He can lose track of the steps in a task, though he does not always notice it."
+    "fatigue": "No notable post-stroke fatigue recorded.",
+    "sleep_disturbance": "No sleep problem recorded.",
+    "personality_or_behaviour_change": "He has become more willing to let somebody else start a conversation. He still likes a joke and now takes particular pleasure in a well-timed gesture."
   },
   "6_communication": {
-    "aphasia": "No aphasia: understanding and sentence structure are intact.",
-    "word_finding_or_repair": "Occasionally pauses for a word or rephrases a point, mostly in longer explanations.",
+    "aphasia": "Mild aphasia (a language disorder caused by the stroke): sometimes pauses to find a word or uses a more general word, and occasionally needs a complex sentence said again; the overall meaning comes across.",
+    "word_finding_or_repair": "Often pauses for words, restarts sentences or corrects own wording, especially when tired or under pressure.",
     "follow_up": "Follows the conversation at a normal pace without needing it slowed down or repeated.",
-    "topic_maintenance": "Occasionally drifts to a related side topic on open-ended questions, and returns easily when gently guided.",
-    "conversational_stamina": "Engaged at first, but tends to tire in the second half of a session: answers get shorter, slower or less detailed.",
+    "topic_maintenance": "Stays on topic well.",
+    "conversational_stamina": "Stays engaged through a full conversation session.",
     "turn_length": "Mostly gives brief, plain replies of a phrase or one or two short sentences, saying more only when asked about something specific or meaningful."
   },
   "7_self_perception": {
-    "awareness": "Reduced awareness of difficulties: tends to underestimate or play down problems that others notice, and may say things are fine or the same as before the stroke.",
-    "own_words_main_complaint": "He says the frustrating part is that his right hand does not do what he wants when he is getting dressed.",
-    "biggest_worry": "He worries about having to depend on someone whenever he wants to go out.",
-    "rehab_goal": "He wishes he could get dressed with less help and go out for coffee more easily.",
-    "strategies_in_use": "He keeps everyday items in familiar places and does one part of a task at a time. When shopping, he relies on reminders about what is needed."
+    "awareness": "Accurate awareness: recognises post-stroke difficulties realistically and can tell which tasks are managed alone and which need reminders or help.",
+    "own_words_main_complaint": "He says he often gets stuck on a name for something and starts again. Explaining how a lock works takes extra effort, much as it did a few months ago.",
+    "biggest_worry": "His main concern is how much lifting his wife has to do on their outings. He would like to carry a fair share of the groceries himself.",
+    "rehab_goal": "He would love to set up the chessboard downstairs for the other players again. He hopes to carry the folding board under his right arm and the pieces in his left hand.",
+    "strategies_in_use": "He takes the shopping list along so he can point to the exact item in the shop. His wife carries the heavier bags home."
   },
   "8_personal_routines_and_style": {
-    "everyday_rhythm": "He spends most mornings at home, taking his time with washing and dressing before sitting down for a drink. He tends to his plants when he feels up to it and rests when he gets tired.",
-    "familiar_moment": "Recently, while getting dressed at home, he laid his shirt on the bed to work out which way it faced. He checked the buttons before asking the helper to assist with his right sleeve.",
-    "habitual_outlook": "He prefers to keep doing what he can for himself and values being part of the household's usual routine. He looks forward to getting out for coffee again.",
-    "interpersonal_style": "He usually speaks in short, friendly replies and follows what others say. He sometimes searches for a word or drifts off topic, and longer conversations tire him."
+    "everyday_rhythm": "In retirement he likes to study chess puzzles in the morning paper after breakfast. He plays through the moves on a small board at home before heading downstairs with his wife.",
+    "familiar_moment": "Last night at the kitchen counter he paused several times over the name of the bottle opener. He mimed lifting a cap and his wife passed it across.",
+    "habitual_outlook": "He likes everyone to have a turn at the board, especially newcomers. A close game gives him more pleasure than an easy win.",
+    "interpersonal_style": "He often restarts a phrase but keeps his answers short and to the point. He follows the discussion at its usual pace and stays involved right to the end."
   },
   "patient_agenda": {
     "guidance": "These are things you care about. When it feels natural, they may show in what you say, choose or turn down. It’s fine if none come up. There’s no need to keep track or make anything happen. Don’t change the subject, force a disagreement or bring something up at the end just to cover it.",
     "items": [
-      "You want to get dressed with less help, especially when your right hand will not do what you want.",
-      "You miss coffee with friends and worry about needing someone with you whenever you go out.",
-      "You value doing what you can for yourself, keeping your place in the household routine, and tending your plants when you feel up to it."
+      "Setting up the chessboard for your neighbours again",
+      "Sharing the load with your wife on shopping trips",
+      "Making sure newcomers get a game at your table"
     ]
   }
 }

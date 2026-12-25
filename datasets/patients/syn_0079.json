@@ -2,116 +2,114 @@
   "id": "SYN-0079",
   "name": {
     "title": "Mr",
-    "short": "Muthusamy",
-    "full": "Murugan Muthusamy"
+    "short": "Wong",
+    "full": "Wong Hong Kee"
   },
   "stratum": {
-    "cell": "moderate_stroke_major_vci_chronic",
-    "stroke_severity": "moderate",
-    "cognitive_status": "major_vci",
+    "cell": "modsev_stroke_moca22_25_chronic",
+    "stroke_severity": "severe",
+    "cognitive_status": "mild_vci",
     "phase": "chronic",
     "locks": [
-      "2_stroke_severity_course.nihss_severity=moderate",
-      "3_cognition.overall_vci=major_vci",
+      "2_stroke_severity_course.nihss_severity=severe",
+      "3_cognition.overall_vci=mild_vci",
+      "3_cognition.moca_total>=22",
       "2_stroke_severity_course.phase=chronic"
     ]
   },
   "1_basic_info": {
-    "age": 78,
+    "age": 58,
     "sex": "male",
-    "ethnicity": "indian",
-    "education_years": 11,
+    "ethnicity": "chinese",
+    "education_years": 2,
     "language": "English",
-    "married": true,
-    "living_with_helper": false,
+    "married": false,
+    "living_with_helper": true,
     "living_with_family": true,
-    "caregiver_role": "Spouse is the main family caregiver at home.",
-    "hypertension": false,
-    "hyperlipidaemia": true,
+    "caregiver_role": "Another family member (not a spouse or adult child) is the main caregiver.",
+    "hypertension": true,
+    "hyperlipidaemia": false,
     "diabetes": false,
-    "pre_stroke_work_and_roles": "Before his stroke, he worked as an office clerk and enjoyed reading the newspaper. He is now retired."
+    "pre_stroke_work_and_roles": "He worked as a bicycle mechanic, repairing punctures and fitting tyres. In his spare time he made kites from thin bamboo strips and coloured paper."
   },
   "2_stroke_severity_course": {
     "phase": "Chronic phase: 6 months or more after the stroke; recovery has slowed and the remaining difficulties have become part of everyday life.",
     "chronic_subphase": "gt_1y",
-    "time_since_stroke_months": 64,
-    "time_since_stroke_years": 5.3,
-    "subtype": "Haemorrhagic stroke: a blood vessel in the brain burst and bled into or around the brain tissue (a brain bleed), rather than being blocked.",
+    "time_since_stroke_months": 106,
+    "time_since_stroke_years": 8.8,
+    "subtype": "Ischaemic stroke: a blocked blood vessel cut off the blood supply to part of the brain and caused a brain infarct (an area of damaged brain tissue).",
     "recurrence": "First-ever stroke: no stroke before this one.",
-    "nihss_severity": "Moderate stroke at onset (National Institutes of Health Stroke Scale, NIHSS, 5 to 15 on hospital admission): a clear initial neurological deficit such as weakness, speech or vision problems.",
-    "nihss_score": "NIHSS 8 at acute stroke onset (hospital admission), a moderate initial neurological deficit on the National Institutes of Health Stroke Scale (0-42, higher is worse). This score shows how severe the stroke was at onset, not the present level of everyday disability; present function is given by the mRS below.",
-    "hemisphere_archetype": "Right-hemisphere stroke (right side of the brain): usually affects the left side of the body, attention to the left side of space, visuospatial skills and sometimes awareness of one's own difficulties; language is usually spared.",
+    "nihss_severity": "Severe stroke at onset (National Institutes of Health Stroke Scale, NIHSS, 16 or more on hospital admission): a large initial neurological deficit; this describes the start of the illness, not the present level of function.",
+    "nihss_score": "NIHSS 22 at acute stroke onset (hospital admission), a severe initial neurological deficit on the National Institutes of Health Stroke Scale (0-42, higher is worse). This score shows how severe the stroke was at onset, not the present level of everyday disability; present function is given by the mRS below.",
+    "hemisphere_archetype": "Left-hemisphere stroke: the damage is on the left side of the brain. Only the recorded physical signs and thinking-skill ratings describe the effects this person actually has.",
     "strategic_location": "none",
-    "mrs_current": "mRS 2 on the modified Rankin Scale of current everyday independence (0-6): slight disability; unable to carry out all previous activities, but able to look after own affairs without assistance.",
+    "mrs_current": "mRS 3 on the modified Rankin Scale of current everyday independence (0-6): moderate disability; requires some help, but able to walk without assistance.",
     "residual_physical_signs": [
-      "Left-sided weakness (left hemiparesis): the left arm and/or leg are weaker than before the stroke."
+      "Right-sided weakness (right hemiparesis): the right arm and/or leg are weaker than before the stroke."
     ],
-    "residual_physical_problems": "His left arm and leg are still weaker, though he manages his personal care on his own."
+    "residual_physical_problems": "His right hand has less strength for pulling a knot tight. His weaker right leg makes climbing the steps outside the block hard work."
   },
   "3_cognition": {
-    "overall_vci": "Major vascular cognitive impairment (post-stroke dementia level): thinking problems are clinically significant and clearly disrupt everyday activities such as handling money, medicines or appointments, apart from any physical weakness.",
+    "overall_vci": "Mild vascular cognitive impairment (mild post-stroke thinking difficulties): noticeable problems in one or more thinking areas, but everyday independence is largely kept with extra effort, reminders or simple strategies.",
     "major_vci_pathway": [
-      "index_stroke_moderate_or_severe",
-      "low_cognitive_reserve"
+      "not_applicable"
     ],
     "domains": {
-      "executive": "Moderately reduced executive function: often has trouble planning and ordering the steps of a task, getting started, or adjusting when plans change; manages better when steps are laid out one at a time.",
-      "attention": "Moderately reduced attention and processing speed: clearly slower to take in and respond to information, easily distracted, and often misses part of longer or faster explanations.",
-      "memory": "Moderately reduced memory: often forgets recent conversations, events and plans and may repeat questions; relies on reminders, notes or family to keep track.",
-      "verbal_language": "Verbal language intact: understanding, word-finding and sentence formation are not recorded as impaired.",
-      "visuospatial": "Mildly reduced visuospatial skills: occasional trouble judging distances, reading maps or finding the way in unfamiliar places."
+      "executive": "Executive function intact: planning, organising and switching between tasks are not recorded as impaired.",
+      "attention": "Attention and processing speed intact: no recorded problem keeping focus or taking in information at a normal pace.",
+      "memory": "Mildly reduced memory: sometimes forgets recent details, such as what was said earlier, where something was put or an upcoming appointment; a reminder or cue usually brings it back.",
+      "verbal_language": "Mildly reduced verbal language: converses clearly overall, with occasional hesitation finding a specific word or explaining a complex idea.",
+      "visuospatial": "Visuospatial skills intact: judging distance, space and shapes and finding the way are not recorded as impaired."
     },
-    "moca_total": "MoCA 14/30 (Montreal Cognitive Assessment) from the clinical screening before the programme. This is a team record only: the score is not known to or recited by the patient, actual strengths and weaknesses follow the domain descriptions above, and item subscores are not inferred from the total.",
-    "trajectory": "Cognition declining: thinking skills have been getting gradually worse in recent months."
+    "moca_total": "MoCA 23/30 (Montreal Cognitive Assessment) from the clinical screening before the programme. This is a team record only: the score is not known to or recited by the patient, actual strengths and weaknesses follow the domain descriptions above, and item subscores are not inferred from the total.",
+    "trajectory": "Cognition declining: thinking skills are a little worse than they were a year ago."
   },
   "4_daily_life_func": {
-    "need_assistance_level": "Physically independent in basic self-care: washes, dresses, eats, uses the toilet and moves around at home without help from another person.",
+    "need_assistance_level": "Needs regular hands-on help from another person for several basic self-care tasks, such as bathing, dressing or walking outside the home.",
     "cognitive_iadls": {
-      "money": "Handles everyday money matters but needs reminders or someone to check bills, payments or change.",
-      "medication": "Medicines are prepared and given by someone else.",
-      "appointments": "Appointments are arranged and tracked by someone else.",
-      "shopping": "Shopping is now done by someone else."
+      "money": "Manages money, bills and banking without help.",
+      "medication": "Takes own medicines but needs reminders, an alarm or a pill-box check to avoid missed or double doses.",
+      "appointments": "Keeps track of clinic and personal appointments without help.",
+      "shopping": "Does routine shopping with a written list or reminders; items are sometimes forgotten without one."
     },
-    "rtw_readiness": "Retired from paid work; returning to work is not a current issue.",
-    "mobility_and_social_change": "He gets around on his own but takes more care when moving about. He goes out less often than he used to.",
-    "who_helps_and_how": "He lives with his wife, who handles his medicines, appointments and shopping. She reminds him about money matters."
+    "rtw_readiness": "Has not gone back to paid work since the stroke and is not working at present because of its effects; no return to work is planned.",
+    "mobility_and_social_change": "He walks independently from room to room. His niece gives him an arm outdoors and helps him up the steps to meet his friends by the field.",
+    "who_helps_and_how": "His niece reminds him when to take his medicines and what to buy when he shops. He pays his own bills and keeps track of appointments himself."
   },
   "5_emotion_associated": {
     "depression": "No low mood or depressive symptoms recorded; mood is generally steady.",
     "anxiety": "No notable anxiety recorded.",
     "fatigue": "No notable post-stroke fatigue recorded.",
     "sleep_disturbance": "No sleep problem recorded.",
-    "personality_or_behaviour_change": "He is still sociable, but he loses track of the topic more often. He notices when this happens."
+    "personality_or_behaviour_change": "He has grown more willing to let someone else lend a hand. He now invites his niece to join in when he starts a small project."
   },
   "6_communication": {
-    "aphasia": "No aphasia: understanding and sentence structure are intact.",
+    "aphasia": "Mild aphasia (a language disorder caused by the stroke): sometimes pauses to find a word or uses a more general word, and occasionally needs a complex sentence said again; the overall meaning comes across.",
     "word_finding_or_repair": "Occasionally pauses for a word or rephrases a point, mostly in longer explanations.",
-    "follow_up": "Follows more easily when the other person slows down, asks one thing at a time or repeats a point; this is a comprehension need, not a habit of asking for repetition, and an explicit request to repeat comes only sometimes, after long or complex questions.",
-    "topic_maintenance": "Often drifts to side topics or loses the thread in longer exchanges, and needs gentle redirection to come back to the question.",
+    "follow_up": "Follows the conversation at a normal pace without needing it slowed down or repeated.",
+    "topic_maintenance": "Occasionally drifts to a related side topic on open-ended questions, and returns easily when gently guided.",
     "conversational_stamina": "Stays engaged through a full conversation session.",
-    "turn_length": "Mostly gives brief, plain replies of a phrase or one or two short sentences, saying more only when asked about something specific or meaningful."
+    "turn_length": "Reply length varies: short answers to simple questions and a few sentences on familiar or meaningful topics."
   },
   "7_self_perception": {
     "awareness": "Accurate awareness: recognises post-stroke difficulties realistically and can tell which tasks are managed alone and which need reminders or help.",
-    "own_words_main_complaint": "He says his main trouble is losing track of what he was doing, even when someone has just told him.",
-    "biggest_worry": "He worries that he may forget something important and leave too much for his wife to manage.",
-    "rehab_goal": "He wishes he could keep track of everyday plans with fewer reminders.",
-    "strategies_in_use": "He asks his wife to repeat things more slowly when he misses them. He pauses to check what he was doing before moving on."
+    "own_words_main_complaint": "He says recent details sometimes slip his mind a little more easily than a year ago. A hint from his niece usually brings them back.",
+    "biggest_worry": "He would hate to lose the chance to pass on the tricks of making a kite. Getting the tail just right is something he wants his niece to learn from him.",
+    "rehab_goal": "He wants to make a kite with his niece that they can fly together. He would like to tie the bridle himself and feel it take the strain.",
+    "strategies_in_use": "He uses pictures of the packets on his phone as reminders when he shops. At home he takes his tablets himself when his niece gives him a nudge."
   },
   "8_personal_routines_and_style": {
-    "everyday_rhythm": "He spends much of the day at home, reading the newspaper and taking care of his own daily needs. His wife handles the shopping and keeps track of appointments.",
-    "familiar_moment": "While sorting the notes in his wallet at home, he stopped and asked his wife to remind him how much he meant to keep aside.",
-    "habitual_outlook": "He likes to do what he can for himself and values a steady, familiar day. He is frank about the things he now forgets.",
-    "interpersonal_style": "He speaks in short turns and is happy to chat, though he often drifts to another topic. He sometimes searches for a word and follows better when others slow down or repeat themselves."
+    "everyday_rhythm": "He no longer works and shares the flat with family and a live-in helper. His niece helps him bathe each morning before he settles down to sketch kite designs.",
+    "familiar_moment": "Earlier this week at the living room table he forgot where he put his reel of line. He remembered as soon as his niece mentioned the biscuit tin.",
+    "habitual_outlook": "He likes keeping useful odds and ends and finding a purpose for them. A bright scrap of wrapping paper is worth saving for a tail.",
+    "interpersonal_style": "He keeps up at normal speed throughout, mixing brief replies with longer explanations in simple words. He occasionally pauses for a word and sometimes wanders briefly off topic."
   },
   "patient_agenda": {
     "guidance": "These are things you care about. When it feels natural, they may show in what you say, choose or turn down. It’s fine if none come up. There’s no need to keep track or make anything happen. Don’t change the subject, force a disagreement or bring something up at the end just to cover it.",
     "items": [
-      "You want to keep track of everyday plans and important things with fewer reminders.",
-      "You worry about leaving too much for your wife to manage, even though you rely on her help.",
-      "You value doing what you can for yourself, while moving more carefully than before.",
-      "You enjoy a steady day at home with the newspaper, though you go out less often.",
-      "You like to chat, but notice when you lose the thread and find it easier when people slow down or repeat themselves."
+      "Showing your niece how to make a kite",
+      "Keeping your regular outings to the field with friends",
+      "Handling your own money and purchases"
     ]
   }
 }

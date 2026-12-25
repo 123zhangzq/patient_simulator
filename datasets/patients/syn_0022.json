@@ -1,115 +1,115 @@
 {
   "id": "SYN-0022",
   "name": {
-    "title": "Ms",
-    "short": "Veerappan",
-    "full": "Kamala Veerappan"
+    "title": "Mr",
+    "short": "Idris",
+    "full": "Idris bin Hussein"
   },
   "stratum": {
-    "cell": "mild_stroke_major_vci_subacute",
+    "cell": "mild_stroke_moca18_21_subacute",
     "stroke_severity": "mild",
-    "cognitive_status": "major_vci",
+    "cognitive_status": "mild_vci",
     "phase": "subacute",
     "locks": [
       "2_stroke_severity_course.nihss_severity=mild",
-      "3_cognition.overall_vci=major_vci",
+      "3_cognition.overall_vci=mild_vci",
+      "3_cognition.moca_total<=21",
       "2_stroke_severity_course.phase=subacute"
     ]
   },
   "1_basic_info": {
-    "age": 67,
-    "sex": "female",
-    "ethnicity": "indian",
-    "education_years": 14,
+    "age": 59,
+    "sex": "male",
+    "ethnicity": "malay",
+    "education_years": 12,
     "language": "English",
     "married": false,
     "living_with_helper": false,
     "living_with_family": true,
     "caregiver_role": "An adult child is the main family caregiver.",
     "hypertension": true,
-    "hyperlipidaemia": false,
-    "diabetes": false,
-    "pre_stroke_work_and_roles": "Before her strokes, she handled office paperwork and enjoyed tending potted plants at home."
+    "hyperlipidaemia": true,
+    "diabetes": true,
+    "pre_stroke_work_and_roles": "He cut upholstery fabric for aircraft seats at a workshop near Changi. Before each job he matched the roll numbers to a sample book and laid out the patterns."
   },
   "2_stroke_severity_course": {
     "phase": "Subacute phase: about 1 to 6 months after the stroke, while recovery and adjustment to daily life are still actively under way.",
     "chronic_subphase": "not_applicable",
-    "time_since_stroke_months": 5,
-    "time_since_stroke_years": 0.42,
-    "subtype": "Ischaemic stroke: a blocked blood vessel cut off the blood supply to part of the brain and caused a brain infarct (an area of damaged brain tissue).",
-    "recurrence": "Recurrent stroke: at least one earlier stroke before the most recent one, so the effects of more than one stroke add up.",
+    "time_since_stroke_months": 2,
+    "time_since_stroke_years": 0.17,
+    "subtype": "Haemorrhagic stroke: a blood vessel in the brain burst and bled into or around the brain tissue (a brain bleed), rather than being blocked.",
+    "recurrence": "First-ever stroke: no stroke before this one.",
     "nihss_severity": "Mild stroke at onset (National Institutes of Health Stroke Scale, NIHSS, 0 to 4 on hospital admission): a small initial neurological deficit.",
-    "nihss_score": "NIHSS 3 at acute stroke onset (hospital admission), a mild initial neurological deficit on the National Institutes of Health Stroke Scale (0-42, higher is worse). This score shows how severe the stroke was at onset, not the present level of everyday disability; present function is given by the mRS below.",
-    "hemisphere_archetype": "Subcortical small vessel disease stroke: small deep (lacunar) infarcts or ischaemic damage in the deep white matter, typically slowing information processing, attention and executive function, sometimes with slurred speech; no cortical aphasia.",
+    "nihss_score": "NIHSS 4 at acute stroke onset (hospital admission), a mild initial neurological deficit on the National Institutes of Health Stroke Scale (0-42, higher is worse). This score shows how severe the stroke was at onset, not the present level of everyday disability; present function is given by the mRS below.",
+    "hemisphere_archetype": "Left-hemisphere stroke: the damage is on the left side of the brain. Only the recorded physical signs and thinking-skill ratings describe the effects this person actually has.",
     "strategic_location": "none",
     "mrs_current": "mRS 2 on the modified Rankin Scale of current everyday independence (0-6): slight disability; unable to carry out all previous activities, but able to look after own affairs without assistance.",
     "residual_physical_signs": [
-      "Left-sided weakness (left hemiparesis): the left arm and/or leg are weaker than before the stroke."
+      "Right-sided weakness (right hemiparesis): the right arm and/or leg are weaker than before the stroke."
     ],
-    "residual_physical_problems": "Her left arm and leg are weaker, and her left hand feels clumsy with small tasks."
+    "residual_physical_problems": "His right hand lacks the strength to squeeze a pair of heavy shears. His weaker right leg also takes more effort to lift onto a high step."
   },
   "3_cognition": {
-    "overall_vci": "Major vascular cognitive impairment (post-stroke dementia level): thinking problems are clinically significant and clearly disrupt everyday activities such as handling money, medicines or appointments, apart from any physical weakness.",
+    "overall_vci": "Mild vascular cognitive impairment (mild post-stroke thinking difficulties): noticeable problems in one or more thinking areas, but everyday independence is largely kept with extra effort, reminders or simple strategies.",
     "major_vci_pathway": [
-      "recurrent_stroke",
-      "small_vessel_disease"
+      "not_applicable"
     ],
     "domains": {
       "executive": "Moderately reduced executive function: often has trouble planning and ordering the steps of a task, getting started, or adjusting when plans change; manages better when steps are laid out one at a time.",
-      "attention": "Attention and processing speed intact: no recorded problem keeping focus or taking in information at a normal pace.",
-      "memory": "Severely reduced memory: recent events and new information are mostly not retained even with cues; older life memories and long-standing knowledge are better preserved.",
+      "attention": "Mildly reduced attention and processing speed: takes in information a little more slowly and sometimes loses track when several things are said at once or with background distraction.",
+      "memory": "Mildly reduced memory: sometimes forgets recent details, such as what was said earlier, where something was put or an upcoming appointment; a reminder or cue usually brings it back.",
       "verbal_language": "Verbal language intact: understanding, word-finding and sentence formation are not recorded as impaired.",
-      "visuospatial": "Moderately reduced visuospatial skills: often misjudges distance and space and has trouble finding the way or arranging objects, even in partly familiar places."
+      "visuospatial": "Mildly reduced visuospatial skills: occasional trouble judging distances, reading maps or finding the way in unfamiliar places."
     },
-    "moca_total": "MoCA 15/30 (Montreal Cognitive Assessment) from the clinical screening before the programme. This is a team record only: the score is not known to or recited by the patient, actual strengths and weaknesses follow the domain descriptions above, and item subscores are not inferred from the total.",
-    "trajectory": "Cognition declining: thinking skills have been getting gradually worse in recent months."
+    "moca_total": "MoCA 18/30 (Montreal Cognitive Assessment) from the clinical screening before the programme. This is a team record only: the score is not known to or recited by the patient, actual strengths and weaknesses follow the domain descriptions above, and item subscores are not inferred from the total.",
+    "trajectory": "Cognition improving: thinking skills have been getting gradually better in the weeks since the stroke."
   },
   "4_daily_life_func": {
     "need_assistance_level": "Physically independent in basic self-care: washes, dresses, eats, uses the toilet and moves around at home without help from another person.",
     "cognitive_iadls": {
-      "money": "Money, bills and banking are now handled by someone else.",
-      "medication": "Medicines are prepared and given by someone else.",
-      "appointments": "Appointments are arranged and tracked by someone else.",
-      "shopping": "Plans and does routine shopping without help."
+      "money": "Manages money, bills and banking without help.",
+      "medication": "Takes own medicines correctly and on time without help.",
+      "appointments": "Keeps appointments with reminders, a calendar or prompting from others; dates or times are sometimes forgotten without them.",
+      "shopping": "Does routine shopping with a written list or reminders; items are sometimes forgotten without one."
     },
-    "rtw_readiness": "Not ready to return to work at present because of the effects of the stroke.",
-    "mobility_and_social_change": "She still goes to nearby shops on her own, but moves more carefully and meets friends less often.",
-    "who_helps_and_how": "She lives with her adult child, who handles her money, medicines and appointments. She does her own shopping."
+    "rtw_readiness": "Ready to work only with adjustments, such as fewer hours, lighter duties or a phased return.",
+    "mobility_and_social_change": "He walks around the flat and down to the shops alone. He still joins neighbours for breakfast downstairs but skips their longer walks along the canal.",
+    "who_helps_and_how": "He handles bills and takes his tablets on time unaided. His daughter reminds him of appointments he arranges himself and prompts him to take a list when he shops."
   },
   "5_emotion_associated": {
     "depression": "No low mood or depressive symptoms recorded; mood is generally steady.",
-    "anxiety": "Mild anxiety: sometimes worries or feels tense, for example about health, falls or another stroke.",
+    "anxiety": "Marked anxiety: often worried, tense or on edge, especially about health, safety or another stroke, and sometimes seeks reassurance.",
     "fatigue": "No notable post-stroke fatigue recorded.",
     "sleep_disturbance": "No sleep problem recorded.",
-    "personality_or_behaviour_change": "She is a little more cautious about going out, but tends to brush off reminders about things she has forgotten."
+    "personality_or_behaviour_change": "Previously quite relaxed about the future, he now often gets tense about his health. He frequently wants reassurance before he will discuss going back to work."
   },
   "6_communication": {
     "aphasia": "No aphasia: understanding and sentence structure are intact.",
     "word_finding_or_repair": "Word-finding pauses or self-corrections are rare.",
     "follow_up": "Follows the conversation at a normal pace without needing it slowed down or repeated.",
-    "topic_maintenance": "Often drifts to side topics or loses the thread in longer exchanges, and needs gentle redirection to come back to the question.",
+    "topic_maintenance": "Occasionally drifts to a related side topic on open-ended questions, and returns easily when gently guided.",
     "conversational_stamina": "Stays engaged through a full conversation session.",
-    "turn_length": "Reply length varies: short answers to simple questions and a few sentences on familiar or meaningful topics."
+    "turn_length": "Mostly gives brief, plain replies of a phrase or one or two short sentences, saying more only when asked about something specific or meaningful."
   },
   "7_self_perception": {
     "awareness": "Reduced awareness of difficulties: tends to underestimate or play down problems that others notice, and may say things are fine or the same as before the stroke.",
-    "own_words_main_complaint": "She says her left hand does not do what she wants, and she feels people fuss too much over her.",
-    "biggest_worry": "She worries that she might no longer be able to go to the shops by herself.",
-    "rehab_goal": "She wants to feel steadier when she goes out and keep doing her own shopping.",
-    "strategies_in_use": "She keeps a shopping list and checks it before leaving home. She takes a familiar route to the shops."
+    "own_words_main_complaint": "He says his thinking is much the same as ever. What bothers him is how little pressure he can put through his right hand.",
+    "biggest_worry": "He often fears another stroke could put an end to his working life. Even the thought of a short shift makes him very anxious.",
+    "rehab_goal": "He hopes to handle shears well enough to cut a straight edge through thick cloth again. He wants to ease back into work on shorter shifts with lighter duties.",
+    "strategies_in_use": "He keeps his cutting mat clear and lays out tools in order because he often gets stuck deciding what comes next. He sometimes needs extra care judging the gap between cuts."
   },
   "8_personal_routines_and_style": {
-    "everyday_rhythm": "She has breakfast at home, tends to small household tasks and shops for groceries when needed. She keeps familiar items in their usual places.",
-    "familiar_moment": "Before a recent trip to the shop, she checked her list twice and tucked it into her handbag.",
-    "habitual_outlook": "She values doing things for herself and prefers to focus on what she can still manage.",
-    "interpersonal_style": "She chats easily and follows what others say, though she often drifts onto another topic."
+    "everyday_rhythm": "He dresses himself and spends mornings making cardboard models while preparing for a gradual return to work. He sometimes gets distracted by noise or forgets a recent change of plan, though less so than a few weeks ago.",
+    "familiar_moment": "This morning at his dining table he twice put the roof on a model shophouse before fitting the staircase. He looked tense and asked his daughter if another stroke could happen at work.",
+    "habitual_outlook": "He likes seeing a neat edge on anything he makes, even a cardboard window frame. Earning his own living matters to him as much as the craft.",
+    "interpersonal_style": "His replies are short and direct throughout a long conversation at normal speed. He occasionally wanders into workshop stories but readily picks up the original point."
   },
   "patient_agenda": {
     "guidance": "These are things you care about. When it feels natural, they may show in what you say, choose or turn down. It’s fine if none come up. There’s no need to keep track or make anything happen. Don’t change the subject, force a disagreement or bring something up at the end just to cover it.",
     "items": [
-      "You want to feel steadier going out and keep shopping on your own.",
-      "You want your left hand to work better for small everyday tasks.",
-      "You value doing what you can for yourself without people fussing, while your adult child helps with money, medicines and appointments."
+      "Getting back to your trade on shorter shifts",
+      "Worrying often about another stroke ending your working life",
+      "Making your model shophouses with the finish you like"
     ]
   }
 }

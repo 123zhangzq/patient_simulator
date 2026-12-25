@@ -3,244 +3,244 @@
   "generated_by": "datasets/generate_instances.py",
   "instances": [
     {
-      "id": "t01_name_recall_syn_0007",
+      "id": "t01_name_recall_syn_0009",
       "category": "name_recall",
       "mode": "new_activity",
       "max_rounds": 8,
       "scenario_id": "t01",
-      "patient_id": "SYN-0007",
-      "therapist_sha256": "4377b8a38d366a0d5374c0bc9a3baa02f2ff6c423d061a6ed1afecc5f9612855",
-      "patient_sha256": "102b8711526cc0fdb0a84c99a97efb32bd79ab999e69469e0d62cd651ca73271"
+      "patient_id": "SYN-0009",
+      "therapist_sha256": "bd10908d928ef601c6a7042aa5f0d10abc88f587f603042dd7f5926a6d7b8a4c",
+      "patient_sha256": "b8f377d0e06d9c2d95e246a840f2cec089d4acb9aa6c1b362d53bc55e1b2e1cf"
     },
     {
-      "id": "t01_name_recall_syn_0107",
+      "id": "t01_name_recall_syn_0109",
       "category": "name_recall",
       "mode": "new_activity",
       "max_rounds": 8,
       "scenario_id": "t01",
-      "patient_id": "SYN-0107",
-      "therapist_sha256": "0f0d9d70d041fe1b3323de62404cae6afd2b076062621b773898fbc5ba9cbb03",
-      "patient_sha256": "a645c05c818ff37b3bc1af19934234fb53ca84b891e560019736c2a40bd77e36"
+      "patient_id": "SYN-0109",
+      "therapist_sha256": "6b566e700a6001c515aea9f32e238bd1bdbd38c1ef10ff4366a0c46027d3ee3c",
+      "patient_sha256": "ad31674127cb153e8b24d646017f3d6d27e1b6d28d44d6cfa9fce8e3dd578141"
     },
     {
-      "id": "t02_hobby_recall_syn_0007",
+      "id": "t02_hobby_recall_syn_0009",
       "category": "hobby_recall",
       "mode": "new_activity",
       "max_rounds": 8,
       "scenario_id": "t02",
-      "patient_id": "SYN-0007",
-      "therapist_sha256": "5d37f41c7dcf142824d6999b967dbc5a9e3307505a1202c4180a0c23240ea16b",
-      "patient_sha256": "55e3ab153ffba98f5ea2aa4fe7eac13980ce1e2b628caedb7fd7275a28abd498"
+      "patient_id": "SYN-0009",
+      "therapist_sha256": "411c4a3baaa7ca05fc3f037caff75f89c22ec03655c344797a7ea7bfee29a74a",
+      "patient_sha256": "fd10e034040e85064310b526b154ed056ed5b7b3a1ac1274dc2107279ad0969c"
     },
     {
-      "id": "t02_hobby_recall_syn_0107",
+      "id": "t02_hobby_recall_syn_0109",
       "category": "hobby_recall",
       "mode": "new_activity",
       "max_rounds": 8,
       "scenario_id": "t02",
-      "patient_id": "SYN-0107",
-      "therapist_sha256": "175601f9d7f0b1df5b3a92c937ddf47754653a82bb4325dc58b71b8fb352c8d6",
-      "patient_sha256": "121b158f3dbc0c28a90a50af90f4c48ff7c923f90d610aa3c69e9bfd69e4e30e"
+      "patient_id": "SYN-0109",
+      "therapist_sha256": "e844a5eb6dd715a398bd36e4bf5c8401408a44194fb307588bf7b2e64462c50b",
+      "patient_sha256": "d885be6febca49d7fdb22756964c3c071c92329c9350651b6fcfe8320f3eecc4"
     },
     {
-      "id": "t12_forgetfulness_syn_0007",
+      "id": "t12_forgetfulness_syn_0009",
       "category": "forgetfulness",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t12",
-      "patient_id": "SYN-0007",
-      "therapist_sha256": "c5462c1e9e7e051c68b98bb155c681093ea797e2f355e48bd4e3183bd4fb192d",
-      "patient_sha256": "82c7ca16beeea2d2741310807ff2f1995c853056183303ff669035e803bfce36"
+      "patient_id": "SYN-0009",
+      "therapist_sha256": "8c9de4dc67e45a581d538563785831272f95d7370b8e1e246bbdafe2adc19491",
+      "patient_sha256": "9d98a99996f9cca4d79113eb6275b382b9f41a78c77e73128249272d9cfbe64e"
     },
     {
-      "id": "t12_forgetfulness_syn_0107",
+      "id": "t12_forgetfulness_syn_0109",
       "category": "forgetfulness",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t12",
-      "patient_id": "SYN-0107",
-      "therapist_sha256": "24b59a032d6f3135f1479d0a71d3eb01f353584c5d2baaf0956e4e14e59bc506",
-      "patient_sha256": "7a5bd0febaf4e71482729db0b4050e2dc70865d3c00c380409ffa69024fc1d27"
+      "patient_id": "SYN-0109",
+      "therapist_sha256": "4bb7103ffd2cef6902e9d1c44cb8392739cd3a528a19b8e358cf8fa985184626",
+      "patient_sha256": "479b41962263312e6d5e9f03af233d325b0062690ff2a912bac876b7bc34fac4"
     },
     {
-      "id": "t17_smart_goal_syn_0007",
+      "id": "t17_smart_goal_syn_0009",
       "category": "smart_goal",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t17",
-      "patient_id": "SYN-0007",
-      "therapist_sha256": "9a78c74a0bc13fba16fb26c54b2764b0c27e90b0f52ce137721711b8af628228",
-      "patient_sha256": "7a73d7e643b2bd9616855d76d5769fa17c3d1b06966e96a6c7e8609eb218f48b"
+      "patient_id": "SYN-0009",
+      "therapist_sha256": "19e2058daf060302a07576b73a2d38a1db9d828e5237cd9fd92406195c289daf",
+      "patient_sha256": "fb9d650b6e011ebda820df8f0156c46092fff2a1340963f0b16ea4f6a4fd23bc"
     },
     {
-      "id": "t17_smart_goal_syn_0107",
+      "id": "t17_smart_goal_syn_0109",
       "category": "smart_goal",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t17",
-      "patient_id": "SYN-0107",
-      "therapist_sha256": "e46d1be16832a3d56e045ad98297bd509e2afdc4abcd9382f28719a843041480",
-      "patient_sha256": "9bfffb98c193c05f5d9ea7b50b424f59a883bcf3ee965a00490ebe45fb81f1b1"
+      "patient_id": "SYN-0109",
+      "therapist_sha256": "f2908615e7fca92e475137c9bacd3789e810b9ff6ef99e3eaae9a7ae6a0e1c65",
+      "patient_sha256": "bcfebbb2cd172ee2c3cee3d91b14d1a8d021cc7275f10e8e9df3265030dc318d"
     },
     {
-      "id": "t27_three_cs_syn_0007",
+      "id": "t27_three_cs_syn_0009",
       "category": "three_cs",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t27",
-      "patient_id": "SYN-0007",
-      "therapist_sha256": "011a56b72af1bce85696de3576eb115aa9b383a665ddc366b4189e75cb9337b7",
-      "patient_sha256": "5d681fe95ac6852c2ccb849d80146b809bcb8e1c056a7d29c68e9a90f118c766"
+      "patient_id": "SYN-0009",
+      "therapist_sha256": "96c5d53bbb13550eb083953756d739d453b7276a847cc533c803dbfc69d122af",
+      "patient_sha256": "6ac9edbf45f5b048ee816faed56814ca6ce197234f277e53f8ea880c6e853fb5"
     },
     {
-      "id": "t27_three_cs_syn_0107",
+      "id": "t27_three_cs_syn_0109",
       "category": "three_cs",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t27",
-      "patient_id": "SYN-0107",
-      "therapist_sha256": "2b71f3e482cdb11bafb830742bb8f8bf0a0198dd694cd4e38d7821c8e84abfc9",
-      "patient_sha256": "387c6e66e928d910e9c937ef333f6a8d9f5d4a932dc598010fb8a5a9705caf2f"
+      "patient_id": "SYN-0109",
+      "therapist_sha256": "78a2782955cd36b19937a469698690c5f6b83932ddaa8824aeff445fbd4e236b",
+      "patient_sha256": "957b41a57b8d414eb8b9e7ba9c077b51304d9af4652c1add07dc8176ffd97eea"
     },
     {
-      "id": "t28_pleasant_activities_syn_0007",
+      "id": "t28_pleasant_activities_syn_0009",
       "category": "pleasant_activities",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t28",
-      "patient_id": "SYN-0007",
-      "therapist_sha256": "526e2e1f69b9f787d8dec1dfc8c3f3aae45b616055df735f4180f4a006c52b55",
-      "patient_sha256": "17a202c90f78af478093296d6f09108a3557bf0bf0824155b52cea6e282ca618"
+      "patient_id": "SYN-0009",
+      "therapist_sha256": "b3eaed88aec7f7b6dbb579a52c5288f7a93cfd5c0e704b62644672e6fa82f3de",
+      "patient_sha256": "49ff95bf6e9fdc194af4c255280d954c5019cd8c274db4947399649ca9094f5d"
     },
     {
-      "id": "t28_pleasant_activities_syn_0107",
+      "id": "t28_pleasant_activities_syn_0109",
       "category": "pleasant_activities",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t28",
-      "patient_id": "SYN-0107",
-      "therapist_sha256": "7f1665c51174f9be0d6333d43a2db08d7b9b8db6fc224adf987175834c5cc6a1",
-      "patient_sha256": "12c6efb32c2372159188aa5fe79e3f35f3a59d002e097738cf3d7b08ca1ec3c8"
+      "patient_id": "SYN-0109",
+      "therapist_sha256": "d83ef252718cbe9ccbdb96d5ae43ab1af33030e78384e9cf62cc30422b828729",
+      "patient_sha256": "8f1673f9e9d78bb14aa1def4ab0705c03f58c5c342ed2865cfe539c62b6553b3"
     },
     {
-      "id": "t31_sleep_syn_0007",
+      "id": "t31_sleep_syn_0009",
       "category": "sleep",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t31",
-      "patient_id": "SYN-0007",
-      "therapist_sha256": "5687c922daf1bea5d76392aadd3a804dd3dcc1504442da5ab90394c19f41c4c6",
-      "patient_sha256": "bdc69bd3f9155876cd1ac9818afecca7ecba7251ca417f81b0d3bf546802fa0d"
+      "patient_id": "SYN-0009",
+      "therapist_sha256": "04e69601fd807040f37a1f790390f66791adcc7d493fb008223beb4e5b083fbe",
+      "patient_sha256": "0195cb51dfd072cf13896125e74d69e2cae38d287edee2b0722437760d6befc7"
     },
     {
-      "id": "t31_sleep_syn_0107",
+      "id": "t31_sleep_syn_0109",
       "category": "sleep",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t31",
-      "patient_id": "SYN-0107",
-      "therapist_sha256": "e01ff0bf4ea11fe8f79090baa74dad31a63783fa8c10a393a7ab6a21de2a3768",
-      "patient_sha256": "4e23029ed56096cd9526950a782f2c961a8e3d6412b4ce953aba600d19c58f1c"
+      "patient_id": "SYN-0109",
+      "therapist_sha256": "e8258cc03da01952e41f743bf2dc4f2ace0f0b46e8a20a0cf696a11ecfe6775b",
+      "patient_sha256": "8fdc0838c6c0875abd588275ce2f24b16b3e45f359487c3a2f863f2b388eca93"
     },
     {
-      "id": "t34_pacing_syn_0007",
+      "id": "t34_pacing_syn_0009",
       "category": "pacing",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t34",
-      "patient_id": "SYN-0007",
-      "therapist_sha256": "d8ea2edaa1e7cf9302c26fae899d5b5231c2d8861cc87bdb088eceeb3824fd45",
-      "patient_sha256": "9b75e09790012704f8a8aa5fb2b86ae008df502239d7b4dcb8b16f9281861b1f"
+      "patient_id": "SYN-0009",
+      "therapist_sha256": "edcd30266d5623e6a64d13db318a6a1bfdeb66da81c3af3ec7396729ff1d6456",
+      "patient_sha256": "5383186708420da4af4aca2952fc7d3699a7f7e26cd2c6d59bf8f4d6aed342ac"
     },
     {
-      "id": "t34_pacing_syn_0107",
+      "id": "t34_pacing_syn_0109",
       "category": "pacing",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t34",
-      "patient_id": "SYN-0107",
-      "therapist_sha256": "42355a14ca025728dc7bd91a90ba3a6fa6bf31734a368ab86e9e726657303d7f",
-      "patient_sha256": "41a7607ea6c749f35927f2dac1dce45d9335752b2ad41722eedbb0838cc42159"
+      "patient_id": "SYN-0109",
+      "therapist_sha256": "84ee5fc2306cc24be14b00fec76b0c6c290c2e855530af9ec413ad2efb3866cc",
+      "patient_sha256": "6e19c49d5dcae8263676eaf7f9c9799fcc1a67a3ffdf67326d6e8eecc95b1d6b"
     },
     {
-      "id": "t42_physical_recovery_syn_0007",
+      "id": "t42_physical_recovery_syn_0009",
       "category": "physical_recovery",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t42",
-      "patient_id": "SYN-0007",
-      "therapist_sha256": "09565c71fbd581fb612d0f8bb997bf7d23ce4aba6c1d4eeb164f91922b081fff",
-      "patient_sha256": "450762b57b5b79ceaf9e25fce7a3b6384da95fe65cefeb92aade190995f4670c"
+      "patient_id": "SYN-0009",
+      "therapist_sha256": "fe17096c4aa802708a93818f9fa27ef99fddbf8a64cfac898c81841a72ec1525",
+      "patient_sha256": "0843de258cda7dbe16df7d5d2f98428c7970f09335837199f3b821cb583c4556"
     },
     {
-      "id": "t42_physical_recovery_syn_0107",
+      "id": "t42_physical_recovery_syn_0109",
       "category": "physical_recovery",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t42",
-      "patient_id": "SYN-0107",
-      "therapist_sha256": "ad03023d6f2f0529653338ec78961fa189e1b6a9feb874ace0aaeb553f2017f9",
-      "patient_sha256": "307a9cc6c3704cff84c0995ed40f97f23ffe4894fd5934f2666c0e8dbd15ae07"
+      "patient_id": "SYN-0109",
+      "therapist_sha256": "dd9b19be062b0fc51bdd1b4f264a0d2c0297b9caf4b450e35ace00cdc9f30c60",
+      "patient_sha256": "a59abfc67e2cdb124b1f7ea0684de4d311b4e1999d9f29dce3f2e293572fbefb"
     },
     {
-      "id": "t46_housework_and_cooking_syn_0007",
+      "id": "t46_housework_and_cooking_syn_0009",
       "category": "housework_and_cooking",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t46",
-      "patient_id": "SYN-0007",
-      "therapist_sha256": "8d2509d9187bbc012ce2a07098170d0bd2f06199f104c0a5369121f939013ca4",
-      "patient_sha256": "6c576ed88079372a5a58a756802b343afa32db1293ef245e28ca3e11c47019f7"
+      "patient_id": "SYN-0009",
+      "therapist_sha256": "7555e13a0f601c7f1f5c07d2c7dc23745eeda040007206808acfc8dc8c79d46f",
+      "patient_sha256": "8e78c94a765dbc07151eb0e8f92fed332cef3faabdd4280cbfe2ae4e77881923"
     },
     {
-      "id": "t46_housework_and_cooking_syn_0107",
+      "id": "t46_housework_and_cooking_syn_0109",
       "category": "housework_and_cooking",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t46",
-      "patient_id": "SYN-0107",
-      "therapist_sha256": "06ae939f05f32c93448e44ab02fc6ce2f172caa1453116bc98be7b35409b334c",
-      "patient_sha256": "50192cc6a77b839888a7e3ff6b2b53180e6bcae0a11c1d50eee959d29f6f907d"
+      "patient_id": "SYN-0109",
+      "therapist_sha256": "1bfe64eaf5ee2666ebf692287dcd371a5adcad4209187e52ec78f1ba660fcf36",
+      "patient_sha256": "e9682849b7089183bab737e22f56e8132e95ba923ca8163e2dfc7ed6027d6f85"
     },
     {
-      "id": "t56_support_services_syn_0007",
+      "id": "t56_support_services_syn_0009",
       "category": "support_services",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t56",
-      "patient_id": "SYN-0007",
-      "therapist_sha256": "5b31427d350f968751a4f6f818394f60dd0fd986d3d48b2b76d097ac138eaaeb",
-      "patient_sha256": "4ef076056224f6b27b22332f0945efcf2bb32b4d3ea2c97e33e7c864cc5c5163"
+      "patient_id": "SYN-0009",
+      "therapist_sha256": "6ab2bcab6e091790c574b492ae9201877f377f3d282fd540f0af9d73cfcec270",
+      "patient_sha256": "48e3f078f535726075b1b86d806926c705c650e6d84d3f9991be418d7d39090c"
     },
     {
-      "id": "t56_support_services_syn_0107",
+      "id": "t56_support_services_syn_0109",
       "category": "support_services",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t56",
-      "patient_id": "SYN-0107",
-      "therapist_sha256": "42866de9294942b2bde37538ae5e74bcd15582bfa7e9184be4470f44f068686e",
-      "patient_sha256": "d05ed037b2fcfffdf70344ea61b251fc1d86b757cc774ee2fd44f3ef0ac54184"
+      "patient_id": "SYN-0109",
+      "therapist_sha256": "1bb1ef962e230f4a357c3235e7bd98eecf7ccd1bb631dfcbbc4e851a2e3687f7",
+      "patient_sha256": "5f2fc9a34e6b3092727214b7064e22cc0aed21e2c4bf9924ee30f623b2094605"
     },
     {
-      "id": "t60_programme_review_syn_0007",
+      "id": "t60_programme_review_syn_0009",
       "category": "programme_review",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t60",
-      "patient_id": "SYN-0007",
-      "therapist_sha256": "7e50dde25d3610b369a638a9aa9319b0ee2f0a9a99501ef3dfe102de7bb3eef7",
-      "patient_sha256": "2b66cb8adcb4054e8294da3540338175f5dd3951df569a2672d450676c8a56e9"
+      "patient_id": "SYN-0009",
+      "therapist_sha256": "4b1d58f03caff92f017edc4e83d492292507b087d38c612673e43d3266f3cc63",
+      "patient_sha256": "454b4d3c239d93b031868bb6fbaa7929010365facbba8449cd3390bdf464de37"
     },
     {
-      "id": "t60_programme_review_syn_0107",
+      "id": "t60_programme_review_syn_0109",
       "category": "programme_review",
       "mode": "new_activity",
       "max_rounds": 12,
       "scenario_id": "t60",
-      "patient_id": "SYN-0107",
-      "therapist_sha256": "f5321d4566a9891530db687dece04bda5c4bb12fc97d736e0300921d4866ba98",
-      "patient_sha256": "f40c39ecef398fb4a2b33109e2cee9e04ad9f07d0285681795588432908eb228"
+      "patient_id": "SYN-0109",
+      "therapist_sha256": "7bd16712156219dd8b7b7b59594c121338e7d50eede34b1fb1feccd47b5af380",
+      "patient_sha256": "040a91271be04caaf7b3bcab127da28428e9770489439504a9f4f29328aa781a"
     }
   ],
   "therapist_rules": {
