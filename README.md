@@ -16,7 +16,8 @@
 ├── download_model.py               # 首次下载本地模型权重
 ├── evaluation/
 │   ├── evaluate.py                 # 对指定的一场会话或一批已完成的会话评分
-│   └── judge_prompt.txt            # 可编辑的评分指令
+│   ├── summarize.py                # 从已保存的评分离线计算 A、B 和模型均分
+│   └── judge_prompt.txt            # P27 定稿评分指令
 ├── datasets/                       # 数据集：场景、患者档案、固定文本和生成实例的脚本，说明见 datasets/readme.html
 │   ├── readme.html
 │   ├── generate_instances.py       # 把场景与患者组合成可运行的实例
@@ -303,7 +304,7 @@ outputs/<run>/
 
 ## 评价已生成的对话
 
-在 `config.json` 中用 `roles.judge` 选择评分模型。默认别名 `openrouter_default` 对应 `openai/gpt-6-sol`，使用同一份 `.env` 中的 OpenRouter 密钥。也可以把 `roles.judge` 设为直接调用厂商 API 的条目（例如 `openai_gpt_6_sol`），这时读 `.env` 里对应的密钥。评审的生成参数单独放在 `evaluation.generation`。
+P27 定稿使用 `config.json` 的 `roles.judge = openai_gpt_6_2_sol`，通过 OpenAI 直连 `gpt-6.2-sol`，读取环境变量或本地 `.env` 的 `OPENAI_API_KEY`。评审只设置 `evaluation.generation.max_new_tokens = 4096`，推理与采样参数沿用服务默认值。每次执行对所选已完成会话各评分一次。`run.repeats` 和 `run.generation` 只用于模拟对话生成，历史批次里原有的 Judge 名称不会覆盖本次设置。
 
 每次通过 `--input` 指定要评的内容。将下面的 `RUN_ID` 替换为生成对话时打印的运行目录名。加 `--dry-run` 可在调用模型前核对会话清单和输入快照：
 
@@ -330,6 +331,20 @@ python evaluation/evaluate.py --input outputs/RUN_ID/sessions/openrouter_default
 `evaluation/judge_prompt.txt` 按 Expert Review Questionnaire v1.0 逐项评分：A1–A5 评真实性，B1–B5 评训练价值，每场对十条陈述各输出 1–5 赞同度、简短理由和对应轮次；A2、A3、B4、B5 为负向陈述，按原文打分、保留原始方向。可直接编辑该文件后对原对话重评。Judge 打分前要先列出患者发言与档案冲突的地方（`profile_conflicts`，每条有轮次、档案怎么写、患者怎么说），随评分一起存进 `results.jsonl`。档案没写、但与档案不矛盾的细节不算冲突。列出的冲突计入 A1，降多少由 judge 自己判断，程序不设分数上限；各分数档的含义写在 `judge_prompt.txt` 里。每次评价在原运行目录的 `evaluations/<评价时间>/` 保存独立的 `results.jsonl`、judge prompt 快照和配置记录。未按格式返回的评价标为 `invalid_rating`，没有分数。
 
 评价只在本次运行结束时打印 token、费用汇总，与生成对话的费用分开统计。逐次用量和汇总分别保存在 `results.jsonl` 的逐次 `usage` 和评价 `metadata.json` 的汇总 `usage` 中。返回了内容但评分格式无效的调用仍计入用量。
+
+### 离线汇总评分
+
+将下面的 `RUN_ID` 和 `EVALUATION_ID` 换成对应批次和评分目录名。命令读取指定的原始评分并以 CSV 打印，无需密钥或新的模型调用。
+
+```sh
+python evaluation/summarize.py --input outputs/RUN_ID/evaluations/EVALUATION_ID
+python evaluation/summarize.py --input outputs/RUN_ID/evaluations/EVALUATION_ID --group-by model
+python evaluation/summarize.py --input outputs/RUN_ID/evaluations/EVALUATION_ID --group-by model-prompt
+```
+
+逐段表保留十题的原始赞同度。计算维度分时，A2、A3、B4、B5 各取 `6 − 原分`，A 和 B 各自对五题取等权平均，越高越好。按模型或模型与提示方式汇总时，每段对话等权，`n` 为会话数。比较模型时应核对各组病例和条件是否配平。
+
+如同一轮分组执行，可在 `--input` 后逐一列出这一轮的子目录。不同轮次应分别汇总。程序遇到无效、缺失、重复会话或混用不同评审配置与 Prompt 时会报错。与专家的相关性和方向一致性需要另有配对的专家记录。
 
 ## 调整实例
 
